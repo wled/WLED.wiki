@@ -6,5 +6,5 @@ Essential Documentation that will be added soon:
 - Updated, simple Getting Started guide
 - FAQ
 - Detailed description of all UI elements and settings
-- Documentation of the commands the HTTP API (the /win&XY=Z thing) supports
+- Documentation of the commands the HTTP API (the /win&XY=Z thing) supports (done)
 - EEPROM Memory Map
