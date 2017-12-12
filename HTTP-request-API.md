@@ -8,6 +8,8 @@ In conjunction with a router port forwarding this can be used to automate WLED, 
 Add one or multiple of the following parameters after the base URL/IP to change values:
 (if the parameter is unknown or the value illegal nothing will happen)
 
+## LED control
+
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
 &A= | 0 to 255 | Master brightness | 0.2
@@ -22,6 +24,33 @@ Parameter | Value Range | Description | Since Version
 &W2= | 0 to 255 | Secondary White value | 0.4
 &FX= | 0 to 57 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
-&MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
 &NL= | 0 or 1 | Nightlight function | 0.3
+
+## Notifications
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
+&RN= | 0 or 1 | Receive UDP Notifications | 0.3
+&SN= | 0 or 1 | Send UDP Notifications | 0.3
+&NN | none | No notification for this request | 0.3
+
+## Presets
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
+&PS= | 0 to 25 | Saves current setup to preset | 0.4
+&PL= | 0 to 25 | Applies entire preset | 0.4
+&PA= | 0 to 25 | Applies brightness from preset | 0.4
+&PC= | 0 to 25 | Applies colors from preset | 0.4
+&PX= | 0 to 25 | Applies effects from preset | 0.4
+
+## General settings
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
+&ST= | 32bit | Current UTC time in Unix epoch | 0.4
+&MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
+&AX= | 0 to 255 | Debug feature, can be configured for general IO | 0.3
+&IN | none | Server will not respond to this request (internal) | 0.3
+
 
