@@ -18,13 +18,23 @@ Parameter | Value Range | Description | Since Version
 &G= | 0 to 255 | Primary Green value | 0.2
 &B= | 0 to 255 | Primary Blue value | 0.2
 &W= | 0 to 255 | Primary White value | 0.4
+&FX= | 0 to 57 | LED Effect Index | 0.3
+&SX= | 0 to 255 | Effect Speed | 0.3
+&NL= | 0 or 1 | Nightlight function | 0.3
+
+## Advanced
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
 &R2= | 0 to 255 | Secondary Red value | 0.4
 &G2= | 0 to 255 | Secondary Green value | 0.4
 &B2= | 0 to 255 | Secondary Blue value | 0.4
 &W2= | 0 to 255 | Secondary White value | 0.4
-&FX= | 0 to 57 | LED Effect Index | 0.3
-&SX= | 0 to 255 | Effect Speed | 0.3
-&NL= | 0 or 1 | Nightlight function | 0.3
+&SR= | 0 or 1 | Set Primary/Secondary color to random hue | 0.4
+&SW | none | Set secondary color to white | 0.4
+&SB | none | Set secondary color to black | 0.4
+&SP | none | Set secondary color to primary | 0.4
+&SC | none | Swap primary and secondary color | 0.4
 
 ## Notifications
 
@@ -44,7 +54,20 @@ Parameter | Value Range | Description | Since Version
 &PC= | 0 to 25 | Applies colors from preset | 0.4
 &PX= | 0 to 25 | Applies effects from preset | 0.4
 
-## General settings
+## Custom Theater Chase
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
+&CP= | 0 to 255 | Number of primary color LEDs | 0.4
+&CS= | 0 to 255 | Number of secondary color LEDs | 0.4
+&CM= | 0 to 255 | Number of steps per tick | 0.4
+&CF= | 0 or 1 | Clockwise Effect | 0.4
+&CE= | 0 or 1 | Anti-Clockwise Effect | 0.4
+&C1= | 0 to 255 | First LED index | 0.4
+&C2= | 0 to 255 | Last LED index | 0.4
+&C0= | 0 to 255 | Starting point, not implemented | 0.4
+
+## General and Experimental
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
@@ -52,5 +75,11 @@ Parameter | Value Range | Description | Since Version
 &MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
 &AX= | 0 to 255 | Debug feature, can be configured for general IO | 0.3
 &IN | none | Server will not respond to this request (internal) | 0.3
+&OL= | 0 to 255 | Experimental overlays | 0.3
+&I= | 0 to 255 | Set pixel to current color | 0.3
+&I2= | 0 to 255 | Set pixel range I to I2 to current color | 0.3
+&L= | 0 to 255 | Lock pixel | 0.4
+&L2= | 0 to 255 | Lock pixel range L to L2 | 0.4
+&UL | none | Unlock instead (used in conjunction with L and L2) | 0.4
 
 
