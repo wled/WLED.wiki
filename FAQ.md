@@ -1,3 +1,21 @@
+## Connection issues
+
+### I have entered my WiFi credentials and rebooted, but I can not connect to the module now!
+
+If you did not enter a static IP, the module will automatically obtain a dynamic IP from the router.
+You can check it in the router configuration or in the settings page, if the Access Point is still enabled.
+
+### The module once was connected, but I can no longer reach it.
+
+First, make sure you can reach the connected WiFi yourself (with another device).
+See if you can connect to the Access Point, then go to **192.168.4.1/reset**.
+Else, power-cycle the module manually.
+
+### The led.local address (mDNS) does not work.
+
+This only works with Apple devices out of the box. You can install Bonjour to make it work in Windows.
+Furthermore, this only works with DHCP and not when you have configured a static IP.
+
 ## LED issues
 
 ### My LEDs don't turn on at all.
