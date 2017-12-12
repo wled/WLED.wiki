@@ -16,3 +16,12 @@ You have an incorrect software version.
 (if you use the source make sure the first line in WS2812FX.h is commented out)
 - For SK2812 (RGBW) use the RGBW binary.
 (or make sure the first line in WS2812FX.h is NOT a comment)
+
+### Not all my LEDs turn on.
+
+#### Reason 1
+WLED only supports up to 255 individual LEDs right now.
+
+#### Reason 2
+There is currently a strange bug which may cause LED 3 and 4 to be always off.
+It may be worked around by power-cycling a few times.
