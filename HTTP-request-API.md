@@ -11,7 +11,7 @@ Add one or multiple of the following parameters after the base URL/IP to change 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- |
 &A= | 0 to 255 | Master brightness | 0.2
-&T= | 0, 1, or 2 | Master On/Off/Toggle | 0.3
+&T= | 0, 1, or 2 | Master On,Off,Toggle | 0.3
 &R= | 0 to 255 | Primary Red value | 0.2
 &G= | 0 to 255 | Primary Green value | 0.2
 &B= | 0 to 255 | Primary Blue value | 0.2
@@ -22,6 +22,6 @@ Parameter | Value Range | Description | Since Version
 &W2= | 0 to 255 | Secondary White value | 0.4
 &FX= | 0 to 57 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
-&MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
+&MD= | 0 or 1 | Set slider mode to RGB,HSB | 0.3
 &NL= | 0 or 1 | Nightlight function | 0.3
 
