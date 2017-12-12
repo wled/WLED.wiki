@@ -55,6 +55,7 @@ Parameter | Value Range | Description | Since Version
 &PX= | 0 to 25 | Applies effects from preset | 0.4
 
 ## Custom Theater Chase
+To see an effect you need to have one of the effects 53-57!
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
