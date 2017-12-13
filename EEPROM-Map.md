@@ -2,7 +2,7 @@ The ESP8266 emulates an EEPROM in the SPI flash to save configuration data.
 
 It is laid out in the following way:
 
-| Byte Index | Bytes \# | Var Name | Description | Since Version (EEPVER) |
+| Byte Index | Bytes \# | Var Name | Description | Version (EEP) |
 | --- | --- | --- | --- | --- |
 0 | 32 | clientssid | WiFi SSID (name) | 0.2 (0)
 32 | 64 | clientpass | WiFi Password | 0.2 (0)
@@ -14,5 +14,11 @@ It is laid out in the following way:
 226 | 1 | notifyDirectDefault | UDP Notification Send | 0.3 (0)
 227 | 1 | apchannel | AP WiFi Channel (1-13) | 0.3 (0)
 228 | 1 | aphide | AP Hidden SSID | 0.3 (0)
+229 | 1 | ledcount | \# LEDs | 0.3 (0)
+230 | 1 | notifyButton | UDP Notify if Button press | 0.3 (0)
+231 | 1 | notifyNightlight | Not used | 0.3 (0)
+232 | 1 | buttonEnabled | Use Button | 0.3 (0)
+233 | 1 | none | First Boot Flag* | 0.3 (0)
 
-...under construction 
+*When loading data from EEPROM, the system will first check if byte 233 (First Boot Flag) has the value 233.
+This means data was saved to memory previously. Otherwise, it will clear the EEPROM and save factory defaults to it.
