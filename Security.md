@@ -4,7 +4,7 @@ WLED was designed in a way that you should be save to have a router port forward
 
 A: If you just operate WLED within a local network and/or with a secured Access Point (change the default password "wled1234"!!) you are fine.
 
-If you have configured a port forwarding to control WLED from outside your locak subnet, please make sure the setting "OTA Lock" is enabled and you have changed the default OTA password "wledota"!
+If you have configured a port forwarding to control WLED from outside your local subnet, please make sure the setting "OTA Lock" is enabled and you have changed the default OTA password "wledota"!
 
 ### 1: Is the connection itself safe?
 
@@ -17,3 +17,8 @@ A: WLED comes with the ability to carry out a software update via WiFi (OTA). Ho
 ### 3: Can I protect the light configuration or the settings page?
 
 A: Currently not. This is not sensitive information like your WiFi password. Anyone with your IP and port can control the lights. Open an issue if it should ever happen that somebody plays with your lights. I might consider adding an optional password lock then. For now, it is way too cumbersome for what it does.
+
+### 4: I want to do a software update, but it says "OTA lock active"?
+
+A: You need to go to the settings page. Untick the "OTA Lock" setting and input your passphrase in the field below it.
+Now apply the settings and reboot. After that you can carry out the software update. Don't forget to re-enable OTA Lock afterwards! To enable, you don't have to enter the passphrase, unless you want to change it.
