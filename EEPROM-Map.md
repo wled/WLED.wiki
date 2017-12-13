@@ -1,6 +1,6 @@
 The ESP8266 emulates an EEPROM in the SPI flash to save configuration data.
 
-It is laid out in the following way:
+It is currently 1024 bytes in size and laid out in the following way:
 
 | Byte Index | Bytes \# | Var Name | Description | Version (EEP) |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,23 @@ It is laid out in the following way:
 289 | 1 | otaLock | OTA Lock enabled? | 0.3 (0)
 290 | 2 | udpPort | Port for UDP Notifier | 0.3 (0)
 292 | 32 | serverDescription | Module Name | 0.3 (0)
- 
+324 | 1 | effectDefault | Default Effect Index | 0.3 (0)
+325 | 1 | effectSpeedDefault | Default Effect Speed | 0.3 (0)
+326 | 1 | effectIntensity | Not used | -
+327 | 1 | ntpEnabled | Get network time? | 0.3 (0)
+328 | 2 | timezone | Not used | -
+330 | 1 | useGammaCorrectionBri | Brightness Gamma Correction? | 0.3 (0)
+331 | 1 | useGammaCorrectionRGB | Color Gamma Correction? | 0.3 (0)
+332 | 1 | overlayDefault | Default Boot Overlay | 0.3 (0)
+333 | 1 | alexaEnabled | Emulate Alexa device? | 0.3 (0)
+334 | 32 | alexaInvocationName | Device name for Alexa | 0.3 (0)
+366 | 1 | alexaNotify | UDP Notify if Alexa? | 0.3 (0)
+367 | 1 | arlsSign | Add or subtract offset? | 0.3 (0)
+368 | 1 | arlsOffset | Shift the direct UDP input | 0.3 (0)
+369 | 1 | turnOnAtBoot | Light up after startup? | 0.3 (0)
+370 | 1 | useHSBDefault | Use HSB slider instead of RGB in UI? | 0.3 (0)
+371 | 1 | white_s | Default White Value | 0.4 (0)
+372 | 1 | useRGBW | Display White slider? | 0.4 (0)
 
 *When loading data from EEPROM, the system will first check if byte 233 (First Boot Flag) has the value 233.
 This means data was saved to memory previously. Otherwise, it will clear the EEPROM and save factory defaults to it.
