@@ -7,7 +7,12 @@ It is laid out in the following way:
 0 | 32 | clientssid | WiFi SSID (name) | 0.2 (0)
 32 | 64 | clientpass | WiFi Password | 0.2 (0)
 96 | 32 | cmdns | mDNS Hostname | 0.2 (0)
-128 | 32 | apssid | Access Point name | 0.2 (0)
-
+128 | 32 | apssid | Access Point Name | 0.2 (0)
+160 | 64 | appass | AP Password | 0.2 (0)
+224 | 1 | nightlightDelayMins | Nightlight Time | 0.3 (0)
+225 | 1 | nightlightFade | Gradually dims down | 0.3 (0)
+226 | 1 | notifyDirectDefault | UDP Notification Send | 0.3 (0)
+227 | 1 | apchannel | AP WiFi Channel (1-13) | 0.3 (0)
+228 | 1 | aphide | AP Hidden SSID | 0.3 (0)
 
 ...under construction 
