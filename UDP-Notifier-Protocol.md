@@ -2,6 +2,9 @@ The UDP notifier function of WLED makes it easy to sync multiple lights to the s
 When enabled, the module where the value was changed will send an UDP broadcast to a port (default 21324).
 Other modules that listen on this port will set themselves to the same color.
 
+For interoperability, the protocol was designed so that even modules with different WLED versions can sync.
+Therefore, if a WLED 0.4 system receives a WLED 0.3 UDP notification it will apply the primary color but keep its current secondary color.
+
 The UDP packet is currently 16 bytes long. It is laid out in the following:
 
 Byte Index | Var Name | Description | Notifier Version
