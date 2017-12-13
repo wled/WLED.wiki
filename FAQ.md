@@ -16,10 +16,6 @@ Else, power-cycle the module manually.
 This only works with Apple devices out of the box. You can install Bonjour to make it work in Windows.
 Furthermore, this only works with DHCP and not when you have configured a static IP.
 
-### After a factory reset I can not access the module any longer.
-
-For security reasons, starting with WLED 0.5, you need to power-cycle the module once after a factory reset.
-
 ### Is it safe to do a port forwarding to the public internet to control the lights from anywhere?
 
 See [this](https://github.com/Aircoookie/WLED/wiki/Security) page.
