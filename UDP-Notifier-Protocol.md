@@ -26,9 +26,7 @@ Byte Index | Var Name | Description | Notifier Version
 14 | col_sec[2] | Secondary Blue Value | 2
 15 | white_sec | Secondary White Value | 2
 
-*The notifier protocol is only used if this byte is 0. Otherwise, the WARLS direct drive protocol will be used.
-This means that byte 1-3 will control the RGB value of pixel 0, 4-6 the value of pixel 1, and so on.
-Therefore you can manually control each pixel quickly via UDP for a live update application like audio-reactive-led-strip.
+*The notifier protocol is only used if this byte is 0. Otherwise, the [WARLS direct drive protocol](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control-(WARLS)) will be used.
 
 **The callMode variable specifies the reason for the notification.
 Every color update has the potential to trigger a notification.
