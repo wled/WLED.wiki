@@ -1,0 +1,24 @@
+### Quick start guide:
+
+- If you do not plan to change the software, you can use the supplied binary files instead-
+Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the bin!
+
+1. Connect a  WS2812B RGB led strip to GPIO2. Optionally connect a NO-pushbutton to GPIO0 (internal pull-up) and ground.
+
+2. Follow a guide to setup your Arduino client (I am using version 1.8.1) with the ESP8266 libraries.
+For current compiles I use version 2.3.0.
+
+3. In file "wled00.ino", you should change the access point and OTA update passphrases for added security (you can change them later, this is just the "factory default"). Flash the sketch.
+You will need to install the NeoPixelBus library by Makuna. All other dependencies are included with WLED for convenience.
+
+5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "192.168.4.1".
+
+6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
+
+7. Have fun with the software!
+
+### Compile settings:
+- Board: WeMos D1 mini (untested with other HW, should work though)
+- CPU frequency: 80 MHz
+- Flash size : 4MB (3MB SPIFFS)
+- Upload speed: 921600 or 115200
