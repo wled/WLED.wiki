@@ -25,7 +25,7 @@ You will need to install the NeoPixelBus library by Makuna. All other dependenci
 - Flash size : 4MB (3MB SPIFFS)
 - Upload speed: 921600 or 115200
 
-### Software update procedure
+### Software update procedure:
 
 Method 1: Reflash the new update source via USB.
 
