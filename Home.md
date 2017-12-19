@@ -24,3 +24,15 @@ You will need to install the NeoPixelBus library by Makuna. All other dependenci
 - CPU frequency: 80 MHz
 - Flash size : 4MB (3MB SPIFFS)
 - Upload speed: 921600 or 115200
+
+### Software update procedure
+
+Method 1: Reflash the new update source via USB.
+
+Method 2: The software has an integrated OTA software update capability.
+First you have to enable it by typing in the correct OTA passphrase (default: "wledota") in the settings menu.
+Remove the tick in the checkbox "OTA locked". Then save settings and reboot the ESP.
+Now you can go to "<moduleip>/update" to update binary firmware.
+After you are done, it is recommended to lock the OTA function again.
+To do so, tick the checkbox again (you can change the passphrase by typing in a new one now). Reboot.
+If you try to access the update page now, you should see the message "OTA lock active".
