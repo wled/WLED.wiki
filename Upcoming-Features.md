@@ -1,5 +1,3 @@
-## Upcoming Features
-
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
 - ESP32 support
