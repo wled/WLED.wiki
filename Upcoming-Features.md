@@ -17,5 +17,5 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 ## Known Bugs
 
-- Some effects (34) not working
+- Some effects (eg. 34) not working
 - The mDNS service (led.local) only works with DHCP, not with a static IP
