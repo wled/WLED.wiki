@@ -9,7 +9,7 @@ If you have set up your Alexa device to control WLED, you can just use the Alexa
 ### 2. Create a Port Forwarding
 This method offers more flexibility, but is also more involved.
 **Keep in mind this causes anyone with your IP address to have access to your ESP8266!**
-Setting up an OTA lock password is a must to prevent attackers from acquiring your WiFi credentials!
+Setting up an [OTA lock password](https://github.com/Aircoookie/WLED/wiki/Security) is a must to prevent attackers from acquiring your WiFi credentials!
 
 To expose WLED to the internet, create a port forwarding for your ESP's IP in your router configuration.
 If your public IP changes a lot, make sure to also use a dynamic DNS service so your lights are always accessible.
