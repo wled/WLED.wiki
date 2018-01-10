@@ -13,6 +13,6 @@ Setting up an OTA lock password is a must to prevent attackers from acquiring yo
 
 To expose WLED to the internet, create a port forwarding for your ESP's IP in your router configuration.
 If your public IP changes a lot, make sure to also use a dynamic DNS service so your lights are always accessible.
-_Unsure what any of this means or how to do it? Google for "<your router model> port forwarding"!_
+_Unsure what any of this means or how to do it? Google for "*your router model* port forwarding"!_
 
 Additionally, this opens up many new possibilities for automation! You can use a service like [IFTTT](https://ifttt.com/) Webhooks to send automated WLED API calls that can do anything from turning on the lights at a set time to changing their color if you get a new email!
