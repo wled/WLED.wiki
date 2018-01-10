@@ -17,6 +17,6 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 ## Known Bugs
 
-- The project code compiles for ESP32, but is still untested
-- Some effects (eg. 34) not working
+- LED strip may flicker with ESP32
+- ESP32 does not support HTTP OTA updating yet
 - The mDNS service (led.local) only works with DHCP, not with a static IP
