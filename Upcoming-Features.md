@@ -1,6 +1,6 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
-- ESP32 support
+- Most Timezones. At the moment, time features only work in Central Europe.
 - Second color default can be set
 - Limited Synchronization to Philips Hue system
 - Overhaul of Settings for better user experience
@@ -17,5 +17,6 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 ## Known Bugs
 
+- The project code compiles for ESP32, but is still untested
 - Some effects (eg. 34) not working
 - The mDNS service (led.local) only works with DHCP, not with a static IP
