@@ -1,9 +1,11 @@
-Base URL scheme: "ipadress/win". This will return a XML file with some current values.
+WLED's HTTP API allows you to set many properties of your lights, even more than the index page UI supports, via a simple GET web request.
+
+The basic URL scheme is: "[ipadress]/win". This will return an XML file with some current values.
 Parameters can be added to control some of the variables.
 - Example (AP): **192.168.4.1/win&A=255** sets the brightness to maximum
 - Example (mdns): **led.local/win&A=255&FX=0** sets the brightness to maximum and the effect to static
 
-In conjunction with a router port forwarding this can be used to automate WLED, for example via IFTTT.
+In conjunction with a [router port forwarding](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT) this can be used to automate WLED, for example via IFTTT.
 
 Add one or multiple of the following parameters after the base URL/IP to change values:
 (if the parameter is unknown or the value illegal nothing will happen)
