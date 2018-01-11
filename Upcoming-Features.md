@@ -10,6 +10,7 @@ These are currently on my list of what COULD be implemented, there is no guarant
 - Captive Portal (DNS server) for Access Point
 - Time controlled API macros for advanced users
 - Macros for Alexa control, button and more
+- Adapting methods to allow for more than 255 LEDs (may limit to 1024 to avoid heap crash)
 - MQTT support
 - Control via serial interface
 - Android app for easy control
