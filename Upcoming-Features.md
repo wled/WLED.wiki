@@ -1,5 +1,6 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
+- Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
 - Most Timezones. At the moment, time features only work in Central Europe.
 - Second color default can be set
 - Limited Synchronization to Philips Hue system
