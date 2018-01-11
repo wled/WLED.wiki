@@ -39,6 +39,9 @@ You have an incorrect software version.
 - For SK2812 (RGBW) use the RGBW binary.
 (or make sure the first line in WS2812FX.h is NOT a comment)
 
+####  Reason 3
+You use an ESP32. The support is not yet finalized and you may run into issues.
+
 ### Not all my LEDs turn on.
 
 #### Reason 1
