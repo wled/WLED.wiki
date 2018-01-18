@@ -1,5 +1,6 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
+- Multiple control page color themes
 - Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
 - Most Timezones. At the moment, time features only work in Central Europe.
 - Second color default can be set
@@ -20,5 +21,5 @@ These are currently on my list of what COULD be implemented, there is no guarant
 ## Known Bugs
 
 - LED strip may flicker with ESP32
-- ESP32 does not support HTTP OTA updating yet
+- After long runtime, module may reboot when loading settings page
 - The mDNS service (led.local) only works with DHCP, not with a static IP
