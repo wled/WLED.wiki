@@ -34,13 +34,13 @@ Default brightness | 0..255 | How bright the LEDs are by default
 Default white | -1..255 | Only applies if you got an RGBW strip
 Default effect ID | 0..57 | Which effect to have by default
 Default effect speed | 0..255 | The speed of the effect animation
-Default effect intensity | 0..255 | How strong the effect is. Only used by a few effects.
-Default secondary RGB(W) | 4x 0..255 | A secondary color is used in many effects.
-Ignore and use current ... | Y/N | Ignore all "Default" fields and set the current light state to boot default
-Turn on after power up | Y/N | After a reset, whether the lights should turn on
-Use Gamma for brightness | Y/N | Will correct the brightness change to make it appear more linear. Advised to leave off.
-Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on.
-Brightness factor | 1..255 | Factor to change master brightness if it is to dim/bright for a certain configuration.
+Default effect intensity | 0..255 | How strong the effect is. Only used by a few effects
+Default secondary RGB(W) | 4x 0..255 | A secondary color that is used in many effects
+Ignore and use current ... | Y/N | Ignore all "Default" fields and set the boot default to the current light state
+Turn on after power up | Y/N | Whether the lights should turn on after a reset
+Use Gamma for brightness | Y/N | Will correct brightness changes to make it appear more linear. Advised to leave off
+Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on
+Brightness factor | 1..255 | Factor to change master brightness if it is to dim/bright for a certain configuration
 Fade Transition | Y/N | Whether to have a smooth fading transitional effect when changing colors/brightness
 Sweep | Y/N | Whether to have a chase effect when changing colors
 Invert | Y/N | Sweep effect will use the other direction
@@ -51,5 +51,18 @@ Fade down | Y/N | Gradually fades down the light over the duration instead of tu
 Default overlay ID | 0..7 | What (clock) overlay to use. This is not fully implemented.
 WARLS offset | -255..255 | How many LEDs the direct UDP input should be shifted
 
+## User Interface settings
 
+This sub-page changes the look of the web interface.
+
+Setting name | Value Range | Description
+|---|---|---|
+Server description | String 0..32 | The name of the device as shown on the top of the UI. Differs from Alexa device name
+Use HSB... | Y/N | There will be Hue/Saturation controls instead of RGB (by default)
+Theme | - | The color theme of the web page
+Custom accent color | String 0..9 | The hex color string of the slider thumbs and activated icons
+Custom background color | String 0..9 | The color of the page background (at the top)
+Custom panel color | String 0..9 | The background color of the control panel in the middle of the page and the settings pages
+Custom text color | String 0..9 | The color of texts and icons
+Custom shadow | String 0..9 | The color of the drop-shadow effect on various elements.
 
