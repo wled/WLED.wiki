@@ -48,7 +48,7 @@ Transition delay | 0..65535 | How many milliseconds the transition lasts
 Timed light duration | 1..255 | How long the nightlight should stay on
 Target brightness | 0..255 | What brightness the light should have after time is over
 Fade down | Y/N | Gradually fades down the light over the duration instead of turning it off at the end
-Default overlay ID | 0..7 | What (clock) overlay to use. This is not fully implemented.
+Default overlay ID | 0..7 | What (clock) overlay to use. This is not fully implemented
 WARLS offset | -255..255 | How many LEDs the direct UDP input should be shifted
 
 ## User Interface settings
@@ -68,7 +68,7 @@ Custom shadow | String 0..9 | The color of the drop-shadow effect on various ele
 
 ## Sync settings
 
-This sub-page configures the communication interfaces of the software.
+This sub-page configures external software synchronization interfaces.
 
 Setting name | Value Range | Description
 |---|---|---|
@@ -81,9 +81,21 @@ Send on direct change | Y/N | Whether to send a sync notification when state cha
 Send on button press | Y/N | Whether to send sync when toggled by button
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
 Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant
-Alexa Invocation name | Y/N | The name you want the device to have for control via Alexa. Choose something easy she can understand.
+Alexa Invocation name | String 1..32 | The name you want the device to have for control via Alexa. Choose something easy she can understand
 
+## Time settings
 
+This sub-page configures automation tasks.
 
-
-This sub-page changes the look of the web interface.
+Setting name | Value Range | Description
+|---|---|---|
+Get time from NTP | Y/N | Whether to get the current time from the internet
+NTP server | String 0..32 | The host name of a custom NTP server
+Time zone | - | Your time zone. Open an issue if yours is unsupported. DST is applied automatically
+Hour/Min offset | 2x -255..255 | Hours and Minutes to offset from local time (eg. if you live in a +30min time zone)
+Current local time | - | The local time the ESP has acquired. If set up correctly, should equal actual time
+API macro fields | 16x String 0..64 | Allows you to define custom API calls which can be triggered by events.
+Alexa On/Off Macros | 2x -1..15 | Which macros to trigger when turning on/off via Alexa. (-1 is default action)
+Button Macro | -1..15 | Macro to trigger if button is short pressed
+Long Press Macro | -1..15 | Macro to trigger if button is long pressed (>0.7s)
+Countdown-Over Macro | -1..15 | Macro to trigger when the countdown is over. Not fully implemented
