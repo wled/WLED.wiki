@@ -80,7 +80,7 @@ Effects | Y/N | Wheter the effect settings should be applied
 Send on direct change | Y/N | Whether to send a sync notification when state changed via web UI or API
 Send on button press | Y/N | Whether to send sync when toggled by button
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
-Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant
+Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant. Requires reboot.
 Alexa Invocation name | String 1..32 | The name you want the device to have for control via Alexa. Choose something easy she can understand
 
 ## Time settings
@@ -99,3 +99,17 @@ Alexa On/Off Macros | 2x -1..15 | Which macros to trigger when turning on/off vi
 Button Macro | -1..15 | Macro to trigger if button is short pressed
 Long Press Macro | -1..15 | Macro to trigger if button is long pressed (>0.7s)
 Countdown-Over Macro | -1..15 | Macro to trigger when the countdown is over. Not fully implemented
+
+## Security settings
+
+This sub-page manages permissions and updates.
+
+Setting name | Value Range | Description
+|---|---|---|
+Enable OTA lock | Y/N | If enabled, no firmware updates may be done via WiFi and some settings can't be changed.
+Passphrase | String 0..32 | To disable OTA lock, you need a password. The default is "wledota". Change it!
+Deny access to WiFi settings | Y/N | Disables changes to WiFi settings while locked
+Disable recovery AP | Y/N | If enabled, the module will not open an Access Point if connection to home WiFi failed.
+Factory reset | Y/N | Deletes all custom settings data (passwords, configuration, macros, presets)
+Manual OTA | - | If OTA is enabled, you can upload new binary firmware
+Enable ArduinoOTA | Y/N | Useful for developers. Be careful, can even be left on when OTA locked!
