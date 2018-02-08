@@ -64,5 +64,26 @@ Custom accent color | String 0..9 | The hex color string of the slider thumbs an
 Custom background color | String 0..9 | The color of the page background (at the top)
 Custom panel color | String 0..9 | The background color of the control panel in the middle of the page and the settings pages
 Custom text color | String 0..9 | The color of texts and icons
-Custom shadow | String 0..9 | The color of the drop-shadow effect on various elements.
+Custom shadow | String 0..9 | The color of the drop-shadow effect on various elements
 
+## Sync settings
+
+This sub-page configures the communication interfaces of the software.
+
+Setting name | Value Range | Description
+|---|---|---|
+On/Off button enabled | Y/N | Whether there is a physical pushbutton connected to GPIO0
+Broadcast UDP port | 1..65535 | All WLED lights you want to group together must have the same
+Receive Brightness | Y/N | If there is a sync notification, whether its brightness should be applied
+Color | Y/N | Whether the color of the synced device should be applied
+Effects | Y/N | Wheter the effect settings should be applied
+Send on direct change | Y/N | Whether to send a sync notification when state changed via web UI or API
+Send on button press | Y/N | Whether to send sync when toggled by button
+Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
+Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant
+Alexa Invocation name | Y/N | The name you want the device to have for control via Alexa. Choose something easy she can understand.
+
+
+
+
+This sub-page changes the look of the web interface.
