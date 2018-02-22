@@ -4,7 +4,7 @@ This page serves as a detailed overview of all changes done since V0.5.0.
 - Added Nightlight user interface page
 - Improved user interface
 - Added Welcome page for new users
-- Added 14 User Interface Themes
+- Added 12 User Interface Themes
 - Added option for custom theme, including font
 - Separated settings page into 6 sub-pages
 - Fixed Favicon not working
