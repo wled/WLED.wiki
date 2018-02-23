@@ -1,12 +1,13 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
-- Multiple control page color themes
+- ~~Multiple control page color themes~~ (implemented in 0.5.0)
 - Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
 - Most Timezones. At the moment, time features only work in Central Europe.
-- Second color default can be set
+- ~~Second color default can be set~~ (implemented in 0.5.0)
+- Support of status LED
 - Limited Synchronization to Philips Hue system
-- Overhaul of Settings for better user experience
-- Setup assistant
+- ~~Overhaul of Settings for better user experience~~ (implemented in 0.5.0)
+- ~~Setup assistant~~ (welcome page instead for now)
 - Option to passwort-protect index, api or settings
 - Captive Portal (DNS server) for Access Point
 - Time controlled API macros for advanced users
