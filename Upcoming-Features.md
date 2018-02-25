@@ -5,6 +5,8 @@ These are currently on my list of what COULD be implemented, there is no guarant
 - Most Timezones. At the moment, time features only work in Central Europe.
 - ~~Second color default can be set~~ (implemented in 0.5.0)
 - Support of status LED
+- Support for more buttons and actions
+- Rotary encoder support
 - Limited Synchronization to Philips Hue system
 - ~~Overhaul of Settings for better user experience~~ (implemented in 0.5.0)
 - ~~Setup assistant~~ (welcome page instead for now)
