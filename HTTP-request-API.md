@@ -22,7 +22,9 @@ Parameter | Value Range | Description | Since Version
 &W= | 0 to 255 | Primary White value | 0.4
 &FX= | 0 to 57 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
-&NL= | 0 or 1 | Nightlight function | 0.3
+&NL= | 0 to 255 | Nightlight active and duration | 0.3
+&NT= | 0 to 255 | Nightlight target brightness | 0.5.0
+&NF= | 0 or 1 | Fade Nightlight | 0.5.0
 
 ## Advanced
 
@@ -32,6 +34,10 @@ Parameter | Value Range | Description | Since Version
 &G2= | 0 to 255 | Secondary Green value | 0.4
 &B2= | 0 to 255 | Secondary Blue value | 0.4
 &W2= | 0 to 255 | Secondary White value | 0.4
+&HU= | 0 to 65535 | Hue | 0.5.1
+&SA= | 0 to 255 | Saturation (only in conjunction with Hue) | 0.5.1
+&MR= | 150 to 500 | Color temparature (Mireds) | 0.5.1 
+&H2 | none | Hue, Saturation, or Temparature will set secondary color | 0.5.1
 &SR= | 0 or 1 | Set Primary/Secondary color to random hue | 0.4
 &SW | none | Set secondary color to white | 0.4
 &SB | none | Set secondary color to black | 0.4
@@ -70,11 +76,19 @@ Parameter | Value Range | Description | Since Version
 &C2= | 0 to 255 | Last LED index | 0.4
 &C0= | 0 to 255 | Starting point, not implemented | 0.4
 
+## Macros
+
+Parameter | Value Range | Description | Since Version
+| --- | --- | --- | --- |
+&MS= | 0 to 16(String 0..64) | Save API macro | 0.5.0
+&M= | 0 to 16 | Apply macro | 0.5.0
+
 ## General and Experimental
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
 &ST= | 32bit | Current UTC time in Unix epoch | 0.4
+&CT= | 32bit | UTC time for countdown end | 0.4
 &MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
 &AX= | 0 to 255 | Debug feature, can be configured for general IO | 0.3
 &IN | none | Server will not respond to this request (internal) | 0.3
@@ -84,5 +98,7 @@ Parameter | Value Range | Description | Since Version
 &L= | 0 to 255 | Lock pixel | 0.4
 &L2= | 0 to 255 | Lock pixel range L to L2 | 0.4
 &UL | none | Unlock instead (used in conjunction with L and L2) | 0.4
-
+&NX= | String 1..6 | Cronixie clockface | 0.4
+&NM= | 0 or 1 | Cronixie Time or Countdown mode | 0.4
+&NB= | 0 or 1 | Cronixie Backlight | 0.4
 
