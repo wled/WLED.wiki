@@ -50,6 +50,7 @@ Parameter | Value Range | Description | Since Version
 &RN= | 0 or 1 | Receive UDP Notifications | 0.3
 &SN= | 0 or 1 | Send UDP Notifications | 0.3
 &NN | none | No notification for this request | 0.3
+&HP= | 0 to 99 | Sets Hue polling light ID (0 is off) | 0.5.1
 
 ## Presets
 
