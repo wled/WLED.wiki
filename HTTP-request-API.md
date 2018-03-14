@@ -42,6 +42,7 @@ Parameter | Value Range | Description | Since Version
 &SB | none | Set secondary color to black | 0.4
 &SP | none | Set secondary color to primary | 0.4
 &SC | none | Swap primary and secondary color | 0.4
+&IX= | 0 to 255 | Effect Intensity | 0.5.0
 
 ## Notifications
 
