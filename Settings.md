@@ -48,7 +48,8 @@ Transition delay | 0..65535 | How many milliseconds the transition lasts
 Timed light duration | 1..255 | How long the nightlight should stay on
 Target brightness | 0..255 | What brightness the light should have after time is over
 Fade down | Y/N | Gradually fades down the light over the duration instead of turning it off at the end
-Default overlay ID | 0..7 | What (clock) overlay to use. This is not fully implemented
+Reverse LED order | Y/N | Mirrors the LEDs (last LED is first)
+Init LEDs after WiFi | Y/N | Enable legacy boot, LEDs turn on after connection
 WARLS offset | -255..255 | How many LEDs the direct UDP input should be shifted
 
 ## User Interface settings
@@ -80,8 +81,18 @@ Effects | Y/N | Wheter the effect settings should be applied
 Send on direct change | Y/N | Whether to send a sync notification when state changed via web UI or API
 Send on button press | Y/N | Whether to send sync when toggled by button
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
-Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant. Requires reboot.
+Send Hue notifications | Y/N | Whether to send sync after a connected Philips light changed
+Send notifications twice | Y/N | Sends notifications twice (if you have issues with UDP packet loss)
+Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant. Requires reboot
 Alexa Invocation name | String 1..32 | The name you want the device to have for control via Alexa. Choose something easy she can understand
+Hue Bridge IP | 4x 0..255 | Your hue bridge IPv4 address. Should be static to avoid reassigning
+Poll Hue light | 0..99 | The ID of the hue lamp you want to sync WLED to
+every x ms | 100..65000 | How often to poll. Smaller numbers decrease lag but might hurt bridge responsiveness
+... | Y/N | Turn polling on/off
+Receive On/Off | Y/N | Turn on/off like the hue light
+Brightness | Y/N | Set brightness to that of the hue light
+Color | Y/N | Set color to that of the hue light
+Hue status | - | Shows the current connection status to a hue bridge
 
 ## Time settings
 
@@ -91,14 +102,19 @@ Setting name | Value Range | Description
 |---|---|---|
 Get time from NTP | Y/N | Whether to get the current time from the internet
 NTP server | String 0..32 | The host name of a custom NTP server
+Use 24h format | Y/N | Use 24h clock format instead of AM/PM
 Time zone | - | Your time zone. Open an issue if yours is unsupported. DST is applied automatically
-Hour/Min offset | 2x -255..255 | Hours and Minutes to offset from local time (eg. if you live in a +30min time zone)
+UTC offset | -65000..65000 | Seconds to offset. If you want e.g. 1h offset, use 3600
 Current local time | - | The local time the ESP has acquired. If set up correctly, should equal actual time
-API macro fields | 16x String 0..64 | Allows you to define custom API calls which can be triggered by events.
-Alexa On/Off Macros | 2x -1..15 | Which macros to trigger when turning on/off via Alexa. (-1 is default action)
-Button Macro | -1..15 | Macro to trigger if button is short pressed
-Long Press Macro | -1..15 | Macro to trigger if button is long pressed (>0.7s)
-Countdown-Over Macro | -1..15 | Macro to trigger when the countdown is over. Not fully implemented
+Clock overlay | - | The special overlay to use. Allows to display a clock on the strip
+Countdown mode | Y/N | Allows to have a visual countdown towards a specific date
+API macro fields | 16x String 0..64 | Allows you to define custom API calls which can be triggered by events
+Boot Macro | 0..16 | Which macro to trigger after WiFi connected (0 is default action)
+Alexa On/Off Macros | 2x 0..16 | Which macros to trigger when turning on/off via Alexa
+Button Macro | 0..16 | Macro to trigger if button is short pressed
+Long Press | 0..16 | Macro to trigger if button is long pressed (>0.7s)
+Countdown-Over Macro | 0..16 | Macro to trigger when the countdown is over
+Timed-Light-Over Macro | 0..16 | Macro to trigger when timed light is done
 
 ## Security settings
 
