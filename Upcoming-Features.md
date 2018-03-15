@@ -23,6 +23,6 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 ## Known Bugs
 
-- LED strip may flicker with ESP32
+- LED strip may flicker with ESP32. See ([#2](../issues/2))
 - After long runtime, module may reboot when loading settings page
 - The mDNS service (led.local) only works with DHCP, not with a static IP
