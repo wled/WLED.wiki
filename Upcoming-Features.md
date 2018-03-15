@@ -2,24 +2,24 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 - ~~Multiple control page color themes~~ (implemented in 0.5.0)
 - Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
-- Most Timezones. At the moment, time features only work in Central Europe.
+- ~~Most Timezones. At the moment, time features only work in Central Europe.~~ (mostly implemented in 0.6.0)
 - ~~Second color default can be set~~ (implemented in 0.5.0)
 - Support of status LED
 - Support for more buttons and actions
 - Rotary encoder support
-- Limited Synchronization to Philips Hue system
+- ~~Limited Synchronization to Philips Hue system~~ (implemented in 0.5.1)
 - ~~Overhaul of Settings for better user experience~~ (implemented in 0.5.0)
 - ~~Setup assistant~~ (welcome page instead for now)
 - Option to passwort-protect index, api or settings
-- Captive Portal (DNS server) for Access Point
+- ~~Captive Portal (DNS server) for Access Point~~ (implemented in 0.6.0)
 - Time controlled API macros for advanced users
-- Macros for Alexa control, button and more
+- ~~Macros for Alexa control, button and more~~ (implemented in 0.6.0)
 - Adapting methods to allow for more than 255 LEDs (may limit to 1024 to avoid heap crash)
 - MQTT support
 - Control via serial interface
 - Android app for easy control
 - More effects and settings for the CRONIXIE clock
-- More button functions than on/off (double click, hold, ...)
+- More button functions than on/off (double click, hold, ...) (long press implemented in 0.6.0)
 
 ## Known Bugs
 
