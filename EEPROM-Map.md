@@ -1,6 +1,7 @@
 The ESP8266 emulates an EEPROM in the SPI flash to save configuration data.
 
-It is currently 1024 bytes in size and laid out in the following way:
+It is currently 3072 bytes in size and laid out in the following way:
+(**this documentation is incomplete at this point, will finish ASAP**)
 
 | Byte Index | Bytes \# | Var Name | Description | Version (EEP) |
 | --- | --- | --- | --- | --- |
