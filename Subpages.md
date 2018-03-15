@@ -7,7 +7,7 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /update | Upload new firmware | Yes | 0.3
 /win | HTTP Request API (since 0.3) | No | 0.3
 /settings | Settings index page | No | 0.2
-/settings/wifi | WiFi Settings page | Configurable | 0.5.0
+/settings/wifi | WiFi Settings page | Cnfg | 0.5.0
 /settings/led | LED Settings page | No | 0.5.0
 /settings/ui | UI Settings page | No | 0.5.0
 /settings/sync | Sync Settings page | No | 0.5.0
