@@ -21,10 +21,13 @@ Byte Index | Var Name | Description | Notifier Version
 9 | effectSpeed | Effect Speed | 0
 10 | white | Primary White Value | 1
 11 | \- | Version Byte*** | 1
-12 | col_sec[0] | Secondary Red Value | 2
-13 | col_sec[1] | Secondary Green Value | 2
-14 | col_sec[2] | Secondary Blue Value | 2
-15 | white_sec | Secondary White Value | 2
+12 | colSec[0] | Secondary Red Value | 2
+13 | colSec[1] | Secondary Green Value | 2
+14 | colSec[2] | Secondary Blue Value | 2
+15 | whiteSec | Secondary White Value | 2
+16 | effectIntensity | Effect Intensity | 3
+17 | transitionDelay | Transition Duration Upper | 4
+18 | transitionDelay | Transition Duration Lower | 4
 
 *The notifier protocol is only used if this byte is 0. Otherwise, the [WARLS direct drive protocol](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control-(WARLS)) will be used.
 
@@ -40,6 +43,7 @@ callMode | Description | Behavior
 4 | Nightlight activated | notifyDirect?
 5 | Other (Req. with &NN) | Do not notify
 6 | Effect changed | notifyDirect?
+7 | Hue light changed | notifyHue?
 
 ***This is the version of the UDP protocol.
 
@@ -48,4 +52,5 @@ UDP Version | Description | WLED Version
 0 | Basic Support | 0.3
 1 | White Value supported | 0.4p
 2 | Secondary Color supported | 0.4
-
+3 | Effect Intensity supported | 0.5.0
+4 | Transition Time supported | 0.6.0
