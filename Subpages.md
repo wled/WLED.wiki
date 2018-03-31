@@ -3,6 +3,7 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 
  Path | Description | OTA rights required | Since version
 | --- | --- | --- | --- |
+/easter | Eggs? | No | 0.6.2
 / | Default UI, index page | No | 0.2
 /update | Upload new firmware | Yes | 0.3
 /win | HTTP Request API (since 0.3) | No | 0.3
