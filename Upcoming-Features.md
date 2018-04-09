@@ -20,6 +20,7 @@ These are currently on my list of what COULD be implemented, there is no guarant
 - Android app for easy control
 - More effects and settings for the CRONIXIE clock
 - More button functions than on/off (double click, hold, ...) (long press implemented in 0.6.0)
+- Ambilight protocol support
 
 ## Known Bugs
 
