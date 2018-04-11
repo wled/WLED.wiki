@@ -3,7 +3,6 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 
  Path | Description | OTA rights required | Since version
 | --- | --- | --- | --- |
-/easter | Eggs? | No | 0.6.2
 / | Default UI, index page | No | 0.2
 /update | Upload new firmware | Yes | 0.3
 /win | HTTP Request API (since 0.3) | No | 0.3
@@ -28,4 +27,5 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /teapot | :) | No | 0.5.0
 /edit | SPIFFS page (if USEFS) | Yes | 0.2
 /list | Lists SPIFFS contents (if USEFS) | Yes | 0.2
+/easter | Joke page | No | 0.6.2 only
 
