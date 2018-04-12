@@ -57,11 +57,19 @@ Parameter | Value Range | Description | Since Version
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
-&PS= | 0 to 25 | Saves current setup to preset | 0.4
+&PS= | 1 to 25 | Saves current setup to preset | 0.4
 &PL= | 0 to 25 | Applies entire preset | 0.4
-&PA= | 0 to 25 | Applies brightness from preset | 0.4
-&PC= | 0 to 25 | Applies colors from preset | 0.4
-&PX= | 0 to 25 | Applies effects from preset | 0.4
+&PA= | 1 to 25 | Applies brightness from preset | 0.4
+&PC= | 1 to 25 | Applies colors from preset | 0.4
+&PX= | 1 to 25 | Applies effects from preset | 0.4
+&CY= | 0 or 1 | Toggle Preset cycle | 0.6.3
+&PA | none | Brightness only cycle modifier | 0.6.3
+&PC | none | Color only cycle modifier | 0.6.3
+&PX | none | Effects only cycle modifier | 0.6.3
+&P1= | 1 to 25 | First cycle preset | 0.6.3
+&P2= | 1 to 25 | Last cycle preset | 0.6.3
+&PT= | 50 to 65000 | Cycle time in each preset (ms) | 0.6.3
+&TT= | 0 to 65000 | Set transition time (ms) | 0.6.3
 
 ## Custom Theater Chase
 To see an effect you need to have one of the effects 53-57!
