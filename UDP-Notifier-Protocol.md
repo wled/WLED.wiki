@@ -44,6 +44,7 @@ callMode | Description | Behavior
 5 | Other (Req. with &NN) | Do not notify
 6 | Effect changed | notifyDirect?
 7 | Hue light changed | notifyHue?
+8 | Preset Cycle active | notifyDirect?
 
 ***This is the version of the UDP protocol.
 
