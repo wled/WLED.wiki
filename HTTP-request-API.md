@@ -23,6 +23,7 @@ Parameter | Value Range | Description | Since Version
 &FX= | 0 to 57 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
 &NL= | 0 to 255 | Nightlight active and duration | 0.3
+&ND | none | Use with &NL=, toggles on but uses default duration | 0.6.3
 &NT= | 0 to 255 | Nightlight target brightness | 0.5.0
 &NF= | 0 or 1 | Fade Nightlight | 0.5.0
 
