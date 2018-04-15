@@ -27,11 +27,12 @@ This sub-page configures the state of your lights.
 
 Setting name | Value Range | Description
 |---|---|---|
-LED count | 1..255 | How many LEDs are in your WS2812B strip
+LED count | 1..1200 | How many LEDs are in your WS2812B strip (max. 600 for ESP32)
+4-channel LEDs (RGBW) | Y/N | Support for SK6812 LEDs with white channel
 Apply preset | 0..25 | Which preset to load at boot (presets can be saved via the "heart" tab in the UI)
 Default RGB | 3x 0..255 | Standard color at startup
 Default brightness | 0..255 | How bright the LEDs are by default
-Default white | -1..255 | Only applies if you got an RGBW strip
+Default white | 0..255 | Only applies if you got an RGBW strip
 Default effect ID | 0..57 | Which effect to have by default
 Default effect speed | 0..255 | The speed of the effect animation
 Default effect intensity | 0..255 | How strong the effect is. Only used by a few effects
