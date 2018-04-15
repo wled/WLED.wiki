@@ -47,7 +47,7 @@ You use an ESP32. The support is not yet finalized and you may run into issues.
 #### Reason 1
 To prevent over-current, by default the LED count is limited to 10.
 If you have more and can power them, go to LED settings and increase the LED count!
-WLED only supports up to 255 individual LEDs right now.
+WLED supports up to 1200 individual LEDs right now.
 
 #### Reason 2
 There is currently a strange bug which may cause LED 3 and 4 to be always off.
