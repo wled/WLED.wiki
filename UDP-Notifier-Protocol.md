@@ -5,7 +5,7 @@ Other modules that listen on this port will set themselves to the same color.
 For interoperability, the protocol was designed so that even modules with different WLED versions can sync.
 Therefore, if a WLED 0.4 system receives a WLED 0.3 UDP notification it will apply the primary color but keep its current secondary color.
 
-The UDP packet is currently 16 bytes long. It is laid out in the following:
+The UDP packet is currently 24 bytes long. It is laid out in the following:
 
 Byte Index | Var Name | Description | Notifier Version
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Byte Index | Var Name | Description | Notifier Version
 16 | effectIntensity | Effect Intensity | 3
 17 | transitionDelay | Transition Duration Upper | 4
 18 | transitionDelay | Transition Duration Lower | 4
+19-23 | - | Zeros | -
 
 *The notifier protocol is only used if this byte is 0. Otherwise, the [WARLS direct drive protocol](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control-(WARLS)) will be used.
 
