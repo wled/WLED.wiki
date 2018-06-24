@@ -64,9 +64,9 @@ Parameter | Value Range | Description | Since Version
 &PC= | 1 to 25 | Applies colors from preset | 0.4
 &PX= | 1 to 25 | Applies effects from preset | 0.4
 &CY= | 0 or 1 | Toggle Preset cycle | 0.6.3
-&PA | none | Brightness only cycle modifier | 0.6.3
-&PC | none | Color only cycle modifier | 0.6.3
-&PX | none | Effects only cycle modifier | 0.6.3
+&PA= | 0 or 1 | Cycle applies brightness | 0.7.0
+&PC= | 0 or 1 | Cycle applies color | 0.7.0
+&PX= | 0 or 1 | Cycle applies effects | 0.7.0
 &P1= | 1 to 25 | First cycle preset | 0.6.3
 &P2= | 1 to 25 | Last cycle preset | 0.6.3
 &PT= | 50 to 65000 | Cycle time in each preset (ms) | 0.6.3
