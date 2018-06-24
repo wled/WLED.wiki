@@ -1,5 +1,9 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
+- Segments
+- Color Palettes
+- White light with color temperature selection
+- Blynk support
 - ~~Multiple control page color themes~~ (implemented in 0.5.0)
 - Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
 - ~~Most Timezones. At the moment, time features only work in Central Europe.~~ (mostly implemented in 0.6.0)
