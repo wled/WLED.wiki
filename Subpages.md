@@ -21,8 +21,8 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /uptime | Returns runtime in ms | No | 0.4
 /freeheap | Returns free memory | No | 0.4
 /power | Returns an estimate of used LED current | No | 0.5.0
-/cleareeprom | Resets to factory defaults | Yes | 0.3
-/down | Kills software. Hard reset required. | Yes | 0.3
+/cleareeprom | Resets to factory defaults | Yes | 0.3-0.6.4
+/down | Kills software. Hard reset required. | Yes | 0.3-0.6.4
 /favicon.ico | Page icon | No | 0.2
 /teapot | :) | No | 0.5.0
 /edit | SPIFFS page (if USEFS) | Yes | 0.2
