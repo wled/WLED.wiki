@@ -62,6 +62,7 @@ This sub-page changes the look of the web interface.
 
 Setting name | Value Range | Description
 |---|---|---|
+User interface mode | - | Auto will serve the mobile UI on Android and iOS devices and the classic UI on others
 Server description | String 0..32 | The name of the device as shown on the top of the UI. Differs from Alexa device name
 Use HSB... | Y/N | There will be Hue/Saturation controls instead of RGB (by default)
 Theme | - | The color theme of the web page
