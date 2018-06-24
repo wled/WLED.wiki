@@ -29,6 +29,7 @@ Setting name | Value Range | Description
 |---|---|---|
 LED count | 1..1200 | How many LEDs are in your WS2812B strip (max. 600 for ESP32)
 4-channel LEDs (RGBW) | Y/N | Support for SK6812 LEDs with white channel
+Auto-calculate white | Y/N | Get white channel from RGB
 Apply preset | 0..25 | Which preset to load at boot (presets can be saved via the "heart" tab in the UI)
 Default RGB | 3x 0..255 | Standard color at startup
 Default brightness | 0..255 | How bright the LEDs are by default
@@ -38,6 +39,7 @@ Default effect speed | 0..255 | The speed of the effect animation
 Default effect intensity | 0..255 | How strong the effect is. Only used by a few effects
 Default secondary RGB(W) | 4x 0..255 | A secondary color that is used in many effects
 Ignore and use current ... | Y/N | Ignore all "Default" fields and set the boot default to the current light state
+Apply preset cycle... | Y/N | The current preset cycle configuration will be used as boot default
 Turn on after power up | Y/N | Whether the lights should turn on after a reset
 Use Gamma for brightness | Y/N | Will correct brightness changes to make it appear more linear. Advised to leave off
 Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on
@@ -52,6 +54,7 @@ Fade down | Y/N | Gradually fades down the light over the duration instead of tu
 Reverse LED order | Y/N | Mirrors the LEDs (last LED is first)
 Init LEDs after WiFi | Y/N | Enable legacy boot, LEDs turn on after connection
 WARLS offset | -255..255 | How many LEDs the direct UDP input should be shifted
+Skip first LED | Y/N | Will turn off 1st LED and shift the remaining by 1 (1st LED used as a signal repeater)
 
 ## User Interface settings
 
