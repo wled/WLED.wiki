@@ -1,7 +1,7 @@
 WLED is an open-source, DIY software. This means all services are hosted locally on your ESP8266.
 Because of this, you can only control your lights from within your local (home) network.
 
-If you need to control WLED from anywhere (the public internet) you can do so in three ways, some requiring additional hardware:
+If you need to control WLED from anywhere (the public internet) you can do so in multiple ways, some requiring additional hardware:
 
 ### 1. Use Blynk
 
