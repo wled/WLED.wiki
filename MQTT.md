@@ -19,10 +19,13 @@ The topic parts [mqttTopic0] and [mqttTopic1] are customizable in Sync settings.
 [mqttTopic1] is intended to control a group of or all WLED devices.  
 Both topics don't send UDP notifications by default, but can be set to do so (e.g. if only one WLED device is connected to the broker and the rest are to be synced via UDP)
 
-Additionally, on light change, WLED will publish to two topics for MQTT clients to know the state of the light.
+Additionally, on light change, WLED will publish to three topics for MQTT clients to know the state of the light.
 
 - **[mqttTopic0]/g**\
   -> Contains current brightness as ASCII number 0-255
+
+- **[mqttTopic0]/c**\
+  -> Contains current color as HEX (#RRGGBB if white is 0, else #WWRRGGBB)
 
 - **[mqttTopic0]/v**\
   -> XML response that is sent after an http API call (contains values such as color and FX)
