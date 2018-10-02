@@ -14,7 +14,7 @@ Else, power-cycle the module manually.
 ### The led.local address (mDNS) does not work.
 
 This only works with Apple devices out of the box. You can install Bonjour to make it work in Windows.
-Furthermore, this only works with DHCP and not when you have configured a static IP.
+For Android there is no convenient way to achieve it, though you can use apps like "Bonjour search" to find the IP.
 
 ### Is it safe to do a port forwarding to the public internet to control the lights from anywhere?
 
@@ -33,13 +33,12 @@ The ESP8266 is a 3.3V microcontroller while the WS2812B LED uses 5V.
 I have personally got away with this in most cases, but you should technically add a level shifter.
 
 #### Reason 2
-You have an incorrect software version.
-- For WS2812B (RGB) use the RGB binary.
-(if you use the source make sure the first line in WS2812FX.h is commented out)
-- For SK2812 (RGBW) use the RGBW binary.
-(or make sure the first line in WS2812FX.h is NOT a comment)
+If they don't flicker, but display funny colors, try switching between RGB/RGBW modes in LED settings.
 
 ####  Reason 3
+On your strip, Red and Green or other colors might be reversed. See #14.
+
+####  Reason 4
 You use an ESP32. The support is not yet finalized and you may run into issues.
 
 ### Not all my LEDs turn on.
