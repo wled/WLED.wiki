@@ -7,4 +7,4 @@ It is recommended to set it to 1000-2000ms.
 
 Due to the nature of the hue protocol, WLED can only sync itself to an native hue bulb. At this time, there is no way to add WLED to the hue bridge and control it individually as if it was a native light. 
 
-This is a beta feature. Please expect that the ESP will reset itself at times when it is active.
+This is a beta feature. Please expect that the ESP will reset itself at times when it is active, also animations will not be as fluent. It is recommended to connect only one ESP to the bridge and sync other WLED devices via UDP to that ESP.
