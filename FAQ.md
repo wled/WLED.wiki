@@ -36,7 +36,7 @@ I have personally got away with this in most cases, but you should technically a
 If they don't flicker, but display funny colors, try switching between RGB/RGBW modes in LED settings.
 
 ####  Reason 3
-On your strip, Red and Green or other colors might be reversed. See #14.
+On your strip, Red and Green or other colors might be reversed. See [#14](https://github.com/Aircoookie/WLED/issues/14).
 
 ####  Reason 4
 You use an ESP32. The support is not yet finalized and you may run into issues.
