@@ -10,8 +10,8 @@ WLED will subscribe to up to six topics to change the state of the lights.
 - **[mqttTopic0]/api**\
   -> Send a call to the API. You may omit the "win" and just send e.g. "FX=73"
 
-- **[mqttTopic1]**\
-- **[mqttTopic1]/col**\
+- **[mqttTopic1]**  
+- **[mqttTopic1]/col**  
 - **[mqttTopic1]/api**
 
 The topic parts [mqttTopic0] and [mqttTopic1] are customizable in Sync settings.
@@ -25,4 +25,4 @@ Additionally, on light change, WLED will publish to two topics for MQTT clients 
   -> Contains current brightness as ASCII number 0-255
 
 - **[mqttTopic0]/v**\
-  -> Contains the XML response that is normally sent after an http API call
+  -> XML response that is sent after an http API call (contains values such as color and FX)
