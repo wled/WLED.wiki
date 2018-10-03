@@ -32,3 +32,4 @@ Additionally, on light change, WLED will publish to three topics for MQTT client
   -> XML response that is sent after an http API call (contains values such as color and FX)
 
 The connection to the MQTT server might cause lag in some circumstances. The boot time of the ESP may also be longer.
+There is no support for encryption at this time.
