@@ -21,16 +21,13 @@ If [mqttTopic1] is left empty, it will not subscribe to anything. An empty [mqtt
 
 UDP notifications will be sent just as if the change was done via the UI or HTTP API. More control over UDP functions from MQTT will be added in the future.
 
-Additionally, on light change, WLED will publish to three topics for MQTT clients to know the state of the light.
+Additionally, on light change, WLED will publish to two topics for MQTT clients to know the state of the light.
 
 - **[mqttTopic0]/g**\
   -> Contains current brightness as ASCII number 0-255
 
 - **[mqttTopic0]/c**\
   -> Contains current color as HEX (#RRGGBB if white is 0, else #WWRRGGBB)
-
-- **[mqttTopic0]/v**\
-  -> XML response that is sent after an http API call (contains values such as color and FX)
 
 The connection to the MQTT server might cause lag in some circumstances. The boot time of the ESP may also be longer.
 There is no support for encryption at this time.
