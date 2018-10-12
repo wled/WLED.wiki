@@ -1,6 +1,6 @@
 WLED's HTTP API allows you to set many properties of your lights, even more than the index page UI supports, via a simple GET web request.
 
-The basic URL scheme is: "[ipadress]/win". This will return an XML file with some current values.
+The basic URL scheme is: "[ipadress]/win". This will return an XML file with some current values (see bottom of page).
 Parameters can be added to control some of the variables.
 - Example (AP): **192.168.4.1/win&A=255** sets the brightness to maximum
 - Example (mdns): **led.local/win&A=255&FX=0** sets the brightness to maximum and the effect to static
@@ -20,7 +20,7 @@ Parameter | Value Range | Description | Since Version
 &G= | 0 to 255 | Primary Green value | 0.2
 &B= | 0 to 255 | Primary Blue value | 0.2
 &W= | 0 to 255 | Primary White value | 0.4
-&FX= | 0 to 57 | LED Effect Index | 0.3
+&FX= | 0 to 73 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
 &NL= | 0 to 255 | Nightlight active and duration | 0.3
 &ND | none | Toggles nightlight on but uses default duration | 0.6.3
@@ -46,6 +46,7 @@ Parameter | Value Range | Description | Since Version
 &SP | none | Set secondary color to primary | 0.4
 &SC | none | Swap primary and secondary color | 0.4
 &IX= | 0 to 255 | Effect Intensity | 0.5.0
+&FP= | 0 to 43 | FastLED Palette | 0.8.0
 
 ## Notifications
 
@@ -113,4 +114,23 @@ Parameter | Value Range | Description | Since Version
 &NX= | String 1..6 | Cronixie clockface | 0.4
 &NM= | 0 or 1 | Cronixie Time or Countdown mode | 0.4
 &NB= | 0 or 1 | Cronixie Backlight | 0.4
+
+## XML response
+This is the XML file sent as response to every API call.
+Parameter | Value Range | Description
+<ac> | 0 to 255 | Master Brightness
+<cl> | 3x 0..255 | Primary Color RGB
+<ns> | 0 or 1 | Notification Sending on
+<nr> | 0 or 1 | Notification Receive on
+<nl> | 0 or 1 | Nightlight active
+<nf> | 0 or 1 | Nightlight Fade on
+<nd> | 0 to 255 | Nightlight delay
+<nt> | 0 to 255 | Nightlight target brightness
+<fx> | 0 to 73 | Effect index
+<sx> | 0 to 255 | Effect speed
+<ix> | 0 to 255 | Effect intensity
+<fp> | 0 to 43 | FastLED palette
+<wv> | -1 to 255 | Primary White value
+<md> | 0 or 1 | RGB or HSB UI mode
+<ds> | String | Server description
 
