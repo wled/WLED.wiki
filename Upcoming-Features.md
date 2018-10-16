@@ -1,9 +1,9 @@
 These are currently on my list of what COULD be implemented, there is no guarantee if and when they will be available!
 
 - Segments
-- Color Palettes
+- Color Palettes (added in 0.8.0, custom ones no yet supported)
 - White light with color temperature selection
-- Blynk support
+- ~~Blynk support~~ (implemented in 0.7.1)
 - ~~Multiple control page color themes~~ (implemented in 0.5.0)
 - Integration of a simple weather API. Will allow for sunset/sunrise automation and LED color based on weather.
 - ~~Most Timezones. At the moment, time features only work in Central Europe.~~ (mostly implemented in 0.6.0)
@@ -16,19 +16,17 @@ These are currently on my list of what COULD be implemented, there is no guarant
 - ~~Setup assistant~~ (welcome page instead for now)
 - Option to passwort-protect index, api or settings
 - ~~Captive Portal (DNS server) for Access Point~~ (implemented in 0.6.0)
-- Time controlled API macros for advanced users
+- ~~Time controlled API macros for advanced users~~ (implemented in 0.8.0)
 - ~~Macros for Alexa control, button and more~~ (implemented in 0.6.0)
 - ~~Adapting methods to allow for more than 255 LEDs~~ (implemented in 0.6.4)
-- MQTT support
+- ~~MQTT support~~ (implemented in 0.8.0)
 - Control via serial interface
 - Android app for easy control
 - More effects and settings for the CRONIXIE clock
 - More button functions than on/off (double click, hold, ...) (long press implemented in 0.6.0)
 - ~~Ambilight protocol support~~ (Adalight implemented in 0.6.4)
 
-## Known Bugs
+## Known Bugs (v0.8.0)
 
-- LED strip may flicker with ESP32. See ([#2](../issues/2))
-- After long runtime, module may reboot when loading settings page
-- The mDNS service (led.local) only works with DHCP, not with a static IP
+- LED strip may flicker with ESP32. See ([#2](../issues/2)) for a workaround
 - Web UI might not load properly. Closing the page, waiting a few seconds, then reloading usually works
