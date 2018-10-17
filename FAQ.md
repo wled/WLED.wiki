@@ -29,16 +29,20 @@ Please make sure you have connected the strip to GPIO2 and it is sufficiently po
 ### My LEDs act funny and flicker randomly.
 
 #### Reason 1
+If you use an external 5V power supply for your LEDs, please connect the GND of power supply, LEDs, and ESP.
+Otherwise, the LEDs can't read the data signal from the ESP.
+
+#### Reason 2
 The ESP8266 is a 3.3V microcontroller while the WS2812B LED uses 5V.
 I have personally got away with this in most cases, but you should technically add a level shifter.
 
-#### Reason 2
+#### Reason 3
 If they don't flicker, but display funny colors, try switching between RGB/RGBW modes in LED settings.
 
-####  Reason 3
+####  Reason 4
 On your strip, Red and Green or other colors might be reversed. See [#14](https://github.com/Aircoookie/WLED/issues/14).
 
-####  Reason 4
+####  Reason 5
 You use an ESP32. The support is not yet finalized and you may run into issues.
 
 ### Not all my LEDs turn on.
@@ -51,3 +55,6 @@ WLED supports up to 1200 individual LEDs right now.
 #### Reason 2
 There is currently a strange bug which may cause LED 3 and 4 to be always off.
 It may be worked around by power-cycling a few times.
+
+#### Reason 3
+An LED in your chain may be broken. Try another strip or removing the first LED that doesn't light up. Make sure you are in solid effect mode and the LED count is set high enough first!
