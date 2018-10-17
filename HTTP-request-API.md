@@ -46,7 +46,7 @@ Parameter | Value Range | Description | Since Version
 &SP | none | Set secondary color to primary | 0.4
 &SC | none | Swap primary and secondary color | 0.4
 &IX= | 0 to 255 | Effect Intensity | 0.5.0
-&FP= | 0 to 43 | FastLED Palette | 0.8.0
+&FP= | 0 to 44 | FastLED Palette | 0.8.0
 
 ## Notifications
 
