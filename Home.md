@@ -13,7 +13,7 @@ For current compiles I use version 2.3.0. There is a bug right now that causes A
 3. In file "wled00.ino", you should change the access point and OTA update passphrases for added security (you can change them later, this is just the "factory default"). Flash the sketch.
 You will need to install the NeoPixelBus library by Makuna, and for 0.8.0+ also FastLED. All other dependencies are included with WLED for convenience.
 
-5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "192.168.4.1". You should also be able to use the embedded DNS server and connect to "ab.cd" or similar domains.
+5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "192.168.4.1". You should also be able to use the embedded DNS server and connect to "wled.me".
 
 6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
