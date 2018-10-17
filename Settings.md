@@ -45,8 +45,6 @@ Use Gamma for brightness | Y/N | Will correct brightness changes to make it appe
 Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on
 Brightness factor | 1..255 | Factor to change master brightness if it is to dim/bright for a certain configuration
 Fade Transition | Y/N | Whether to have a smooth fading transitional effect when changing colors/brightness
-Sweep | Y/N | Whether to have a chase effect when changing colors
-Invert | Y/N | Sweep effect will use the other direction
 Transition delay | 0..65535 | How many milliseconds the transition lasts
 Timed light duration | 1..255 | How long the nightlight should stay on
 Target brightness | 0..255 | What brightness the light should have after time is over
