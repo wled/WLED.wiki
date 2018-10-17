@@ -1,4 +1,7 @@
-WLED offers a way to directly drive the connected LEDs via UDP. The protocol is referred to as WLED [Audio-Reactive-Led-Strip](https://github.com/scottlawsonbc/audio-reactive-led-strip) (WARLS), since the support of that project was its primary goal. However, it can also be used for other realtime applications like an ambilight.
+You can now use WLED with the popular Ambilight software Hyperion.
+Just configure Hyperion to use an UDP device with protocol 0 on port 19446!
+
+Additionally, WLED offers a way to directly drive the connected LEDs via UDP. The protocol is referred to as WLED [Audio-Reactive-Led-Strip](https://github.com/scottlawsonbc/audio-reactive-led-strip) (WARLS), since the support of that project was its primary goal. However, it can also be used for other realtime applications like an ambilight.
 
 WARLS uses the same UDP port the notifier uses (default 21324, can be changed in settings).
 At the moment, the web UI will be disabled while active, the HTTP API, Alexa and button control remains functional.
