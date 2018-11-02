@@ -28,9 +28,10 @@ Byte Index | Var Name | Description | Notifier Version
 16 | effectIntensity | Effect Intensity | 3
 17 | transitionDelay | Transition Duration Upper | 4
 18 | transitionDelay | Transition Duration Lower | 4
-19-23 | - | Zeros | -
+19 | effectPalette | FastLED palette | 5
+20-23 | - | Zeros | -
 
-*The notifier protocol is only used if this byte is 0. Otherwise, the [WARLS direct drive protocol](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control-(WARLS)) will be used.
+*The notifier protocol is only used if this byte is 0. Otherwise, one of the [UDP Realtime](https://github.com/Aircoookie/WLED/wiki/E1.31-&-UDP-Realtime-Control) protocols will be used.
 
 **The callMode variable specifies the reason for the notification.
 Every color update has the potential to trigger a notification.
@@ -46,6 +47,7 @@ callMode | Description | Behavior
 6 | Effect changed | notifyDirect?
 7 | Hue light changed | notifyHue?
 8 | Preset Cycle active | notifyDirect?
+9 | Updated via Blynk | notifyDirect?
 
 ***This is the version of the UDP protocol.
 
