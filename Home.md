@@ -7,7 +7,7 @@ Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266Minim
 
 1. Connect a  WS2812B RGB led strip to GPIO2. Optionally connect a NO-pushbutton to GPIO0 (internal pull-up) and ground.
 
-2. Follow a guide to setup your Arduino client (I am using version 1.8.5) with the ESP8266 libraries.
+2. Follow a guide to setup your Arduino IDE (I am using version 1.8.5) with the ESP8266 libraries.
 For current compiles I use version 2.3.0. There is a bug right now that causes Alexa voice control to probably not work with 2.4.0.
 
 3. In file "wled00.ino", you should change the access point and OTA update passphrases for added security (you can change them later, this is just the "factory default"). Flash the sketch.
