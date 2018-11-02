@@ -58,3 +58,4 @@ UDP Version | Description | WLED Version
 2 | Secondary Color supported | 0.4
 3 | Effect Intensity supported | 0.5.0
 4 | Transition Time supported | 0.6.0
+5 | Palettes supported | 0.8.0
