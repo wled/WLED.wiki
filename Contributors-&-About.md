@@ -30,6 +30,7 @@ Fil
 [E1.31](https://github.com/forkineye/E131) library by forkineye (modified)   
 [PubSubClient](https://github.com/knolleary/pubsubclient) by knolleary (modified)   
 [Espalexa](https://github.com/Aircoookie/Espalexa) by Aircoookie (modified)   
+Many included FastLED effects are modified versions of [kriegsman](https://gist.github.com/kriegsman/)'s gists!
 
 Classic UI icons by [Linearicons](https://linearicons.com) created by [Perxis](https://perxis.com)! 
 
