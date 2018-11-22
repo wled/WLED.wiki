@@ -1,7 +1,7 @@
 This page is to honor the work of all the people who helped to make WLED what it is today!
 
 ### Direct Contributors to WLED code
-[@stormpie](https://github.com/stormpie), the creator of the awesome mobile UI! 
+[@stormpie](https://github.com/stormpie), the creator of the awesome mobile UI!   
 [@wiesendaniel](https://github.com/debsahu) added the configuration for the PlatformIO IDE! 
 
 ### Supporters & Testers
