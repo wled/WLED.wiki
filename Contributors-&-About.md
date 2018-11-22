@@ -2,7 +2,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 
 ### Direct Contributors to WLED code
 [@StormPie](https://github.com/stormpie), the creator of the awesome mobile UI!   
-[@viknet365](https://github.com/iknet365) ported the Meteor effect!   
+[@viknet365](https://github.com/viknet365) ported the Meteor effect!   
 [@wiesendaniel](https://github.com/wiesendaniel) added the configuration for the PlatformIO IDE!   
 
 ### Testing, Contributors and Supporters
@@ -19,7 +19,17 @@ Fil
 [@wcbuerste](https://github.com/wcbuerste)   
 
 ### Used Libraries and Dependencies
-TBD
-
+[ESP8266](https://github.com/esp8266/Arduino)/[ESP32](https://github.com/espressif/arduino-esp32) Arduino Core   
+[NeoPixelBus](https://github.com/svenihoney/NeoPixelBus) by Makuna (svenihoney fork)   
+[FastLED](https://github.com/FastLED/FastLED/) library   
+[WebServer_tng](https://github.com/bbx10/WebServer_tng) by bbx10 (ESP32)   
+[WS2812FX](https://github.com/kitesurfer1404/WS2812FX) by kitesurfer1404 (modified)   
+[IRremoteESP8266](https://github.com/markszabo/IRremoteESP8266) by markszabo (optional)   
+[Timezone](https://github.com/JChristensen/Timezone) by JChristensen   
+[Blynk](https://github.com/blynkkk/blynk-library) library (compacted)   
+[E1.31](https://github.com/forkineye/E131) library by forkineye (modified)   
+[PubSubClient](https://github.com/knolleary/pubsubclient) by knolleary (modified)   
+[Espalexa](https://github.com/Aircoookie/Espalexa) by Aircoookie (modified)   
+UI [Linearicons](https://linearicons.com) created by [Perxis](https://perxis.com)! (CC-BY-SA 4.0)   
 
 If you would like to appear in this list for a contribution you made or be removed from it, feel free to contact me!
