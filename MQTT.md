@@ -1,6 +1,8 @@
 WLED versions from 0.8.0 up are able to connect to an MQTT broker for smart home control.
 Connection to both domains and IP servers is supported on port 1883.
 
+Secure connections are not currently supported. I recommend only connecting to local MQTT brokers.
+
 WLED will subscribe to up to six topics to change the state of the lights.
 
 - **[mqttDeviceTopic]**\
