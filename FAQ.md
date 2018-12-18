@@ -34,7 +34,7 @@ Please make sure you have connected the strip to GPIO2 and it is sufficiently po
 ### My LEDs don't get as bright as they should!
 
 If the brightness slider in the UI is already at maximum, try checking the auto brightness limiter in the LED settings.
-Set the milliamp limit to slightly below the ratng of your power supply.
+Set the milliamp limit to slightly below the rating of your power supply.
 If the LEDs are still too dim or change color towards the end of the strip, there may be a significant voltage drop. Try injecting 5v power at the end or middle of the strip with some appropiate cabling.
 
 ### My LEDs act funny and flicker randomly.
