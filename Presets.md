@@ -1,5 +1,5 @@
 Presets can be used to save your favorite light configurations to apply later.
-You can compare them to "scenes" features preset in some other smart devices.
+You can compare them to the "scenes" feature present in some other smart devices.
 
 There are 24 preset "save slots", 16 of them are available in the mobile UI.
 
