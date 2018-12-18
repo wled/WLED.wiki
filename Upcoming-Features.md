@@ -30,3 +30,4 @@ These are currently on my list of what COULD be implemented, there is no guarant
 
 - LED strip may flicker with ESP32. See ([#2](../issues/2)) for a workaround
 - Web UI might not load properly. Closing the page, waiting a few seconds, then reloading usually works
+- Modules connected via DHCP or ESP32 may disconnect from the network, requiring a manual reset to be reachable again.
