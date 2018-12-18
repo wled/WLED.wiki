@@ -20,6 +20,11 @@ For Android there is no convenient way to achieve it, though you can use apps li
 
 See [this](https://github.com/Aircoookie/WLED/wiki/Security) page.
 
+### My device is unresponsive or animations lag!
+
+You are probably using too many sync interfaces. Please only enable one of Hue sync, MQTT, or Blynk at a time.
+For optimal performance, use two devices and sync them via the UDP notifier.
+
 ## LED issues
 
 ### My LEDs don't turn on at all.
@@ -35,12 +40,15 @@ Otherwise, the LEDs can't read the data signal from the ESP.
 #### Reason 2
 The ESP8266 is a 3.3V microcontroller while the WS2812B LED uses 5V.
 I have personally got away with this in most cases, but you should technically add a level shifter.
+A string of WS2811 did not work in one case (pure static white).
+A possible workaround is chaining a single WS2812B pixel in front and checking "Skip first LED" in the settings.
 
 #### Reason 3
 If they don't flicker, but display funny colors, try switching between RGB/RGBW modes in LED settings.
 
 ####  Reason 4
-On your strip, Red and Green or other colors might be reversed. See [#14](https://github.com/Aircoookie/WLED/issues/14).
+On your strip, Red and Green or other colors might be reversed. You can change the order in LED settings.
+WS2812B and most related chips use GRB, WS2811 uses RGB in most cases.
 
 ####  Reason 5
 You use an ESP32. The support is not yet finalized and you may run into issues.
