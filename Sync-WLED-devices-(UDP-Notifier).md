@@ -1,5 +1,19 @@
-The UDP notifier function of WLED makes it easy to sync multiple lights to the same color.
-When enabled, the module where the value was changed will send an UDP broadcast to a port (default 21324).
+### Usage
+
+The UDP notifier function of WLED makes it easy to sync multiple lights to the same color/effect, enabled by default.
+You can set the specific behavior of it in Sync settings, also you can choose if all aspects or only brightness/color/effects are applied.
+
+Additionally, there is a quick toggle for it in both UIs: 
+ 
+**Classic UI:** The button with the two circular arrows control the sync feature. If the top arrow is lit, the software will accept sync packets from other WLED devices, if the bottom arrow is lit, it will send own changes to other devices.
+
+**Mobile UI:** There is a "Sync Lights" toggle. It will only change whether changes of the current device will be sent to other devices. Sync packets from other ESPs will be received unless disabled in the settings.
+ 
+You can easily group WLED devices (for example all in one room) by changing the UDP port of all devices you want in that group.
+
+### Protocol description
+
+When enabled, the module where a value was changed will send an UDP broadcast to a port (default 21324).
 Other modules that listen on this port will set themselves to the same color.
 
 For interoperability, the protocol was designed so that even modules with different WLED versions can sync.
