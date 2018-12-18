@@ -31,6 +31,12 @@ For optimal performance, use two devices and sync them via the UDP notifier.
 
 Please make sure you have connected the strip to GPIO2 and it is sufficiently powered.
 
+### My LEDs don't get as bright as they should!
+
+If the brightness slider in the UI is already at maximum, try checking the auto brightness limiter in the LED settings.
+Set the milliamp limit to slightly below the ratng of your power supply.
+If the LEDs are still too dim or change color towards the end of the strip, there may be a significant voltage drop. Try injecting 5v power at the end or middle of the strip with some appropiate cabling.
+
 ### My LEDs act funny and flicker randomly.
 
 #### Reason 1
@@ -56,8 +62,11 @@ You use an ESP32. The support is not yet finalized and you may run into issues.
 ### Not all my LEDs turn on.
 
 #### Reason 1
-To prevent over-current, by default the LED count is limited to 10.
+By default the LED count is set to 30.
 If you have more and can power them, go to LED settings and increase the LED count!
+Please also enter the milliamp rating of your 5v power supply for optimal brightness in the field below it.
+Do not increase the mA number if you power LEDs directly from the 5V pin of the ESP!
+
 WLED supports up to 1200 individual LEDs right now.
 
 #### Reason 2
