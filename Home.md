@@ -1,5 +1,7 @@
 # Welcome to the WLED wiki!
 
+If not noted otherwise, all information applies to the latest release (v0.8.2).
+
 ### Quick start guide:
 
 - If you do not plan to change the software, you can use the supplied binary files instead-
