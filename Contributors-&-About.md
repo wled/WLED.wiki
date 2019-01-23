@@ -6,6 +6,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 [@wiesendaniel](https://github.com/wiesendaniel) added the configuration for the PlatformIO IDE!   
 
 ### Testing, Contributors and Supporters
+[@computerfreek274](https://github.com/computerfreek274)  
 [@DaveDischord](https://github.com/davedischord)   
 [@debsahu](https://github.com/debsahu)  
 Dylan   
@@ -13,7 +14,8 @@ Fil
 [@jolll-dk](https://github.com/jolll-dk)   
 [@kayrozen](https://github.com/kayrozen)   
 [@pete111](https://github.com/pete111)   
-[@raymiec](https://github.com/raymiec)   
+[@raymiec](https://github.com/raymiec)  
+[@RaiderXXL](https://github.com/RaiderXXL)   
 [@synssins](https://github.com/synssins)   
 [@toblum](https://github.com/toblum)  
 [@wcbuerste](https://github.com/wcbuerste)   
