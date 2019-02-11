@@ -36,6 +36,7 @@ Heiko
 [Espalexa](https://github.com/Aircoookie/Espalexa) by Aircoookie (modified)   
 Many included FastLED effects are modified versions of [kriegsman](https://gist.github.com/kriegsman/)'s gists!
 
+[![](https://img.shields.io/badge/badges-by%20shields.io-blue.svg?style=flat-square)](https://shields.io)   
 Classic UI icons by [Linearicons](https://linearicons.com) created by [Perxis](https://perxis.com)! 
 
 If you would like to appear in this list for a contribution you made or be removed from it, feel free to contact me!
