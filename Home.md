@@ -10,7 +10,7 @@ Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266Minim
 1. Connect a  WS2812B RGB led strip to GPIO2. Optionally connect a NO-pushbutton to GPIO0 (internal pull-up) and ground.
 
 2. Follow a guide to setup your Arduino IDE (I am using version 1.8.7) with the ESP8266 libraries.
-For current compiles I recommend Arduino core version 2.3.0. There is a bug right now that causes Alexa voice control to probably not work with 2.4.0 (workaround: https://github.com/Aircoookie/Espalexa/issues/6#issuecomment-366533897).
+For current compiles I recommend Arduino core version 2.5.0.
 
 3. In file "wled00.ino", you should change the access point and OTA update passphrases for added security (you can change them later, this is just the "factory default"). Flash the sketch.
 You will need to install the NeoPixelBus library by Makuna, for 0.8.0+ also FastLED, and for 0.8.2+ IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience.
@@ -39,5 +39,3 @@ Now you can go to "<moduleip>/update" to update binary firmware.
 After you are done, it is recommended to lock the OTA function again.
 To do so, tick the checkbox again (you can change the passphrase by typing in a new one now). Reboot.
 If you try to access the update page now, you should see the message "OTA lock active".
-
-OTA will probably fail if the binary image is larger than about 500kB. You are more likely to encounter this issue with ESP8266 core version 2.4.x/2.5.0 because the size is larger. I still recommend 2.3.0.
