@@ -29,6 +29,7 @@ Heiko
 [FastLED](https://github.com/FastLED/FastLED/) library   
 [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP)   
 [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer) by me-no-dev  
+[ArduinoJSON](https://github.com/bblanchon/ArduinoJson) by bblanchon
 [async-mqtt-client](https://github.com/marvinroger/async-mqtt-client) by marvinroger   
 [WS2812FX](https://github.com/kitesurfer1404/WS2812FX) by kitesurfer1404 (modified)   
 [IRremoteESP8266](https://github.com/markszabo/IRremoteESP8266) by markszabo (optional)   
