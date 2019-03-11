@@ -1,7 +1,7 @@
 This page is to honor the work of all the people who helped to make WLED what it is today!
 
 ### Direct Contributors to WLED code
-[@raymiec](https://github.com/raymiec)  is currently working on creating the best clients for Android and iOS!
+[@raymiec](https://github.com/raymiec)  is currently working on creating the best clients for Android and iOS!   
 [@StormPie](https://github.com/stormpie), the creator of the awesome mobile UI!   
 [@viknet365](https://github.com/viknet365) ported the Meteor effect!   
 [@wiesendaniel](https://github.com/wiesendaniel) added the configuration for the PlatformIO IDE!   
