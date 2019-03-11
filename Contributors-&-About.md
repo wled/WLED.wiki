@@ -17,6 +17,7 @@ Heiko
 [@jolll-dk](https://github.com/jolll-dk)   
 [@kayrozen](https://github.com/kayrozen)   
 [@MatFl](https://github.com/MatFl)   
+Pat   
 [@pete111](https://github.com/pete111)   
 [@raymiec](https://github.com/raymiec)  
 [@synssins](https://github.com/synssins)   
