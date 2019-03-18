@@ -1,15 +1,16 @@
 This page is to honor the work of all the people who helped to make WLED what it is today!
 
-### Direct Contributors to WLED code
+### Direct Contributors to WLED code   
+[@debsahu](https://github.com/debsahu) provided the HomeAssistant autodiscovery and a lot of help with PIO!
 [@raymiec](https://github.com/raymiec)  is currently working on creating the best clients for Android and iOS!   
 [@StormPie](https://github.com/stormpie), the creator of the awesome mobile UI!   
 [@viknet365](https://github.com/viknet365) ported the Meteor effect!   
 [@wiesendaniel](https://github.com/wiesendaniel) added the configuration for the PlatformIO IDE!   
+[@YeonV](https://github.com/YeonV) provided the initial HomeAssistant MQTT light config!
 
 ### Testing, Contributors and Supporters
 [@computerfreek274](https://github.com/computerfreek274)  
-[@DaveDischord](https://github.com/davedischord)   
-[@debsahu](https://github.com/debsahu)   
+[@DaveDischord](https://github.com/davedischord)     
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
 Dylan   
