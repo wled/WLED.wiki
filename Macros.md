@@ -1,7 +1,7 @@
 You are able to set custom actions ("Macros") in Time & Macro settings for the following events:
 
 - Specific time of day
-- Button short/long press
+- Button short/long/double press
 - HTTP API call executing a macro with "&M="
 - Alexa On/Off
 - Countdown over
