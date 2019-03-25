@@ -2,6 +2,7 @@ WLED versions from 0.8.0 up are able to connect to an MQTT broker for smart home
 Connection to both domains and IP servers is supported on port 1883.
 
 Secure connections are not currently supported. I recommend only connecting to local MQTT brokers.
+From v0.8.4 on, WLED supports MQTT autodiscovery by the HomeAssistant software. 
 
 WLED will subscribe to up to six topics to change the state of the lights.
 
@@ -21,9 +22,9 @@ If [mqttGroupTopic] is left empty, it will not subscribe to anything. An empty [
 [mqttDeviceTopic] is intended to be unique to one WLED device and just control that device.  
 [mqttGroupTopic] is intended to control a group of or all WLED devices. 
 
-UDP notifications will be sent just as if the change was done via the UI or HTTP API. More control over UDP functions from MQTT will be added in the future.
+UDP notifications will be sent just as if the change was done via the UI or HTTP API.
 
-Additionally, on light change, WLED will publish to two topics for MQTT clients to know the state of the light.
+Additionally, on light change, WLED will publish to 3 topics for MQTT clients to query the state of the light.
 
 - **[mqttDeviceTopic]/g**\
   -> Contains current brightness as ASCII number 0-255
@@ -31,5 +32,7 @@ Additionally, on light change, WLED will publish to two topics for MQTT clients 
 - **[mqttDeviceTopic]/c**\
   -> Contains current color as HEX (#RRGGBB if white is 0, else #WWRRGGBB)
 
-The connection to the MQTT server might cause lag in some circumstances. The boot time of the ESP may also be longer.
+- **[mqttDeviceTopic]/v**\
+  -> Contains XML API response (same as HTTP API)
+
 There is no support for authentication/encryption at this time.
