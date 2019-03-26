@@ -6,6 +6,7 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 / | Default UI, index page | No | 0.2
 /update | Upload new firmware | Yes | 0.3
 /win | HTTP Request API (since 0.3) | No | 0.3
+/json | JSON API | No | 0.8.4
 /settings | Settings index page | No | 0.2
 /settings/wifi | WiFi Settings page | Cnfg | 0.5.0
 /settings/led | LED Settings page | No | 0.5.0
@@ -20,12 +21,12 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /build | Returns details about the build | No | 0.5.0
 /uptime | Returns runtime in ms | No | 0.4
 /freeheap | Returns free memory | No | 0.4
-/power | Returns an estimate of used LED current | No | 0.5.0
-/cleareeprom | Resets to factory defaults | Yes | 0.3-0.6.4
-/down | Kills software. Hard reset required. | Yes | 0.3-0.6.4
 /favicon.ico | Page icon | No | 0.2
 /teapot | :) | No | 0.5.0
 /edit | SPIFFS page (if USEFS) | Yes | 0.2
-/list | Lists SPIFFS contents (if USEFS) | Yes | 0.2
+/list | Lists SPIFFS contents (if USEFS) | Yes | 0.2-0.8.3
 /easter | Joke page | No | 0.6.2 only
+/power | Returns an estimate of used LED current | No | 0.5.0-0.8.3
+/cleareeprom | Resets to factory defaults | Yes | 0.3-0.6.4
+/down | Kills software. Hard reset required. | Yes | 0.3-0.6.4
 
