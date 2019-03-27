@@ -169,5 +169,5 @@ uptime | uint32 | Time since the last boot/reset in seconds.
 opt | uint16 | Used for debugging purposes only.
 brand | string | The producer/vendor of the light. Always `WLED` for standard installations.
 product | string | The product name. Always `DIY light` for standard installations.
-btype | string | The origin of the build. `src` if a release version is compiled from source, `bin` for an official release image, `dev` for a development build (regardless of src/bin origin) and `exp` for experimental versions.
+btype | string | The origin of the build. `src` if a release version is compiled from source, `bin` for an official release image, `dev` for a development build (regardless of src/bin origin) and `exp` for experimental versions. `ogn` if the image is flashed to hardware by the vendor.
 mac | string | The hexadecimal hardware MAC address of the light, lowercase and without colons.
