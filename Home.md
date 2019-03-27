@@ -40,3 +40,5 @@ Now you can go to "<moduleip>/update" to update binary firmware.
 After you are done, it is recommended to lock the OTA function again.
 To do so, tick the checkbox again (you can change the passphrase by typing in a new one now). Reboot.
 If you try to access the update page now, you should see the message "OTA lock active".
+
+Method 3: ArduinoOTA is also supported.
