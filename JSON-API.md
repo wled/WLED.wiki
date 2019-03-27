@@ -129,7 +129,16 @@ Notice: _start_, _stop_, and _len_ are not settable in  0.8.4. Any segment with 
 
 | JSON key | Value range | Description
 | --- | --- | --- |
-id | 0 to info.maxseg-1 | Zero-indexed ID of the segment. May be omitted, in that case the ID will be inferred from the order of the segment objects in the _seg_ array. As such, not included in state response.
-start | 0 to info.leds.count-1 | LED the segment starts at.
-stop | 0 to info.leds.count | LED the segments stops at, not included in range. If _stop_ is set to a lower or equal value than _start_ (setting to `0` is recommended), the segment is invalidated and deleted.
+id | 0 to info.maxseg -1 | Zero-indexed ID of the segment. May be omitted, in that case the ID will be inferred from the order of the segment objects in the _seg_ array. As such, not included in state response.
+start | 0 to info.leds.count -1 | LED the segment starts at.
+stop | 0 to info.leds.count | LED the segment stops at, not included in range. If _stop_ is set to a lower or equal value than _start_ (setting to `0` is recommended), the segment is invalidated and deleted.
 len | 0 to info.leds.count | Length of the segment (_stop_ - _start_). _stop_ has preference, so if it is included, _len_ is ignored.
+col | Array of colors | Array that has up to 3 color arrays as elements, the primary, secondary (background) and tertiary colors of the segment. Each color is an array of 3 or 4 bytes, which represent an RGB(W) color.
+fx | 0 to info.fxcount -1 | ID of the effect.
+sx | 0 to 255 | Relative effect speed
+ix | 0 to 255 | Effect intensity
+pal | 0 to info.palcount -1 | ID of the color palette
+sel | bool | `true` if the segment is selected. Selected segments will have their state (color/FX) updated by APIs that don't support segments (currently any API except this JSON API). If no segment is selected, the first segment (_id_:`0`) will behave as if selected. WLED will report the state of the first (lowest _id_) segment that is selected to APIs (HTTP, MQTT, Blynk...). 0.8.4 will always return `true` in the state response for the only segment object.
+rev | bool | Flips the segment, causing animations to change direction.
+cln | -1 to info.maxseg -1 | Clones the segment with the given _id_, exactly mirroring it's LED contents. If the segment to be cloned is shorter, the remaining LEDs are turned off. If the segment to be cloned is invalid or the _id_ of the segment itself is set, it will reset to `-1`. Not implemented in 0.8.4, always `-1` in state response.
+
