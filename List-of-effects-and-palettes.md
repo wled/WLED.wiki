@@ -35,7 +35,7 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 30 | Chase Rainbow | Like 28 but leaves trail of rainbow behind |
 | 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  |
 | 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind |
-| 33 | Rainbow Runner | Like Chase, but the 2 LED light up in the colors of the rainbow and leave the primary color behind |
+| 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail |
 | 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | -
 | 35 | Traffic Light | Emulates a traffic light |
 | 36 | Sweep Random | Like Sweep but uses random colors |
@@ -63,8 +63,8 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 58 | ICU | Two "eyes" running on opposite sides of the strip | -
 | 59 | Multi Comet | Like Scanner, but creates multiple trails | Fade rate
 | 60 | Dual Scanner | Like Scanner, but with two dots running on opposite sides | Fade rate
-| 61 | Stream 2 | |
-| 62 | Oscillate | The strip is turned off, areas of primary and secondary colors move between opposite ends, combining colors where they touch. |
+| 61 | Stream 2 | lush random hues along the string? |
+| 62 | Oscillate | Areas of primary and secondary colors move between opposite ends, combining colors where they touch |
 | 63 | Pride 2015 | Rainbow cycling with brightness variation |
 | 64 | Juggle | Eight colored dots running, leaving trails | Fade rate
 | 65 | Palette | Running color palette | -
@@ -77,8 +77,22 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 72 | Noise 3 | Noise shift pattern |
 | 73 | Noise 4 | Noise sparkle pattern |
 | 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again | Twinkle rate
-| 75 | Lake |  |
-| 76 | Meteor | The primary color moves over a background of secondary, pulling a "tail" of brighter, desaturated primary color |
-| 77 | Smooth Meteor | Like 76, but smoother :question: |
-| 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again.
-| 79 | Ripple | The strip shows secondary color as background, the primary moves along the strip by fading in |
+| 75 | Lake | Calm palette waving |
+| 76 | Meteor | The primary color creates a trail of randomly decaying color | Fade rade
+| 77 | Smooth Meteor | Smoothly animated meteor | Fade rate
+| 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
+| 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
+
+| Palette ID | Name | Description |
+| ---: | --- | --- |
+0 | Default | The palette is automatically selected depending on the effect. For most effects, this is the primary color
+1 | Random Cycle | The palette changes to a random one every few seconds. Subject to change
+2 | Primary color | A palette consisting only of the primary color
+3 | Based on primary | Consists of the primary color, as well as a slightly desaturated version and black
+4 | Set colors | A palette which is a mixture of all segment colors
+5 | Based on set | Contains primary, secondary colors and a desaturated version
+6 | Party | Rainbow without green hues
+7 | Cloud | Gray-blueish colors
+... | wip |
+44 | Tiamat | A bright meteor with blue, teal and magenta hues
+45 | April Night | Dark blue background with colorful snowflakes
