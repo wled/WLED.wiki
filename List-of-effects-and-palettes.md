@@ -11,16 +11,16 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start | -
 | 7 | Dynamic | Sets each LED to a random color | 0-127: Set single LED 128-255: Set all LEDs
 | 8 | Colorloop | Cycle all LEDs through the rainbow colors | -
-| 9 | Rainbow | Displays rainbow colors along the whole strip | -
-| 10 | Scan | Sets the strip to the secondary color and a single primary colored light wanders between start to end to start |
-| 11 | Dual Scan | Same as 10 but uses two lights starting at both ends |
-| 12 | Fade | Fades between primary and secondary color |
-| 13 | Chase | Primary colored LEDs move across a secondary colored background (ratio 1:2) |
-| 14 | Chase Rainbow | Same as 13 but the primary color is replaced by the colors of the rainbow |
-| 15 | Running |  |
-| 16 | Saw | |
-| 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, resets after 50% :question: are lit primary |
-| 18 | Dissolve | |
+| 9 | Rainbow | Displays rainbow colors along the whole strip | Number of rainbows
+| 10 | Scan | A single primary colored light wanders between start and end | - 
+| 11 | Dual Scan | Same as Scan but uses two lights starting at both ends | -
+| 12 | Fade | Fades smoothly between primary and secondary color | -
+| 13 | Chase | Primary colored LEDs move across a secondary colored background (ratio 1:2) | ?
+| 14 | Chase Rainbow | Same as 13 but the primary color is replaced by the colors of the rainbow | ?
+| 15 | Running | Sine Waves scrolling | Wavelength
+| 16 | Saw | Sawtooth Waves scrolling | Wavelength
+| 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, turns all off | Amount of LEDs turning on
+| 18 | Dissolve | LEDs switch between primary and secondary randomly | Dissolve rate
 | 19 | Dissolve Rnd | |
 | 20 | Sparkle | single random LEDs light up in the primary color for a short time, secondary is background |
 | 21 | Dark Sparkle | All LEDs are lit in the primary color, single random LEDs turn off :question: for a short time |
