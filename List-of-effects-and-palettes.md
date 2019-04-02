@@ -27,7 +27,7 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 22 | Sparkle+ | All LEDs are lit in the primary color, multiple random LEDs turn off for a short time |
 | 23 | Strobe | All LEDs are lit in the secondary color, all LEDs flash in a single short burst in primary color |
 | 24 | Strobe Rainbow | Same as strobe, cycles through the rainbow |
-| 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color |
+| 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color | Amount of bursts
 | 26 | Blink Rainbow | Same as blink, cycles through the rainbow | Blink Duty cycle
 | 27 | Android | Section of varying length running | Maximum section length
 | 28 | Chase | 2 LEDs in primary color move from start to end |
@@ -50,33 +50,33 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 45 | Fire Flicker | LEDs randomly flickering | Flickering intensity
 | 46 | Gradient | Moves a saturation gradient of the primary color along the strip | Gradient width
 | 47 | Loading | Moves a sawtooth pattern along the strip | Width
-| 48 | In Out | Similar to Wipe but starts from the center of the strip and moves to both ends, then back to center |
-| 49 | In In | Like In Out, but always starts from the ends |
-| 50 | Out Out | Like In Out, but turns off from center |
-| 51 | Out In | Like Out Out, but turns off from the ends |
+| 48 | In Out | Similar to Wipe but starts from the center of the strip and moves to both ends, then back to center | -
+| 49 | In In | Like In Out, but always starts from the ends | -
+| 50 | Out Out | Like In Out, but turns off from center | -
+| 51 | Out In | Like Out Out, but turns off from the ends | -
 | 52 | Circus | Pattern of secondary, red and white |
-| 53 | Halloween | Running 2, but always uses orange and secondary color |
-| 54 | Tri Chase |  |
-| 55 | Tri Wipe | Like 3 but turns LEDs off as "third color" |
-| 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off |
-| 57 | Lightning |  |
-| 58 | ICU | |
-| 59 | Multi Comet | |
-| 60 | Dual Scanner |  |
+| 53 | Halloween | Running 2, but always uses orange and purple | -
+| 54 | Tri Chase | Like Chase, but with 3 colors? |
+| 55 | Tri Wipe | Like Wipe but turns LEDs off as "third color" | -
+| 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off | -
+| 57 | Lightning | Short random white strobe similar to a lightning bolt | Amount of strobes
+| 58 | ICU | Two "eyes" running on opposite sides of the strip | -
+| 59 | Multi Comet | Like Scanner, but creates multiple trails | Fade rate
+| 60 | Dual Scanner | Like Scanner, but with two dots running on opposite sides | Fade rate
 | 61 | Stream 2 | |
 | 62 | Oscillate | The strip is turned off, areas of primary and secondary colors move between opposite ends, combining colors where they touch. |
-| 63 | Pride 2015 | Each LED cycles through the colors of the rainbow |
-| 64 | Juggle | |
-| 65 | Palette | |
-| 66 | Fire 2012 | Simulates flickering fire in red and yellow, startin at the start of the strip |
-| 67 | Colorwaves | |
-| 68 | BPM | |
-| 69 | Fill Noise | |
-| 70 | Noise 1 | |
-| 71 | Noise 2 | |
-| 72 | Noise 3 | |
-| 73 | Noise 4 | |
-| 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again |
+| 63 | Pride 2015 | Rainbow cycling with brightness variation |
+| 64 | Juggle | Eight colored dots running, leaving trails | Fade rate
+| 65 | Palette | Running color palette | -
+| 66 | Fire 2012 | Simulates flickering fire in red and yellow |
+| 67 | Colorwaves | Like Pride 2015, but uses palettes |
+| 68 | BPM | Pulses moving back and forth on palette | BPM setting
+| 69 | Fill Noise | Noise pattern |
+| 70 | Noise 1 | Fast Noise shift pattern |
+| 71 | Noise 2 | Fast Noise shift pattern |
+| 72 | Noise 3 | Noise shift pattern |
+| 73 | Noise 4 | Noise sparkle pattern |
+| 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again | Twinkle rate
 | 75 | Lake |  |
 | 76 | Meteor | The primary color moves over a background of secondary, pulling a "tail" of brighter, desaturated primary color |
 | 77 | Smooth Meteor | Like 76, but smoother :question: |
