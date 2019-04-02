@@ -38,7 +38,7 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  |
 | 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind |
 | 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail |
-| 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | -
+| 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | 0-127: Pastel colors 128-255: Saturated colors
 | 35 | Traffic Light | Emulates a traffic light |
 | 36 | Sweep Random | Like Sweep but uses random colors |
 | 37 | Running 2 | Pattern of two LEDs primary and two LEDs secondary moves along the strip | -
@@ -74,12 +74,12 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 67 | Colorwaves | Like Pride 2015, but uses palettes |
 | 68 | BPM | Pulses moving back and forth on palette | BPM setting
 | 69 | Fill Noise | Noise pattern |
-| 70 | Noise 1 | Fast Noise shift pattern |
-| 71 | Noise 2 | Fast Noise shift pattern |
+| 70 | Noise 1 | Fast Noise shift pattern | - 
+| 71 | Noise 2 | Fast Noise shift pattern | - 
 | 72 | Noise 3 | Noise shift pattern |
 | 73 | Noise 4 | Noise sparkle pattern |
 | 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again | Twinkle rate
-| 75 | Lake | Calm palette waving |
+| 75 | Lake | Calm palette waving | - 
 | 76 | Meteor | The primary color creates a trail of randomly decaying color | Fade rade
 | 77 | Smooth Meteor | Smoothly animated meteor | Fade rate
 | 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
