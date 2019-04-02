@@ -123,16 +123,16 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 31 | Jul |
 32 | Grintage |
 33 | Rewhi |
-34 | Tertiary |
-35 | Fire | 
-36 | Icefire | 
-37 | Cyane | 
-38 | Light Pink | 
-39 | Autumn |
-40 | Magenta |
-41 | Magred |
-42 | Yelmag |
-43 | Yelblu |
-44 | Orange & Teal |
+34 | Tertiary | 
+35 | Fire | White, yellow and fading red gradient
+36 | Icefire | Same as Fire, but with blue colors
+37 | Cyane | Desaturated pastel colors
+38 | Light Pink | Desaturated purple hues
+39 | Autumn | Three white fields surrounded by yellow and dim red
+40 | Magenta | White with magenta and blue
+41 | Magred | Magenta and red hues
+42 | Yelmag | Magenta and red hues with a yellow
+43 | Yelblu | Blue with a little yellow
+44 | Orange & Teal | An Orange - Gray - Teal gradient
 45 | Tiamat | A bright meteor with blue, teal and magenta hues
 46 | April Night | Dark blue background with colorful snowflakes
