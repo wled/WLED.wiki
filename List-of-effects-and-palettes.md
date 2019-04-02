@@ -17,36 +17,36 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 10 | Scan | A single primary colored light wanders between start and end | - 
 | 11 | Dual Scan | Same as Scan but uses two lights starting at both ends | -
 | 12 | Fade | Fades smoothly between primary and secondary color | -
-| 13 | Chase | Primary colored LEDs move across a secondary colored background (ratio 1:2) | ?
-| 14 | Chase Rainbow | Same as 13 but the primary color is replaced by the colors of the rainbow | ?
+| 13 | Chase | Pattern of one lit and two unlit LEDs running | -
+| 14 | Chase Rainbow | Same as Chase but uses colors of the rainbow | -
 | 15 | Running | Sine Waves scrolling | Wavelength
 | 16 | Saw | Sawtooth Waves scrolling | Wavelength
 | 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, turns all off | Amount of LEDs turning on
-| 18 | Dissolve | LEDs switch between primary and secondary randomly? | Dissolve rate
-| 19 | Dissolve Rnd | Random colors? | Dissolve rate
-| 20 | Sparkle | Single random LEDs light up in the primary color for a short time, secondary is background | Sparkle rate
-| 21 | Dark Sparkle | All LEDs are lit in the primary color, single random LEDs turn off for a short time | ?
-| 22 | Sparkle+ | All LEDs are lit in the primary color, multiple random LEDs turn off for a short time |
-| 23 | Strobe | All LEDs are lit in the secondary color, all LEDs flash in a single short burst in primary color |
-| 24 | Strobe Rainbow | Same as strobe, cycles through the rainbow |
-| 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color | Amount of bursts
+| 18 | Dissolve | Fills LEDs with primary in random order, then off again | Dissolve rate
+| 19 | Dissolve Rnd | Fills LEDs with random colors in random order, then off again | Dissolve rate
+| 20 | Sparkle | Single random LEDs light up in the primary color for a short time, secondary is background | -
+| 21 | Dark Sparkle | All LEDs are lit in the primary color, single random LEDs turn off for a short time | -
+| 22 | Sparkle+ | All LEDs are lit in the primary color, multiple random LEDs turn off for a short time | -
+| 23 | Strobe | All LEDs are lit in the secondary color, all LEDs flash in a single short burst in primary color | -
+| 24 | Strobe Rainbow | Same as strobe, cycles through the rainbow | -
+| 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color | -
 | 26 | Blink Rainbow | Same as blink, cycles through the rainbow | Blink Duty cycle
 | 27 | Android | Section of varying length running | Maximum section length
-| 28 | Chase | 2 LEDs in primary color move from start to end |
-| 29 | Chase Random | Like Chase but leaves trail of random color |
-| 30 | Chase Rainbow | Like 28 but leaves trail of rainbow behind |
-| 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  |
-| 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind |
+| 28 | Chase | 2 LEDs in primary color running on secondary | -
+| 29 | Chase Random | Like Chase but leaves trail of random color | -
+| 30 | Chase Rainbow | Like 28 but leaves trail of rainbow | -
+| 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  | -
+| 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind | -
 | 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail |
 | 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | 0-127: Pastel colors 128-255: Saturated colors
-| 35 | Traffic Light | Emulates a traffic light |
-| 36 | Sweep Random | Like Sweep but uses random colors |
+| 35 | Traffic Light | Emulates a traffic light | -
+| 36 | Sweep Random | Like Sweep, but uses random colors |
 | 37 | Running 2 | Pattern of two LEDs primary and two LEDs secondary moves along the strip | -
 | 38 | Red & Blue | Running 2, but always uses red and blue | -
-| 39 | Stream | Flush random hues along the string | ?
+| 39 | Stream | Flush bands random hues along the string | Width of each band (lower is wider)
 | 40 | Scanner | Dot moves between ends, leaving behing a fading trail | Fade rate
 | 41 | Lighthouse | Dot moves from start to end, leaving behing a fading trail | Fade rate
-| 42 | Fireworks | Random color blobs light up, then fade again | ?
+| 42 | Fireworks | Random color blobs light up, then fade again | Amount of fireworks
 | 43 | Rain | Like Fireworks, but the blobs move | ?
 | 44 | Merry Christmas | Running 2, but always uses red and green | -
 | 45 | Fire Flicker | LEDs randomly flickering | Flickering intensity
@@ -58,7 +58,7 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 51 | Out In | Like Out Out, but turns off from the ends | -
 | 52 | Circus | Pattern of secondary, red and white |
 | 53 | Halloween | Running 2, but always uses orange and purple | -
-| 54 | Tri Chase | Like Chase, but with 3 colors? |
+| 54 | Tri Chase | Like Chase, but with 3 colors |
 | 55 | Tri Wipe | Like Wipe but turns LEDs off as "third color" | -
 | 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off | -
 | 57 | Lightning | Short random white strobe similar to a lightning bolt | Amount of strobes
@@ -103,27 +103,27 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 11 | Rainbow | Every hue
 12 | Rainbow bands | Rainbow colors with black spots in-between
 13 | Sunset | Dark blue with purple, red and yellow hues
-14 | Rivendell | Dull green colors
-15 | Breeze | ?
-16 | Red & Blue | Well, Red & Blue
-17 | Yellowout | Red, yellow, and black
-18 | Analoguous | Dull yellow mixed with orange?
-19 | Splash |
-20 | Pastel |
-21 | Sunset 2 | 
-22 | Beech | 
-23 | Vintage |
-24 | Departure | 
-25 | Landscape | 
-26 | Beach |
-27 | Sherbet |
-28 | Hult | 
-29 | Hult 64 |
-30 | Drywet |
-31 | Jul |
-32 | Grintage |
-33 | Rewhi |
-34 | Tertiary | 
+14 | Rivendell | Desaturated greens
+15 | Breeze | Teal colors with varying brightness
+16 | Red & Blue | Red running on blue
+17 | Yellowout | Yellow, fading out
+18 | Analoguous | Red running on blue
+19 | Splash | Vibrant pink and magenta
+20 | Pastel | Different hues with very little saturation
+21 | Sunset 2 | Yellow and white runnung on dim blue
+22 | Beech | Different shades of light blue
+23 | Vintage | Warm white running on very dim red
+24 | Departure | Greens and white fading out
+25 | Landscape | Blue, white and green gradient
+26 | Beach | Teal and yellow gradient fading out
+27 | Sherbet | Bright white, pink and mint colors
+28 | Hult | White, magenta and teal
+29 | Hult 64 | Teal and yellow hues
+30 | Drywet | Blue and yellow gradient
+31 | Jul | Pastel green and red 
+32 | Grintage | Yellow fading out
+33 | Rewhi | Bright orange on desaturated purple
+34 | Tertiary | Red, green and blue gradien
 35 | Fire | White, yellow and fading red gradient
 36 | Icefire | Same as Fire, but with blue colors
 37 | Cyane | Desaturated pastel colors
