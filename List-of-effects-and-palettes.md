@@ -1,5 +1,7 @@
 Check back soon! This documentation is scheduled to be completed before the 3rd of April 2019
 
+### Effects
+
 | Effect ID | Name | Description | Intensity slider effect |
 | ---: | --- | --- | --- |
 | 0 | Solid | Solid primary color on all LEDs | - |
@@ -83,6 +85,8 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
 | 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
 
+### Palettes
+
 | Palette ID | Name | Description |
 | ---: | --- | --- |
 0 | Default | The palette is automatically selected depending on the effect. For most effects, this is the primary color
@@ -93,6 +97,42 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 5 | Based on set | Contains primary, secondary colors and a desaturated version
 6 | Party | Rainbow without green hues
 7 | Cloud | Gray-blueish colors
-... | wip |
-44 | Tiamat | A bright meteor with blue, teal and magenta hues
-45 | April Night | Dark blue background with colorful snowflakes
+8 | Lava | Dark red, yellow and bright white
+9 | Ocean | Blue, teal and white colors
+10 | Forest | Yellow and green hues
+11 | Rainbow | Every hue
+12 | Rainbow bands | Rainbow colors with black spots in-between
+13 | Sunset | Dark blue with purple, red and yellow hues
+14 | Rivendell | Dull green colors
+15 | Breeze | ?
+16 | Red & Blue | Well, Red & Blue
+17 | Yellowout | Red, yellow, and black
+18 | Analoguous | Dull yellow mixed with orange?
+19 | Splash |
+20 | Pastel |
+21 | Sunset 2 | 
+22 | Beech | 
+23 | Vintage |
+24 | Departure | 
+25 | Landscape | 
+26 | Beach |
+27 | Sherbet |
+28 | Hult | 
+29 | Hult 64 |
+30 | Drywet |
+31 | Jul |
+32 | Grintage |
+33 | Rewhi |
+34 | Tertiary |
+35 | Fire | 
+36 | Icefire | 
+37 | Cyane | 
+38 | Light Pink | 
+39 | Autumn |
+40 | Magenta |
+41 | Magred |
+42 | Yelmag |
+43 | Yelblu |
+44 | Orange & Teal |
+45 | Tiamat | A bright meteor with blue, teal and magenta hues
+46 | April Night | Dark blue background with colorful snowflakes
