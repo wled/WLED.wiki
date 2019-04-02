@@ -4,14 +4,14 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | ---: | --- | --- | --- |
 | 0 | Solid | Solid primary color on all LEDs | - |
 | 1 | Blink | Blinks between primary and secondary color | Duty cycle of blinking
-| 2 | Breathe | primary color oscillates between dark and bright |
-| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end |
-| 4 | Wipe Random | Same as 3, but uses random colors |
-| 5 | Random Colors | Switches all LEDs to the same random color |
-| 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start |
-| 7 | Dynamic | Sets each LED to a random color |
-| 8 | Colorloop | Fades all LEDs at the same time to a random color |
-| 9 | Rainbow | Displays the colors of the rainbow along the whole strip |
+| 2 | Breathe | Primary color fades between dark and bright | -
+| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end | -
+| 4 | Wipe Random | Same as Wipe, but uses random colors | -
+| 5 | Random Colors | Applies a new random color to all LEDs | -
+| 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start | -
+| 7 | Dynamic | Sets each LED to a random color | 0-127: Set single LED 128-255: Set all LEDs
+| 8 | Colorloop | Cycle all LEDs through the rainbow colors | -
+| 9 | Rainbow | Displays rainbow colors along the whole strip | -
 | 10 | Scan | Sets the strip to the secondary color and a single primary colored light wanders between start to end to start |
 | 11 | Dual Scan | Same as 10 but uses two lights starting at both ends |
 | 12 | Fade | Fades between primary and secondary color |
