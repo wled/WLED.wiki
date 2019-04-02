@@ -20,42 +20,42 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 15 | Running | Sine Waves scrolling | Wavelength
 | 16 | Saw | Sawtooth Waves scrolling | Wavelength
 | 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, turns all off | Amount of LEDs turning on
-| 18 | Dissolve | LEDs switch between primary and secondary randomly | Dissolve rate
-| 19 | Dissolve Rnd | |
-| 20 | Sparkle | single random LEDs light up in the primary color for a short time, secondary is background |
-| 21 | Dark Sparkle | All LEDs are lit in the primary color, single random LEDs turn off :question: for a short time |
-| 22 | Sparkle+ | All LEDs are lit in the primary color, multiple random LEDs turn off :question: for a short time |
+| 18 | Dissolve | LEDs switch between primary and secondary randomly? | Dissolve rate
+| 19 | Dissolve Rnd | Random colors? | Dissolve rate
+| 20 | Sparkle | Single random LEDs light up in the primary color for a short time, secondary is background | Sparkle rate
+| 21 | Dark Sparkle | All LEDs are lit in the primary color, single random LEDs turn off for a short time | ?
+| 22 | Sparkle+ | All LEDs are lit in the primary color, multiple random LEDs turn off for a short time |
 | 23 | Strobe | All LEDs are lit in the secondary color, all LEDs flash in a single short burst in primary color |
-| 24 | Strobe Rainbow | |
+| 24 | Strobe Rainbow | Same as strobe, cycles through the rainbow |
 | 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color |
-| 26 | Blink Rainbow | |
-| 27 | Android | Similar to 10 , but about a third of the strip uses the primary color |
-| 28 | Chase | 2 LEDs in primary color move from start to end, turning the visited LEDs to secondary color |
-| 29 | Chase Random | Like 28 but leaves a random color behind |
-| 30 | Chase Rainbow | Like 28 but leaves the colors of the rainbow behind |
+| 26 | Blink Rainbow | Same as blink, cycles through the rainbow | Blink Duty cycle
+| 27 | Android | Section of varying length running | Maximum section length
+| 28 | Chase | 2 LEDs in primary color move from start to end |
+| 29 | Chase Random | Like Chase but leaves trail of random color |
+| 30 | Chase Rainbow | Like 28 but leaves trail of rainbow behind |
 | 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  |
-| 32 | Chase Flash Rnd | Like 31, but the 2 LEDs flash in random colors an leave a random color behind (restarts after the whole strip has one color) |
-| 33 | Rainbow Runner | Like 28, but the 2 LED light up in the colors of the rainbow and leave the primary color behind |
-| 34 | Colorful | The strip lights up in a color full pattern that repeats over the strip, the pattern changes |
-| 35 | Traffic Light | The secondary color is used as background while other LEDs lights up in red, red+yellow, green or yellow |
-| 36 | Sweep Random | Like 6 but uses random colors |
-| 37 | Running 2 | pattern of two LEDs primary and two LEDs secondary moves along the strip |
-| 38 | Red & Blue | Like 37 but always uses red and blue |
-| 39 | Stream | |
-| 40 | Scanner |  |
-| 41 | Lighthouse | |
-| 42 | Fireworks | The strip is turned off, random parts light up and move then fade again |
-| 43 | Rain | The strip is turned off, random parts light up and fade |
-| 44 | Merry Christmas | Like 37 but always uses red and green |
-| 45 | Fire Flicker |  |
-| 46 | Gradient | Moves a saturation gradient of the primary color across the whole strip |
-| 47 | Loading | |
-| 48 | In Out | Similar to 3 but starts from the center of the strip and moves to both ends, then back to center |
-| 49 | In In | Like 48, but always starts from the ends |
-| 50 | Out Out |  |
-| 51 | Out In | |
-| 52 | Circus | |
-| 53 | Halloween | Like 37 but always uses orange and secondary color |
+| 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind |
+| 33 | Rainbow Runner | Like Chase, but the 2 LED light up in the colors of the rainbow and leave the primary color behind |
+| 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | -
+| 35 | Traffic Light | Emulates a traffic light |
+| 36 | Sweep Random | Like Sweep but uses random colors |
+| 37 | Running 2 | Pattern of two LEDs primary and two LEDs secondary moves along the strip | -
+| 38 | Red & Blue | Running 2, but always uses red and blue | -
+| 39 | Stream | Flush random hues along the string | ?
+| 40 | Scanner | Dot moves between ends, leaving behing a fading trail | Fade rate
+| 41 | Lighthouse | Dot moves from start to end, leaving behing a fading trail | Fade rate
+| 42 | Fireworks | Random color blobs light up, then fade again | ?
+| 43 | Rain | Like Fireworks, but the blobs move | ?
+| 44 | Merry Christmas | Running 2, but always uses red and green | -
+| 45 | Fire Flicker | LEDs randomly flickering | Flickering intensity
+| 46 | Gradient | Moves a saturation gradient of the primary color along the strip | Gradient width
+| 47 | Loading | Moves a sawtooth pattern along the strip | Width
+| 48 | In Out | Similar to Wipe but starts from the center of the strip and moves to both ends, then back to center |
+| 49 | In In | Like In Out, but always starts from the ends |
+| 50 | Out Out | Like In Out, but turns off from center |
+| 51 | Out In | Like Out Out, but turns off from the ends |
+| 52 | Circus | Pattern of secondary, red and white |
+| 53 | Halloween | Running 2, but always uses orange and secondary color |
 | 54 | Tri Chase |  |
 | 55 | Tri Wipe | Like 3 but turns LEDs off as "third color" |
 | 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off |
