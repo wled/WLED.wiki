@@ -1,5 +1,3 @@
-Check back soon! This documentation is scheduled to be completed before the 3rd of April 2019
-
 ### Effects
 
 | Effect ID | Name | Description | Intensity slider effect |
@@ -37,17 +35,17 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 30 | Chase Rainbow | Like 28 but leaves trail of rainbow | -
 | 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  | -
 | 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind | -
-| 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail |
+| 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail | -
 | 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | 0-127: Pastel colors 128-255: Saturated colors
 | 35 | Traffic Light | Emulates a traffic light | -
-| 36 | Sweep Random | Like Sweep, but uses random colors |
+| 36 | Sweep Random | Like Sweep, but uses random colors | -
 | 37 | Running 2 | Pattern of two LEDs primary and two LEDs secondary moves along the strip | -
 | 38 | Red & Blue | Running 2, but always uses red and blue | -
 | 39 | Stream | Flush bands random hues along the string | Width of each band (lower is wider)
 | 40 | Scanner | Dot moves between ends, leaving behing a fading trail | Fade rate
 | 41 | Lighthouse | Dot moves from start to end, leaving behing a fading trail | Fade rate
 | 42 | Fireworks | Random color blobs light up, then fade again | Amount of fireworks
-| 43 | Rain | Like Fireworks, but the blobs move | ?
+| 43 | Rain | Like Fireworks, but the blobs move | Amout of Rain
 | 44 | Merry Christmas | Running 2, but always uses red and green | -
 | 45 | Fire Flicker | LEDs randomly flickering | Flickering intensity
 | 46 | Gradient | Moves a saturation gradient of the primary color along the strip | Gradient width
@@ -56,28 +54,28 @@ Check back soon! This documentation is scheduled to be completed before the 3rd 
 | 49 | In In | Like In Out, but always starts from the ends | -
 | 50 | Out Out | Like In Out, but turns off from center | -
 | 51 | Out In | Like Out Out, but turns off from the ends | -
-| 52 | Circus | Pattern of secondary, red and white |
+| 52 | Circus | Pattern of secondary, red and white | -
 | 53 | Halloween | Running 2, but always uses orange and purple | -
-| 54 | Tri Chase | Like Chase, but with 3 colors |
+| 54 | Tri Chase | Like Chase, but with 3 colors | -
 | 55 | Tri Wipe | Like Wipe but turns LEDs off as "third color" | -
 | 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off | -
 | 57 | Lightning | Short random white strobe similar to a lightning bolt | Amount of strobes
 | 58 | ICU | Two "eyes" running on opposite sides of the strip | -
 | 59 | Multi Comet | Like Scanner, but creates multiple trails | Fade rate
 | 60 | Dual Scanner | Like Scanner, but with two dots running on opposite sides | Fade rate
-| 61 | Stream 2 | lush random hues along the string? |
-| 62 | Oscillate | Areas of primary and secondary colors move between opposite ends, combining colors where they touch |
-| 63 | Pride 2015 | Rainbow cycling with brightness variation |
+| 61 | Stream 2 | Flush random hues along the string | -
+| 62 | Oscillate | Areas of primary and secondary colors move between opposite ends, combining colors where they touch | -
+| 63 | Pride 2015 | Rainbow cycling with brightness variation | -
 | 64 | Juggle | Eight colored dots running, leaving trails | Fade rate
 | 65 | Palette | Running color palette | -
-| 66 | Fire 2012 | Simulates flickering fire in red and yellow |
-| 67 | Colorwaves | Like Pride 2015, but uses palettes |
+| 66 | Fire 2012 | Simulates flickering fire in red and yellow | Sparkling of fire
+| 67 | Colorwaves | Like Pride 2015, but uses palettes | -
 | 68 | BPM | Pulses moving back and forth on palette | BPM setting
-| 69 | Fill Noise | Noise pattern |
+| 69 | Fill Noise | Noise pattern | -
 | 70 | Noise 1 | Fast Noise shift pattern | - 
 | 71 | Noise 2 | Fast Noise shift pattern | - 
-| 72 | Noise 3 | Noise shift pattern |
-| 73 | Noise 4 | Noise sparkle pattern |
+| 72 | Noise 3 | Noise shift pattern | -
+| 73 | Noise 4 | Noise sparkle pattern | -
 | 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again | Twinkle rate
 | 75 | Lake | Calm palette waving | - 
 | 76 | Meteor | The primary color creates a trail of randomly decaying color | Fade rade
