@@ -26,7 +26,7 @@ For current compiles I recommend Arduino core version 2.4.2 (the 2.5.0 core may 
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
-- LwIP variant (if applicable): 2.0 Higher Bandwidth
+- LwIP variant (if applicable): 2.0 Higher Bandwidth (use 1.4 if you experience responsiveness issues)
 - Upload speed: Any, 921600 recommended
 
 ### Software update procedure:
