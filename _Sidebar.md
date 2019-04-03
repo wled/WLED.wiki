@@ -1,14 +1,32 @@
 WIP. Use page links above!
 
 ### Basics
-[Quick Start](https://github.com/Aircoookie/WLED/wiki)
-[FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)
+[FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)   
+[Quick Start](https://github.com/Aircoookie/WLED/wiki)  
+[Settings](https://github.com/Aircoookie/WLED/wiki/Settings) 
 
 ### Features
-[List of effects and palettes](https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)
+[List of effects and palettes](https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)   
+[Macros](https://github.com/Aircoookie/WLED/wiki/Macros)   
+[Presets](https://github.com/Aircoookie/WLED/wiki/Presets)   
+[Webserver sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)   
 
 ### Interfaces
-[Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)
+[Blynk](https://github.com/Aircoookie/WLED/wiki/Blynk)   
+[E1.31 & UDP Realtime Control](https://github.com/Aircoookie/WLED/wiki/E1.31-&-UDP-Realtime-Control)   
+[HTTP Request API](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)   
+[Infrared](https://github.com/Aircoookie/WLED/wiki/Infrared-Control)   
+[JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API)   
+[MQTT](https://github.com/Aircoookie/WLED/wiki/MQTT)   
+[Philips hue sync](https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)   
+[Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
+[WLED UDP sync](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))   
 
 ### Advanced
-[How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)
+[How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   
+[Security](https://github.com/Aircoookie/WLED/wiki/Security)   
+
+### Links
+[Android app](https://play.google.com/store/apps/details?id=com.aircoookie.WLED)   
+[Binaries and releases](https://github.com/Aircoookie/WLED/releases)   
+[Contributors and credits](https://github.com/Aircoookie/WLED/wiki/Contributors-&-About)   
