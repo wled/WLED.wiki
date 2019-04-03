@@ -1,5 +1,3 @@
-WIP. Use page links above!
-
 ### Basics
 [FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)   
 [Quick Start](https://github.com/Aircoookie/WLED/wiki)  
@@ -19,11 +17,11 @@ WIP. Use page links above!
 [JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API)   
 [MQTT](https://github.com/Aircoookie/WLED/wiki/MQTT)   
 [Philips hue sync](https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)   
-[Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
 [WLED UDP sync](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))   
 
 ### Advanced
 [How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   
+[Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
 [Security](https://github.com/Aircoookie/WLED/wiki/Security)   
 
 ### Links
