@@ -16,6 +16,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 Dylan   
 Fil   
 Heiko   
+Jens   
 [@jolll-dk](https://github.com/jolll-dk)   
 [@kayrozen](https://github.com/kayrozen)   
 [@MatFl](https://github.com/MatFl)   
