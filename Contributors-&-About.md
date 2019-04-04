@@ -17,9 +17,9 @@ Dylan
 [@Errurion](https://github.com/Errurion)   
 Fil   
 Heiko   
-[@juanesf](https://github.com/juanesf)   
 Jens   
 [@jolll-dk](https://github.com/jolll-dk)   
+[@juanesf](https://github.com/juanesf)   
 [@kayrozen](https://github.com/kayrozen)   
 [@MatFl](https://github.com/MatFl)   
 Pat   
