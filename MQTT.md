@@ -11,13 +11,13 @@ WLED will subscribe to up to six topics to change the state of the lights.
 - **[mqttDeviceTopic]/col**\
   -> Send color as HEX (#WWRRGGBB or #RRGGBB) or 32bit DEC. Hex has '#','h' or 'H' as prefix.
 - **[mqttDeviceTopic]/api**\
-  -> Send a call to the API. You may omit the "win" and just send e.g. "FX=73"
+  -> Send an API call (using the [HTTP API](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API) syntax). You may omit the "win" and just send e.g. "FX=73"
 
 - **[mqttGroupTopic]**  
 - **[mqttGroupTopic]/col**  
 - **[mqttGroupTopic]/api**
 
-The topic parts [mqttDeviceTopic] and [mqttGroupTopic] are customizable in Sync settings.  
+The topic paths [mqttDeviceTopic] and [mqttGroupTopic] are customizable in Sync settings.  
 If [mqttGroupTopic] is left empty, it will not subscribe to anything. An empty [mqttDeviceTopic] will instead be replaced with the default "wled/macaddr".  
 [mqttDeviceTopic] is intended to be unique to one WLED device and just control that device.  
 [mqttGroupTopic] is intended to control a group of or all WLED devices. 
