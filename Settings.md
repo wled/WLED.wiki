@@ -61,10 +61,10 @@ This sub-page changes the look of the web interface.
 
 Setting name | Value Range | Description
 |---|---|---|
-User interface mode | - | Auto will serve the mobile UI on Android and iOS devices and the classic UI on others
+User interface mode | select | Auto will serve the mobile UI on Android and iOS devices and the classic UI on others
 Server description | String 0..32 | The name of the device as shown on the top of the UI. Differs from Alexa device name
 Use HSB... | Y/N | There will be Hue/Saturation controls instead of RGB (by default)
-Theme | - | The color theme of the web page
+Theme | select | The color theme of the web page
 Custom accent color | String 0..9 | The hex color string of the slider thumbs and activated icons
 Custom background color | String 0..9 | The color of the page background (at the top)
 Custom panel color | String 0..9 | The background color of the control panel in the middle of the page and the settings pages
@@ -77,8 +77,9 @@ This sub-page configures external software synchronization interfaces.
 
 Setting name | Value Range | Description
 |---|---|---|
-On/Off button enabled | Y/N | Whether there is a physical pushbutton connected to GPIO0
-Broadcast UDP port | 1..65535 | All WLED lights you want to group together must have the same
+On/Off button enabled | Y/N | Check if there is a physical pushbutton connected to GPIO0
+Infrared receiver enabled | Y/N | Toggle infrared control
+Broadcast UDP port | 1..65535 | All WLED lights you want to group together must have the same port
 Receive Brightness | Y/N | If there is a sync notification, whether its brightness should be applied
 Color | Y/N | Whether the color of the synced device should be applied
 Effects | Y/N | Wheter the effect settings should be applied
@@ -86,9 +87,21 @@ Send on direct change | Y/N | Whether to send a sync notification when state cha
 Send on button press | Y/N | Whether to send sync when toggled by button
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
 Send Hue notifications | Y/N | Whether to send sync after a connected Philips light changed
+Send Macro notifications | Y/N | Whether to send sync after a macro was triggered
 Send notifications twice | Y/N | Sends notifications twice (if you have issues with UDP packet loss)
+Receive UDP realtime | Y/N | Receive live UDP stream data (DRGB, WARLS, ...)
+Use E1.31 multicast | Y/N | Listen on multicast IP instead of unicast
+E1.31 start universe | 1..63000 | Only applies for multicast. If you want to set different content, set ESPs at least 8 universes apart
+Timeout | 100..65000 | Time after which to resume normal mode once stream has stopped
+Force max brightness | Y/N | Realtime stream with max. brightness (unless limited by power brightness limiter)
+Disable realtime gamma correction | Y/N | Check if your host software does gamma correction already
+Realtime LED offset | -255..255 | Shift the realtime input by how many LEDs 
 Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant. Requires reboot
 Alexa Invocation name | String 1..32 | The name you want the device to have for control via Alexa. Choose something easy she can understand
+Device Auth token | String 40 | You will get this in an e-mail during Blynk setup
+MQTT Broker | IP or String 0..32 | Connect to this host mqtt broker
+Device topic | String 0..32 | MQTT topic unique to this light
+Group topic | String 0..32 | MQTT topic for all lights in a group (room, floor, ...)
 Hue Bridge IP | 4x 0..255 | Your hue bridge IPv4 address. Should be static to avoid reassigning
 Poll Hue light | 0..99 | The ID of the hue lamp you want to sync WLED to
 every x ms | 100..65000 | How often to poll. Smaller numbers decrease lag but might hurt bridge responsiveness
@@ -105,7 +118,6 @@ This sub-page configures automation tasks.
 Setting name | Value Range | Description
 |---|---|---|
 Get time from NTP | Y/N | Whether to get the current time from the internet
-NTP server | String 0..32 | The host name of a custom NTP server
 Use 24h format | Y/N | Use 24h clock format instead of AM/PM
 Time zone | - | Your time zone. Open an issue if yours is unsupported. DST is applied automatically
 UTC offset | -65000..65000 | Seconds to offset. If you want e.g. 1h offset, use 3600
@@ -117,6 +129,7 @@ Boot Macro | 0..16 | Which macro to trigger after WiFi connected (0 is default a
 Alexa On/Off Macros | 2x 0..16 | Which macros to trigger when turning on/off via Alexa
 Button Macro | 0..16 | Macro to trigger if button is short pressed
 Long Press | 0..16 | Macro to trigger if button is long pressed (>0.7s)
+Double press | 0..16 | Macro for double click on button
 Countdown-Over Macro | 0..16 | Macro to trigger when the countdown is over
 Timed-Light-Over Macro | 0..16 | Macro to trigger when timed light is done
 
