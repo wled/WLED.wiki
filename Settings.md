@@ -1,4 +1,4 @@
-As of the full release of WLED 0.5, the settings are split in 5 sub-pages.
+All web configurable settings are split in 5 sub-pages.
 This page is meant to clarify the purpose of each setting.
 
 ## WiFi Settings
@@ -19,7 +19,7 @@ AP SSID | String 0..32 | The name of the ESPs internal WiFi hotspot (Access Poin
 Hide AP name | Y/N | The ESPs Access Point won't appear in WiFi lists of other devices
 AP password | String 0..64 | The password of the ESPs WiFi Access Point
 AP WiFi channel | 1..13 | The 2.4G WiFi band of the AP. For advanced users
-AP IP | - | The Access Point IPv4 address of the ESP (should always be 192.168.4.1)
+AP IP | - | The Access Point IPv4 address of the ESP (is 192.168.4.1 in most cases)
 
 ## LED settings
 
@@ -27,32 +27,33 @@ This sub-page configures the state of your lights.
 
 Setting name | Value Range | Description
 |---|---|---|
-LED count | 1..1200 | How many LEDs are in your WS2812B strip (max. 600 for ESP32)
+LED count | 1..1200 | How many LEDs are in your WS2812B strip
+Maximum current | 300..65000 | Limits brightness to stay close to the limit
 4-channel LEDs (RGBW) | Y/N | Support for SK6812 LEDs with white channel
-Auto-calculate white | Y/N | Get white channel from RGB
-Apply preset | 0..25 | Which preset to load at boot (presets can be saved via the "heart" tab in the UI)
-Default RGB | 3x 0..255 | Standard color at startup
+Color order | select | If your LEDs display incorrect colors (red and green swapped), try changing it
+Auto-calculate white | Y/N | Get white channel from RGB (only applicable for RGBW)
+Apply preset | 0..25 | Preset to load at boot
+Default RGB(W) | 3..4x 0..255 | Standard color at startup
 Default brightness | 0..255 | How bright the LEDs are by default
-Default white | 0..255 | Only applies if you got an RGBW strip
 Default effect ID | 0..57 | Which effect to have by default
 Default effect speed | 0..255 | The speed of the effect animation
 Default effect intensity | 0..255 | How strong the effect is. Only used by a few effects
-Default secondary RGB(W) | 4x 0..255 | A secondary color that is used in many effects
-Ignore and use current ... | Y/N | Ignore all "Default" fields and set the boot default to the current light state
-Apply preset cycle... | Y/N | The current preset cycle configuration will be used as boot default
+Default secondary RGB(W) | 3..4x 0..255 | A secondary color that is used in many effects
+Set current ... as boot default | Y/N | Ignore all "Default" fields and set the boot default to the current light state
+Set current preset cycle... | Y/N | The current preset cycle configuration will be used as boot default
 Turn on after power up | Y/N | Whether the lights should turn on after a reset
 Use Gamma for brightness | Y/N | Will correct brightness changes to make it appear more linear. Advised to leave off
 Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on
 Brightness factor | 1..255 | Factor to change master brightness if it is to dim/bright for a certain configuration
-Fade Transition | Y/N | Whether to have a smooth fading transitional effect when changing colors/brightness
-Transition delay | 0..65535 | How many milliseconds the transition lasts
+Crossfade | Y/N | Whether to have a smooth fading transitional effect when changing colors/brightness
+Transition time | 0..65535 | How many milliseconds the transition lasts
+Enable transition for secondary color | Y/N | 
+Enable Palette transitions | Y/N | Enable transitions for palettes (not affected by transition time)
 Timed light duration | 1..255 | How long the nightlight should stay on
 Target brightness | 0..255 | What brightness the light should have after time is over
 Fade down | Y/N | Gradually fades down the light over the duration instead of turning it off at the end
 Reverse LED order | Y/N | Mirrors the LEDs (last LED is first)
-Init LEDs after WiFi | Y/N | Enable legacy boot, LEDs turn on after connection
-WARLS offset | -255..255 | How many LEDs the direct UDP input should be shifted
-Skip first LED | Y/N | Will turn off 1st LED and shift the remaining by 1 (1st LED used as a signal repeater)
+Skip first LED | Y/N | Will turn off the first LED and shift the remaining by 1 (1st LED used as a signal repeater)
 
 ## User Interface settings
 
