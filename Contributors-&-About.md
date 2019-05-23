@@ -25,6 +25,7 @@ Jens
 Pat   
 [@pete111](https://github.com/pete111)   
 Primoz   
+Stephen   
 [@synssins](https://github.com/synssins)   
 [@toblum](https://github.com/toblum)  
 [@wcbuerste](https://github.com/wcbuerste)   
