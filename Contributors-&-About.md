@@ -29,6 +29,7 @@ Stephen
 [@synssins](https://github.com/synssins)   
 [@toblum](https://github.com/toblum)  
 [@wcbuerste](https://github.com/wcbuerste)   
+[@xxMonkeyxx](https://github.com/xxMonkeyxx)   
 
 ### Used Libraries and Dependencies
 [ESP8266](https://github.com/esp8266/Arduino)/[ESP32](https://github.com/espressif/arduino-esp32) Arduino Core   
