@@ -20,6 +20,7 @@
 [WLED UDP sync](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))   
 
 ### Advanced
+[Home Automation configs][https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems]
 [How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   
 [Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
 [Security](https://github.com/Aircoookie/WLED/wiki/Security)   
