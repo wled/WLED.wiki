@@ -12,7 +12,7 @@ light:
     command_topic: "wled/all"
     brightness_command_topic: "wled/all"
     rgb_command_topic: "wled/all/col"
-    rgb_command_template: "{{ '#%02x%02x%02x' | format(blue, green, red)}}"
+    rgb_command_template: "{{ '#%02x%02x%02x' | format(red, green, blue)}}"
     effect_command_topic : "wled/all/api"
     effect_list:
     - "FX=0"
