@@ -4,7 +4,7 @@ WLED was designed in a way that you should be save to have a [router port forwar
 
 A: If you just operate WLED within a local network and/or with a secured Access Point (change the default password "wled1234"!!) you are fine.
 
-If you have configured a port forwarding to control WLED from outside your local subnet, please make sure the setting "OTA Lock" is enabled and you have changed the default OTA password "wledota"!
+If you have configured a port forwarding to control WLED from outside your local subnet, **please make sure the setting "OTA Lock" is enabled and you have changed the default OTA password "wledota"! Also, NEVER edit sensitive data (like WiFi credentials) while connected via the port forwarding!**
 
 ### 1: Is the connection itself safe?
 
