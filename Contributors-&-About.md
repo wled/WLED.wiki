@@ -23,6 +23,7 @@ Jens
 [@juanesf](https://github.com/juanesf)   
 [@kayrozen](https://github.com/kayrozen)   
 [@MatFl](https://github.com/MatFl)   
+Michael   
 Pat   
 [@pete111](https://github.com/pete111)   
 Primoz   
