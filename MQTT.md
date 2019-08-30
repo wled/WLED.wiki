@@ -1,3 +1,5 @@
+**Notice:** The MQTT implementation is currently being restructured to provide a better experience for users of Home Assistant and other automation. This will be a breaking change, so the documentation below only refers to WLED versions up to and including 0.8.5. For details regarding the rework, please see #207!
+
 WLED versions from 0.8.0 up are able to connect to an MQTT broker for smart home control.
 Connection to both domains and IP servers is supported on port 1883.
 
