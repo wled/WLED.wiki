@@ -14,7 +14,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 [@DaveDischord](https://github.com/davedischord)     
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
-Dylan   
+Dylan L.   
 [@Errurion](https://github.com/Errurion)   
 Fil   
 Heiko   
@@ -23,7 +23,9 @@ Jens
 [@juanesf](https://github.com/juanesf)   
 [@kayrozen](https://github.com/kayrozen)   
 [@MatFl](https://github.com/MatFl)   
-Michael   
+Mark S.   
+Michael A.   
+Michael E.   
 Pat   
 [@pete111](https://github.com/pete111)   
 Primoz   
