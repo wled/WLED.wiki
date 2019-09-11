@@ -32,6 +32,7 @@ Primoz
 Stephen   
 Simon   
 [@synssins](https://github.com/synssins)   
+Thomas S.   
 [@toblum](https://github.com/toblum)  
 [@wcbuerste](https://github.com/wcbuerste)   
 [@xxMonkeyxx](https://github.com/xxMonkeyxx)   
