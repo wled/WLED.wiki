@@ -8,3 +8,4 @@ These are currently on my list of what COULD be implemented, there is no guarant
 - Captive portal
 - New unified UI
 - Settings pages overhaul
+- Rework of WiFi connection logic (reconnect after WiFi or power outage)
