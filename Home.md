@@ -7,14 +7,14 @@ If not noted otherwise, all information applies to the latest release (v0.8.5).
 - If you do not plan to change the software, you can use the supplied [binary files](https://github.com/Aircoookie/WLED/releases) instead-
 Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the bin!
 
-1. Connect a  WS2812B/SK6812/WS2811 RGB(W) led strip to GPIO2. Optionally connect a normally open pushbutton to GPIO0 (internal pull-up) and ground.
+1. Connect a  WS2812B/SK6812/WS2811/WS2813/WS2815 RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 2. Follow a guide to setup your Arduino IDE (I am using version 1.8.7) with the ESP8266 libraries.
 For current compiles I recommend the latest Arduino core version 2.5.2.
 
 3. You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, AsyncTCP, and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 
-5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "4.3.2.1". ("192.168.4.1" for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to "wled.me".
+5. Connect to automatically started WiFi access point `WLED-AP` using the default passwort `wled1234`. Go to the IP `4.3.2.1`. (`192.168.4.1` for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
 
 6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
