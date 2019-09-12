@@ -1,6 +1,6 @@
 # Welcome to the WLED wiki!
 
-If not noted otherwise, all information applies to the latest release (v0.8.4).
+If not noted otherwise, all information applies to the latest release (v0.8.5).
 
 ### Quick start guide:
 
@@ -10,11 +10,11 @@ Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266Minim
 1. Connect a  WS2812B/SK6812/WS2811 RGB(W) led strip to GPIO2. Optionally connect a normally open pushbutton to GPIO0 (internal pull-up) and ground.
 
 2. Follow a guide to setup your Arduino IDE (I am using version 1.8.7) with the ESP8266 libraries.
-For current compiles I recommend Arduino core version 2.4.2 (the 2.5.0 core may have WiFi issues, see https://github.com/esp8266/Arduino/issues/5784).
+For current compiles I recommend the latest Arduino core version 2.5.2.
 
-3. You will need to install the NeoPixelBus library by Makuna (2.4.3), FastLED, ESPAsyncWebServer, AsyncTCP, and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
+3. You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, AsyncTCP, and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 
-5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "192.168.4.1". You should also be able to use the embedded DNS server and connect to "wled.me".
+5. Connect to automatically started WiFi access point "WLED-AP" using default passwort "wled1234". Go to the IP "4.3.2.1". ("192.168.4.1" for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to "wled.me".
 
 6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
@@ -26,7 +26,7 @@ For current compiles I recommend Arduino core version 2.4.2 (the 2.5.0 core may 
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
-- LwIP variant (if applicable): 2.0 Higher Bandwidth (use 1.4 if you experience responsiveness issues)
+- LwIP variant (if applicable): 1.4 Higher Bandwidth (try 2.0 if you experience responsiveness issues)
 - Upload speed: Any, 921600 recommended
 
 ### Software update procedure:
