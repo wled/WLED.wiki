@@ -12,6 +12,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 ### Testing, Contributors and Supporters
 [@computerfreek274](https://github.com/computerfreek274)  
 [@DaveDischord](https://github.com/davedischord)     
+Dinos P.   
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
 Drzzs   
