@@ -23,11 +23,16 @@ For current compiles I recommend the latest Arduino core version 2.5.2.
 8. Have fun with the software!
 
 ### Compile settings:
+ESP8266:
+- Arduino Core v2.5.2
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
 - LwIP variant (if applicable): 1.4 Higher Bandwidth (try 2.0 if you experience responsiveness issues)
 - Upload speed: Any, 921600 recommended
+
+ESP32:
+- Arduino Core v1.0.2 (there seem to be issues with 1.0.3 currently)
 
 ### Software update procedure:
 
