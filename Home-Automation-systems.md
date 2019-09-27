@@ -5,7 +5,9 @@ You can use any API WLED provides (JSON, HTTP, UDP, MQTT), JSON is preferred. Th
 
 ## HomeAssistant
 
-Connection is made via MQTT. In the latest binary, auto-discovery is possible. In case you want to configure the device manually:
+Connection is made via MQTT. In the latest binary, auto-discovery is possible. Make sure that you add
+"discovery: true" in the mqtt section of the configuration.yaml for it to work!
+In case you want to configure the device manually:
 
 ```
 light:
