@@ -21,6 +21,7 @@ e-town
 [@Errurion](https://github.com/Errurion)   
 Fil   
 Heiko   
+James W.   
 Jens   
 [@jolll-dk](https://github.com/jolll-dk)   
 [@juanesf](https://github.com/juanesf)   
