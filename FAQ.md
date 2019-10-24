@@ -75,6 +75,13 @@ WLED supports up to 1200 individual LEDs right now.
 #### Reason 2
 An LED in your chain may be broken. Try another strip or removing the first LED that doesn't light up. Make sure you are in solid effect mode and the LED count is set high enough first!
 
+### How to turn off the bright blue onboard LED?
+
+This LED can be very distracting. Unfortunately it can't easily be disabled as it shares the gpio2/D4 pin with the LED output. Currently there are 3 workarounds:
+- Cover the LED
+- Remove the LED permanently (desolder or apply pressure with e.g. a flathead screwdriver)
+- Use a different `LEDPIN`, although the default is recommended for stable operation
+
 ## General Questions
 
 ### What does the name WLED mean?
