@@ -1,6 +1,6 @@
 # Welcome to the WLED wiki!
 
-If not noted otherwise, all information applies to the latest release (v0.8.5).
+If not noted otherwise, all information applies to the latest release (v0.8.6).
 
 ### Quick start guide:
 
@@ -9,7 +9,7 @@ Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266Minim
 
 1. Connect a  WS2812B/SK6812/WS2811/WS2813/WS2815 RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
-2. Follow a guide to setup your Arduino IDE (I am using version 1.8.7) with the ESP8266 libraries.
+2. Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
 For current compiles I recommend the latest Arduino core version 2.5.2.
 
 3. You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, AsyncTCP, and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
@@ -28,7 +28,7 @@ ESP8266:
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
-- LwIP variant (if applicable): 1.4 Higher Bandwidth (try 2.0 if you experience responsiveness issues)
+- LwIP variant (if applicable): v2 Higher Bandwidth (try 1.4 if you experience stability issues or versions earlier than 0.8.6)
 - Upload speed: Any, 921600 recommended
 
 ESP32:
