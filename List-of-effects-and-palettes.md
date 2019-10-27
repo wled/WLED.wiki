@@ -78,10 +78,14 @@
 | 73 | Noise 4 | Noise sparkle pattern | -
 | 74 | Colortwinkle | LEDs light up randomly in random colors and fade off again | Twinkle rate
 | 75 | Lake | Calm palette waving | - 
-| 76 | Meteor | The primary color creates a trail of randomly decaying color | Fade rade
+| 76 | Meteor | The primary color creates a trail of randomly decaying color | Fade rate
 | 77 | Smooth Meteor | Smoothly animated meteor | Fade rate
 | 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
 | 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
+| 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out | Speed / Density
+| 80 | Twinklecat | Twinkling with fast in / slow out | Speed / Density
+| 81 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
+
 
 ### Palettes
 
