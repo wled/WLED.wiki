@@ -84,7 +84,7 @@
 | 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
 | 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out | Speed / Density
 | 80 | Twinklecat | Twinkling with fast in / slow out | Speed / Density
-| 81 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
+| 81 | Halloween Eyes (0.8.6) | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
 
 
 ### Palettes
