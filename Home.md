@@ -31,6 +31,11 @@ ESP8266:
 - LwIP variant (if applicable): v2 Higher Bandwidth (try 1.4 if you experience stability issues or versions earlier than 0.8.6)
 - Upload speed: Any, 921600 recommended
 
+ESP8266-07 (External Antenna):
+- Variants have 512kB or 1MB flash
+- Be sure to use DOUT mode when flashing
+- Flash Size 512kB/1MB (NO SPIFFS)
+
 ESP32:
 - Arduino Core v1.0.2 (there seem to be issues with 1.0.3 currently)
 
