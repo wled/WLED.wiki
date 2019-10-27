@@ -83,9 +83,9 @@
 | 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
 | 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
 | 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out | Speed / Density
-| 80 | Twinklecat | Twinkling with fast in / slow out | Speed / Density
-| 81 | Halloween Eyes (0.8.6) | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
-
+| 81 | Twinklecat | Twinkling with fast in / slow out | Speed / Density
+| 82 | Halloween Eyes (0.8.6) | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
+NB: when setting macros, increment effect # by one.  
 
 ### Palettes
 
