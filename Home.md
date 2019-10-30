@@ -14,7 +14,7 @@ For current compiles I recommend the latest Arduino core version 2.5.2.
 
 3. You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 
-5. Connect to automatically started WiFi access point `WLED-AP` using the default passwort `wled1234`. Go to the IP `4.3.2.1`. (`192.168.4.1` for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
+5. Connect to automatically started WiFi access point `WLED-AP` using the default password `wled1234`. Go to the IP `4.3.2.1`. (`192.168.4.1` for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
 
 6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
