@@ -5,18 +5,18 @@
 | 0 | Solid | Solid primary color on all LEDs | - |
 | 1 | Blink | Blinks between primary and secondary color | Duty cycle of blinking
 | 2 | Breathe | Primary color fades between dark and bright | -
-| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end | -
-| 4 | Wipe Random | Same as Wipe, but uses random colors | -
-| 5 | Random Colors | Applies a new random color to all LEDs | -
-| 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start | -
+| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end | Smoothness
+| 4 | Wipe Random | Same as Wipe, but uses random colors | Smoothness
+| 5 | Random Colors | Applies a new random color to all LEDs | Duration of fading between colors
+| 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start | Smoothness
 | 7 | Dynamic | Sets each LED to a random color | 0-127: Set single LED 128-255: Set all LEDs
 | 8 | Colorloop | Cycle all LEDs through the rainbow colors | -
 | 9 | Rainbow | Displays rainbow colors along the whole strip | Number of rainbows
 | 10 | Scan | A single primary colored light wanders between start and end | - 
 | 11 | Dual Scan | Same as Scan but uses two lights starting at both ends | -
 | 12 | Fade | Fades smoothly between primary and secondary color | -
-| 13 | Chase | Pattern of one lit and two unlit LEDs running | -
-| 14 | Chase Rainbow | Same as Chase but uses colors of the rainbow | -
+| 13 | Theater | Pattern of one lit and two unlit LEDs running | -
+| 14 | Theater Rainbow | Same as Chase but uses colors of the rainbow | -
 | 15 | Running | Sine Waves scrolling | Wavelength
 | 16 | Saw | Sawtooth Waves scrolling | Wavelength
 | 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, turns all off | Amount of LEDs turning on
@@ -38,15 +38,15 @@
 | 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail | -
 | 34 | Colorful | Shifting Red-Amber-Green-Blue pattern | 0-127: Pastel colors 128-255: Saturated colors
 | 35 | Traffic Light | Emulates a traffic light | -
-| 36 | Sweep Random | Like Sweep, but uses random colors | -
-| 37 | Running 2 | Pattern of two LEDs primary and two LEDs secondary moves along the strip | -
-| 38 | Red & Blue | Running 2, but always uses red and blue | -
+| 36 | Sweep Random | Like Sweep, but uses random colors | Smoothness
+| 37 | Running 2 | Pattern of n LEDs primary and n LEDs secondary moves along the strip | Amount of LEDs lit/unlit
+| 38 | Red & Blue | Running 2, but always uses red and blue | Amount of LEDs lit/unlit
 | 39 | Stream | Flush bands random hues along the string | Width of each band (lower is wider)
 | 40 | Scanner | Dot moves between ends, leaving behing a fading trail | Fade rate
 | 41 | Lighthouse | Dot moves from start to end, leaving behing a fading trail | Fade rate
 | 42 | Fireworks | Random color blobs light up, then fade again | Amount of fireworks
 | 43 | Rain | Like Fireworks, but the blobs move | Amout of Rain
-| 44 | Merry Christmas | Running 2, but always uses red and green | -
+| 44 | Merry Christmas | Running 2, but always uses red and green | Amount of LEDs lit/unlit
 | 45 | Fire Flicker | LEDs randomly flickering | Flickering intensity
 | 46 | Gradient | Moves a saturation gradient of the primary color along the strip | Gradient width
 | 47 | Loading | Moves a sawtooth pattern along the strip | Width
@@ -55,7 +55,7 @@
 | 50 | Out Out | Like In Out, but turns off from center | -
 | 51 | Out In | Like Out Out, but turns off from the ends | -
 | 52 | Circus | Pattern of secondary, red and white | -
-| 53 | Halloween | Running 2, but always uses orange and purple | -
+| 53 | Halloween | Running 2, but always uses orange and purple | Amount of LEDs lit/unlit
 | 54 | Tri Chase | Like Chase, but with 3 colors | -
 | 55 | Tri Wipe | Like Wipe but turns LEDs off as "third color" | -
 | 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off | -
@@ -82,9 +82,9 @@
 | 77 | Smooth Meteor | Smoothly animated meteor | Fade rate
 | 78 | Railway | Shows primary and secondary color on alternating LEDs. All LEDs fade to their opposite color and back again | Duty cycle of fade transition
 | 79 | Ripple | Effect resembling random water ripples | Rate of new ripples
-| 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out | Speed / Density
-| 81 | Twinklecat | Twinkling with fast in / slow out | Speed / Density
-| 82 | Halloween Eyes (0.8.6) | One Pair of blinking eyes at random intervals along strip | Speed (*needs more info)
+| 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out | Density
+| 81 | Twinklecat | Twinkling with fast in / slow out | Density
+| 82 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip | Fading rade of eyes
 
 ### Palettes
 
@@ -137,3 +137,6 @@
 44 | Orange & Teal | An Orange - Gray - Teal gradient
 45 | Tiamat | A bright meteor with blue, teal and magenta hues
 46 | April Night | Dark blue background with colorful snowflakes
+47 | Orangery | Orange and yellow tones
+48 | C9 | Christmas lights palette. Red - amber - green - blue
+49 | Sakura | Pink and rose tones
