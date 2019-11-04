@@ -106,3 +106,10 @@ Config json which is sent via autodiscovery:
 	]
 }
 ```
+## Openhab: 
+Connection is made via MQTT broker & Openhab MQTT Binding (1.x) & binding-mqtt1 - 1.13.0 & WLED 0.8.5 with esp8266 wemos D1 Mini 4MB +WS2812 strip.
+
+Please find the details in 
+https://community.openhab.org/t/wled-please-make-this-work-in-openhab/82783/7?u=sujitrp
+and Config Files on  https://github.com/sujitrp/OPenHab-WLED-configuration-
+
