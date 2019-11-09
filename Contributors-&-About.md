@@ -34,10 +34,12 @@ Jacob D.
 James W.   
 Jens   
 [@jolll-dk](https://github.com/jolll-dk)   
+Joseph S.   
 Josh A.  
 [@juanesf](https://github.com/juanesf)   
 [@kayrozen](https://github.com/kayrozen)   
 Kjell-Einar A.  
+Laurence C.   
 [@MatFl](https://github.com/MatFl)   
 Mark S.   
 Mark V.   
