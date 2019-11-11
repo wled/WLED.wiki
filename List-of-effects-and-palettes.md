@@ -5,7 +5,7 @@
 | 0 | Solid | Solid primary color on all LEDs | - | - |
 | 1 | Blink | Blinks between primary and secondary color | Duty cycle of blinking | ![Gif FX preview ](https://github.com/photocromax/WLED-live-visualizations/blob/master/WLED-gifGenerator/pregen/gif_l45_s5_q10_d10/FX_1.gif)
 | 2 | Breathe | Primary color fades between dark and bright | - | ![Gif FX preview ](https://github.com/photocromax/WLED-live-visualizations/blob/master/WLED-gifGenerator/pregen/gif_l45_s5_q10_d10/FX_2.gif)
-| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end<br> ![Gif FX preview ](https://github.com/photocromax/WLED-live-visualizations/blob/master/WLED-gifGenerator/pregen/gif_l45_s5_q10_d10/FX_3.gif) | Smoothness | test
+| 3 | Wipe | Switches between primary and secondary, switching LEDs one by one, start to end<br> ![Gif FX preview ](https://github.com/photocromax/WLED-live-visualizations/blob/master/WLED-gifGenerator/pregen/gif_l45_s10_q10_d10/FX_3.gif) | Smoothness | test
 | 4 | Wipe Random | Same as Wipe, but uses random colors | Smoothness | ![Gif FX preview ](https://github.com/photocromax/WLED-live-visualizations/blob/master/WLED-gifGenerator/pregen/gif_l45_s5_q10_d10/FX_4.gif)
 | 5 | Random Colors | Applies a new random color to all LEDs | Duration of fading between colors
 | 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start | Smoothness
