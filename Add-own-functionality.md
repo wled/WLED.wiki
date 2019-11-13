@@ -40,3 +40,11 @@ void userLoop()
   }
 }
 ```
+
+### Internal Segments API
+
+TBD
+
+### Create custom effects
+
+TBD
