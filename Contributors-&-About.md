@@ -41,6 +41,7 @@ Josh A.
 Kjell-Einar A.  
 Laurence C.   
 [@MatFl](https://github.com/MatFl)   
+Marc R.   
 Mark S.   
 Mark V.   
 Martin B.   
@@ -53,6 +54,7 @@ Pat
 Primoz   
 Quindor   
 Ruperto C.  
+Scott B.   
 Sergio M.   
 Stephen   
 Simon   
