@@ -34,6 +34,7 @@ Jacob D.
 James W.   
 Jens   
 [@jolll-dk](https://github.com/jolll-dk)   
+Jordan J.  
 Joseph S.   
 Josh A.  
 [@juanesf](https://github.com/juanesf)   
