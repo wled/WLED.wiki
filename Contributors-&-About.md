@@ -15,6 +15,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 Allan McN.  
 Andrew G.  
 Anton A.  
+Bryan H.   
 [@computerfreek274](https://github.com/computerfreek274)  
 Dale L.  
 [@DaveDischord](https://github.com/davedischord)    
