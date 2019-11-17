@@ -37,6 +37,7 @@ itechspar
 Jacob D.   
 James W.   
 Jens   
+Jeremy D.  
 [@jolll-dk](https://github.com/jolll-dk)   
 Jordan J.  
 Joseph S.   
