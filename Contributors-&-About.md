@@ -20,7 +20,9 @@ Bryan H.
 Dale L.  
 [@DaveDischord](https://github.com/davedischord)    
 David C.  
+David M.   
 Dinos P.   
+Donn L.   
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
 DrZzs (Justin A.)   
@@ -33,6 +35,7 @@ Geert De V.
 Graham W.  
 Gunnar B.   
 Heiko   
+[@illuxions](https://github.com/illuxions)
 itechspar   
 Jacob D.   
 James W.   
