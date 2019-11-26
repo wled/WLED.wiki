@@ -60,11 +60,13 @@ Michael E.
 Nigel H.  
 Pat   
 [@pete111](https://github.com/pete111)   
+Petru F.  
 Primoz   
 Quindor   
 Ruperto C.  
 Scott B.   
-Sergio M.   
+Sergio M.  
+Stefan S.  
 Stephen   
 Simon   
 S M Ark.   
