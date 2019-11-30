@@ -84,7 +84,7 @@
 | 79 | Ripple | Effect resembling random water ripples <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_79.gif) | Rate of new ripples
 | 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_80.gif) | Density
 | 81 | Twinklecat | Twinkling with fast in / slow out <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_81.gif) | Density
-| 81 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Fading rade of eyes
+| 82 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Fading rade of eyes
 
 ### Palettes
 
