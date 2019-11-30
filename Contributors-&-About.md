@@ -57,6 +57,7 @@ Martin B.
 Michael A.   
 Michael B.   
 Michael E.   
+Max H.  
 Niels L.   
 Nigel H.  
 Pat   
@@ -75,6 +76,7 @@ S M Ark.
 Thomas S.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
+Vyacheslav A.  
 [@wcbuerste](https://github.com/wcbuerste)   
 [@xxMonkeyxx](https://github.com/xxMonkeyxx)   
 
