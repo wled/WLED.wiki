@@ -74,6 +74,7 @@ Simon
 S M Ark.   
 [@synssins](https://github.com/synssins)   
 Thomas S.   
+Timothy L.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
 Vyacheslav A.  
