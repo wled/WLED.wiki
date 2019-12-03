@@ -39,6 +39,7 @@ Heiko
 itechspar   
 Jacob D.   
 James W.   
+Jason C.   
 Jens   
 Jeremy D.  
 [@jolll-dk](https://github.com/jolll-dk)   
