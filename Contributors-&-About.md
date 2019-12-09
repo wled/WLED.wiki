@@ -86,7 +86,8 @@ Vyacheslav A.
 [ESP8266](https://github.com/esp8266/Arduino)/[ESP32](https://github.com/espressif/arduino-esp32) Arduino Core   
 [NeoPixelBus](https://github.com/svenihoney/NeoPixelBus) by Makuna (svenihoney fork)   
 [FastLED](https://github.com/FastLED/FastLED/) library   
-[ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP)   
+[ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP) by me-no-dev  
+[ESPAsyncUDP](https://github.com/me-no-dev/ESPAsyncUDP) by me-no-dev (as of 0.9.0)  
 [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer) by me-no-dev  
 [ArduinoJSON](https://github.com/bblanchon/ArduinoJson) by bblanchon   
 [async-mqtt-client](https://github.com/marvinroger/async-mqtt-client) by marvinroger   
