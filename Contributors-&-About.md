@@ -28,6 +28,8 @@ Donn L.
 DrZzs (Justin A.)   
 Dylan L.   
 Effectsmeister   
+Eric N.  
+Eric P.  
 e-town   
 [@Errurion](https://github.com/Errurion)   
 Fil   
@@ -62,18 +64,22 @@ Max H.
 Niels L.   
 Nigel H.  
 Pat   
+Paul B.  
 [@pete111](https://github.com/pete111)   
 Petru F.  
 Primoz   
 Quindor   
+Rob K.  
 Ruperto C.  
 Scott B.   
+Self (Discord @tube)  
 Sergio M.  
 Stefan S.  
 Stephen   
 Simon   
 S M Ark.   
 [@synssins](https://github.com/synssins)   
+Teemu H.   
 Thomas S.   
 Timothy L.   
 Tobias B.  
