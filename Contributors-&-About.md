@@ -12,6 +12,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 [@YeonV](https://github.com/YeonV) provided the initial HomeAssistant MQTT light config!
 
 ### Testing, Contributors and Supporters
+47 Products  
 Allan McN.  
 Andrew G.  
 Anton A.  
@@ -23,6 +24,7 @@ David C.
 David M.   
 Dinos P.   
 Donn L.   
+Duane B.   
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
 DrZzs (Justin A.)   
@@ -52,11 +54,14 @@ Josh A.
 [@kayrozen](https://github.com/kayrozen)   
 Kjell-Einar A.  
 Laurence C.   
+Leonhard A.   
 [@MatFl](https://github.com/MatFl)   
 Marc R.   
 Mark S.   
 Mark V.   
 Martin B.   
+Martin H.   
+Martin L.  
 Michael A.   
 Michael B.   
 Michael E.   
@@ -65,6 +70,7 @@ Niels L.
 Nigel H.  
 Pat   
 Paul B.  
+Paul-Christiaan D.  
 [@pete111](https://github.com/pete111)   
 Petru F.  
 Primoz   
@@ -84,6 +90,7 @@ Thomas S.
 Timothy L.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
+Volker B.  
 Vyacheslav A.  
 [@wcbuerste](https://github.com/wcbuerste)   
 [@xxMonkeyxx](https://github.com/xxMonkeyxx)   
