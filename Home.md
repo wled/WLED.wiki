@@ -4,9 +4,9 @@ If not noted otherwise, all information applies to the latest release (v0.9.0-b1
 
 ### Quick start guide:
 
-1. Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
+**1.** Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
-2. Flash the software to your ESP module! There are two options for this step:
+**2.** Flash the software to your ESP module! There are two options for this step:
   <details>
 <summary>I just want to use WLED! (install release binary)</summary>
 
@@ -34,14 +34,12 @@ For current compiles I recommend the latest Arduino core version 2.6.2.
 - You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 </details>
 
-3. Use a WiFi device to connect to the access point `WLED-AP` using the default password `wled1234`.
+**3.** Use a WiFi device to connect to the access point `WLED-AP` using the default password `wled1234`.
 Go to the IP `4.3.2.1` in your browser. You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
 
-4. Click on the cog icon to edit settings like connecting the module to your home WiFi.
+**4.** Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
-7. Check your router device list for the IP of the WLED device inside your local network. For easier discovery, use the WLED app!
-
-8. Have fun with the software!
+**5.** Check your router device list for the IP of the WLED device inside your local network. For easier discovery, use the WLED app! Have fun with the software!
 
 ### Compile settings:
 ESP8266:
