@@ -7,16 +7,35 @@ If not noted otherwise, all information applies to the latest release (v0.8.6).
 - If you do not plan to change the software, you can use the supplied [binary files](https://github.com/Aircoookie/WLED/releases) instead-
 Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the bin!
 
-1. Connect a  WS2812B/SK6812/WS2811/WS2813/WS2815 RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
+1. Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
-2. Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
-For current compiles I recommend the latest Arduino core version 2.5.2.
+2. Flash the software to your ESP module! There are two options for this step:
+<details>
+<summary>I just want to use WLED! (install release binary)</summary>
+- First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
+- Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
+- Exectute this command:
+```
+esptool.py write_flash 0x0 .\WLED_XXX.bin
+```
+- If you experience issues, run this command before trying `write_flash` again (Note: this will erase all settings stored on the ESP!)
+```
+esptool.py erase_flash
+```
+</details>
 
-3. You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
+<details>
+<summary>I want to modify WLED (setup Arduino IDE and compile from source code)</summary>
+- Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
+For current compiles I recommend the latest Arduino core version 2.6.2.
 
-5. Connect to automatically started WiFi access point `WLED-AP` using the default password `wled1234`. Go to the IP `4.3.2.1`. (`192.168.4.1` for versions prior to 0.8.5) You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
+- You will need to install the NeoPixelBus library by Makuna (2.5.1), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
+</details>
 
-6. Click on the cog icon to edit settings like connecting the module to your home WiFi.
+3. Use a WiFi device to connect to the access point `WLED-AP` using the default password `wled1234`.
+Go to the IP `4.3.2.1` in your browser. You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
+
+4. Click on the cog icon to edit settings like connecting the module to your home WiFi.
 
 7. Check your router device list for the IP of the WLED device inside your local network. For easier discovery, use the WLED app!
 
@@ -37,7 +56,7 @@ ESP8266-07 (External Antenna):
 - Flash Size 512kB/1MB (NO SPIFFS)
 
 ESP32:
-- Arduino Core v1.0.2 (there seem to be issues with 1.0.3 currently)
+- Arduino Core v1.0.4
 
 ### Software update procedure:
 
