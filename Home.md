@@ -1,18 +1,17 @@
 # Welcome to the WLED wiki!
 
-If not noted otherwise, all information applies to the latest release (v0.8.6).
+If not noted otherwise, all information applies to the latest release (v0.9.0-b1).
 
 ### Quick start guide:
-
-- If you do not plan to change the software, you can use the supplied [binary files](https://github.com/Aircoookie/WLED/releases) instead-
-Just flash a [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the bin!
 
 1. Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 2. Flash the software to your ESP module! There are two options for this step:
 <details>
 <summary>I just want to use WLED! (install release binary)</summary>
+
 - First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
+- Download the latest [release binary]([binary files](https://github.com/Aircoookie/WLED/releases)) file!
 - Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
 - Exectute this command:
 ```
@@ -22,6 +21,8 @@ esptool.py write_flash 0x0 .\WLED_XXX.bin
 ```
 esptool.py erase_flash
 ```
+
+- You can alternatively use my [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the binary! This requires the Arduino IDE and ESP8266 core installed.
 </details>
 
 <details>
