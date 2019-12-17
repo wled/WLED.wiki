@@ -8,9 +8,7 @@ If not noted otherwise, all information applies to the latest release (v0.9.0-b1
 
 **2.** Flash the software to your ESP module! There are two options for this step:
 <details>
-<summary>I just want to use WLED! (install release binary)</summary>
-
-
+<summary>I just want to use WLED! (install release binary)</summary>  
 - First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
 - Download the latest [release binary]([binary files](https://github.com/Aircoookie/WLED/releases)) file!
 - Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
