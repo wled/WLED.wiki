@@ -7,7 +7,7 @@ If not noted otherwise, all information applies to the latest release (v0.9.0-b1
 **1.** Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 **2.** Flash the software to your ESP module! There are two options for this step:
-- <details>
+<details>
 <summary>I just want to use WLED! (install release binary)</summary>
 
 
@@ -26,7 +26,7 @@ esptool.py erase_flash
 - You can alternatively use my [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the binary! This requires the Arduino IDE and ESP8266 core installed.
 </details>
 
-- <details>
+<details>
 <summary>I want to modify WLED (setup Arduino IDE and compile from source code)</summary>
 
 - Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
