@@ -1,5 +1,5 @@
 This is the sitemap of the module server.
-Access with <ESP-IP>/path (Example: **192.168.8.4/settings**)
+Access with \<ESP-IP\>/path (Example: **192.168.8.4/settings**)
 
  Path | Description | OTA rights required | Since version
 | --- | --- | --- | --- |
