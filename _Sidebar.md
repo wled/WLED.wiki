@@ -7,6 +7,7 @@
 [List of effects and palettes](https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)   
 [Macros](https://github.com/Aircoookie/WLED/wiki/Macros)   
 [Presets](https://github.com/Aircoookie/WLED/wiki/Presets)   
+[Segments](https://github.com/Aircoookie/WLED/wiki/Segments)   
 [Webserver sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)   
 
 ### Interfaces
