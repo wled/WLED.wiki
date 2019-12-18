@@ -50,10 +50,10 @@
 | 45 | Fire Flicker | LEDs randomly flickering <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flickering intensity
 | 46 | Gradient | Moves a saturation gradient of the primary color along the strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Gradient width
 | 47 | Loading | Moves a sawtooth pattern along the strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Width
-| 48 | In Out | Similar to Wipe but starts from the center of the strip and moves to both ends, then back to center <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_48.gif) | -
-| 49 | In In | Like In Out, but always starts from the ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_49.gif) | -
-| 50 | Out Out | Like In Out, but turns off from center <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_50.gif) | -
-| 51 | Out In | Like Out Out, but turns off from the ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_51.gif) | -
+| 48 | Police | A red and a blue dot running | -
+| 49 | Police All | Two areas, one red and one blue, sweeping | -
+| 50 | Two Dots | Like Police, but with custom colors | -
+| 51 | Two Areas | Like Police All, but with custom colors | -
 | 52 | Circus | Pattern of secondary, red and white <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | -
 | 53 | Halloween | Running 2, but always uses orange and purple <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Amount of LEDs lit/unlit
 | 54 | Tri Chase | Like Chase, but with 3 colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | -
@@ -85,6 +85,12 @@
 | 80 | Twinklefox | FastLED gentle twinkling with slow fade in/out <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_80.gif) | Density
 | 81 | Twinklecat | Twinkling with fast in / slow out <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_81.gif) | Density
 | 82 | Halloween Eyes | One Pair of blinking eyes at random intervals along strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Fading rade of eyes
+| 83 | Solid Pattern | Speed sets number of LEDs on, intensity sets off | Amount of LEDs turned off
+| 84 | Solid Pattern Tri | Solid Pattern with three colors | Amount of LEDs of each color
+| 85 | Spots | Solid lights with even distance | Size of each spot
+| 86 | Spots Fade | Spots, getting bigger and smaller | Fading of each spot
+| 87 | Glitter | Rainbow with white sparkles | Amount of glitter
+| 88 | Candle | Flicker resembling a candle flame | Intensity of flickering
 
 ### Palettes
 
