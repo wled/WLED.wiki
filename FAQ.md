@@ -27,9 +27,11 @@ See [this](https://github.com/Aircoookie/WLED/wiki/Security) page.
 You are probably using too many sync interfaces. Please only enable one of Hue sync, MQTT, or Blynk at a time.
 For optimal performance, use two devices and sync them via the UDP notifier.
 
-### I'm having a bootloop!
+<details>
+<summany>I'm having a bootloop! (LEDs turn on every ~5seconds)</summary>
 
-Please open an issue or message me on Discord to resolve your issue. Most of the time, wiping the flash (Arduino IDE compile setting: Erase flash -> All flash contents) resolves the issue. Unfortunately it will also reset all your settings and presets. You can also try if using a different ESP resolves the issue.
+Please open an issue or message me on Discord to resolve your issue. Most of the time, wiping the flash (Arduino IDE compile setting: Erase flash -> All flash contents) resolves the issue. Unfortunately it will also reset all your settings and presets. You can also try if using a different ESP resolves the issue. If you compiled with lwip version 2, try version 1.4 Higher Bandwidth instead!
+</details>
 
 ## LED issues
 
