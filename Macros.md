@@ -8,7 +8,7 @@ You are able to set custom actions ("Macros") in Time & Macro settings for the f
 - Timed light duration over
 - Device (re)boot
 
-Each macro has the format of a standard HTTP API call without the IP. Optionally, the "win&" may be omitted.
+Each macro has the format of a standard [HTTP API call](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API) without the IP. Optionally, the "win&" may be omitted.
 For example, the macro "A=255" sets the brightness to maximum. "R=255&G=160&B=0" sets the color to orange.
 You can specify up to 16 macros.
 
