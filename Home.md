@@ -4,18 +4,23 @@ If not noted otherwise, all information applies to the latest release (v0.9.0-b1
 
 ### Quick start guide:
 
-**1.** Connect a  WS2821B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
+**1.** Connect a  WS2812B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 **2.** Flash the software to your ESP module! There are two options for this step:
 <details>
 <summary>I just want to use WLED! (install release binary)</summary>
   
 - First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
-- Download the latest [release binary]([binary files](https://github.com/Aircoookie/WLED/releases)) file!
+- Download the latest [release binary](https://github.com/Aircoookie/WLED/releases) file!
 - Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
 - Exectute this command:
+ESP8266
 ```
 esptool.py write_flash 0x0 .\WLED_XXX.bin
+```
+ESP32 (you will need to have a bootloader installed, you can flash the Arduino blink example to do that)
+```
+esptool.py write_flash 0x10000 .\WLED_XXX.bin
 ```
 - If you experience issues, run this command before trying `write_flash` again (Note: this will erase all settings stored on the ESP!)
 ```
@@ -60,12 +65,12 @@ ESP32:
 
 ### Software update procedure:
 
-Method 1: Reflash the new update source via USB.
+Method 1: Reflash the new update like a new install (see above).
 
 Method 2: The software has an integrated OTA software update capability.
 First you have to enable it by typing in the correct OTA passphrase (default: "wledota") in the settings menu.
 Remove the tick in the checkbox "OTA locked". Then save settings and reboot the ESP.
-Now you can go to "<moduleip>/update" to update binary firmware.
+Then you can select "Manual OTA update" in Security settings and upload a [release binary](https://github.com/Aircoookie/WLED/releases).  
 After you are done, it is recommended to lock the OTA function again.
 To do so, tick the checkbox again (you can change the passphrase by typing in a new one now). Reboot.
 If you try to access the update page now, you should see the message "OTA lock active".
