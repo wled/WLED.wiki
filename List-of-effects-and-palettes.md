@@ -140,3 +140,4 @@
 | 47 | Orangery | Orange and yellow tones<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_47.gif)
 | 48 | C9 | Christmas lights palette. Red - amber - green - blue<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_48.gif)
 | 49 | Sakura | Pink and rose tones<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_49.gif)
+| 50 | Aurora | Greens on dark blue
