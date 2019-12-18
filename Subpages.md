@@ -12,7 +12,7 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /json/eff | Effect name list | No | 0.8.4
 /json/pal | Palette name list | No | 0.8.4
 /json/live | Current colors of LEDs | No | 0.9.0
-/liveview | Live preview of current LEDs | 0.9.0
+/liveview | Live preview of current LEDs | No | 0.9.0
 /settings | Settings index page | No | 0.2
 /settings/wifi | WiFi Settings page | Cnfg | 0.5.0
 /settings/led | LED Settings page | No | 0.5.0
@@ -24,7 +24,6 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /sliders | UI, index page | No | 0.5.0
 /reset | Reboot module | No | 0.3
 /version | Returns build version | No | 0.3
-/build | Returns details about the build | No | 0.5.0-0.8.3
 /uptime | Returns runtime in ms | No | 0.4
 /freeheap | Returns free memory | No | 0.4
 /favicon.ico | Page icon | No | 0.2
@@ -33,6 +32,7 @@ Access with moduleip/path (Example: **192.168.8.4/settings**)
 /list | Lists SPIFFS contents (if USEFS) | Yes | 0.2-0.8.3
 /easter | Joke page | No | 0.6.2 only
 /power | Returns an estimate of used LED current | No | 0.5.0-0.8.3
+/build | Returns details about the build | No | 0.5.0-0.8.3
 /cleareeprom | Resets to factory defaults | Yes | 0.3-0.6.4
 /down | Kills software. Hard reset required. | Yes | 0.3-0.6.4
 
