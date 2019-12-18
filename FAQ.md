@@ -2,11 +2,10 @@
 
 <details>
 <summary>I have entered my WiFi credentials and rebooted, but I can not connect to the module now!</summary>
-   
+<br>
 If you did not enter a static IP, the module will automatically obtain a dynamic IP from the router.
 You can check it in the router configuration or in the settings page, if the Access Point is still enabled.
 An easier way is to use the WLED Android app which features automatic discovery!
-   
 </details>
    
 <details>
