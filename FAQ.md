@@ -116,3 +116,26 @@ This LED can be very distracting. Unfortunately it can't easily be disabled as i
 <br>
 WiFi Lighting Effects Driver. Also it has LED in the name and is similar to the official term for WiFi, WLAN!
 </details>
+
+<details>
+<summary>What LED strip hardware is supported by WLED?</summary>
+<br>
+The compatible chipsets for the color-coding are
+
+- 1 pin:
+
+  - WS2812B (5V)
+  - WS2811 (12V power, with 5V signal)
+  - WS2813 (WS2812 with redundant data on 2 wires DI and BI, to resist LEDs failure)
+  - WS2815 (like WS2813 but 12V), send 5V signal on BI.
+      - BTF2815 (cheaper 12V)
+  - SK6813 (redundant like WS2813)
+  - SK6812 (can support up to 4 colors, commonly GRBW)
+      - SK6805 (3 colors)
+
+- 2 pins (clock CI and data DI) chips:
+
+  - APA102
+  - SK9822
+  - WS2801
+</details>
