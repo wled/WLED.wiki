@@ -2,7 +2,7 @@
 
 <details>
 <summary>I have entered my WiFi credentials and rebooted, but I can not connect to the module now!</summary>
-<br>
+
 If you did not enter a static IP, the module will automatically obtain a dynamic IP from the router.
 You can check it in the router configuration or in the settings page, if the Access Point is still enabled.
 An easier way is to use the WLED Android app which features automatic discovery!
@@ -10,7 +10,7 @@ An easier way is to use the WLED Android app which features automatic discovery!
    
 <details>
 <summary>The module once was connected, but I can no longer reach it.</summary>
-<br>
+
 First, make sure you can reach the connected WiFi yourself (with another device).
 See if you can connect to the Access Point, then go to **192.168.4.1/reset**.
 Else, power-cycle the module manually.
@@ -18,7 +18,7 @@ Else, power-cycle the module manually.
    
 <details>
 <summary>The wled-xxx.local address (mDNS) does not work.</summary>
-<br>
+
 This only works with Apple devices out of the box. You can install Bonjour to make it work in Windows.
 For Android there is no convenient way to achieve it, though you can use apps like "Bonjour search" to find the IP.
 I highly recommend you install the WLED app, which makes automatic discovery easy!
@@ -26,13 +26,13 @@ I highly recommend you install the WLED app, which makes automatic discovery eas
    
 <details>
 <summary>Is it safe to do a port forwarding to the public internet to control the lights from anywhere?</summary>
-<br>
+
 See [this](https://github.com/Aircoookie/WLED/wiki/Security) page.
 </details>
    
 <details>
 <summary>My device is unresponsive or animations lag!</summary>
-<br>
+
 You are probably using too many sync interfaces. Please only enable one of Hue sync, MQTT, or Blynk at a time.
 For optimal performance, use two devices and sync them via the UDP notifier.
 Maybe you are also using a very high amount of LEDs. 750 is the recommended maximum.
@@ -40,7 +40,7 @@ Maybe you are also using a very high amount of LEDs. 750 is the recommended maxi
    
 <details>
 <summary>I'm having a bootloop! (LEDs turn on every ~5seconds)</summary>
-<br>
+
 Please open an issue or message me on Discord to resolve your issue. Most of the time, wiping the flash (Arduino IDE compile setting: Erase flash -> All flash contents) resolves the issue. Unfortunately it will also reset all your settings and presets. You can also try if using a different ESP resolves the issue. If you compiled with lwip version 2, try version 1.4 Higher Bandwidth instead!
 </details>
    
@@ -49,13 +49,13 @@ Please open an issue or message me on Discord to resolve your issue. Most of the
 
 <details>
 <summary>My LEDs don't turn on at all.</summary>
-<br>
+
 Please make sure you have connected the strip to GPIO2 and it is sufficiently powered.
 </details>
    
 <details>
 <summary>My LEDs don't get as bright as they should!</summary>
-<br>
+
 If the brightness slider in the UI is already at maximum, try checking the auto brightness limiter in the LED settings.
 Set the milliamp limit to slightly below the rating of your power supply.
 If the LEDs are still too dim or change color towards the end of the strip, there may be a significant voltage drop. Try injecting 5v power at the end or middle of the strip with some appropiate cabling.
@@ -63,14 +63,14 @@ If the LEDs are still too dim or change color towards the end of the strip, ther
 
 <details>
 <summary>When I select green, the LEDs turn red!</summary>
-<br>
+
 Depending on the type of LEDs used, Red and Green or other colors might be reversed. You can change the order in LED settings.
 WS2812B and most related chips use GRB, WS2811 uses RGB in most cases.
 </details>
    
 <details>
 <summary>My LEDs act funny and flicker randomly.</summary>
-<br>
+
 #### Reason 1
 If you use an external 5V power supply for your LEDs, please connect the GND of power supply, LEDs, and ESP.
 Otherwise, the LEDs can't read the data signal from the ESP.
@@ -87,7 +87,7 @@ If they don't flicker, but display funny colors, try switching between RGB/RGBW 
    
 <details>
 <summary>Not all my LEDs turn on.</summary>
-<br>
+
 #### Reason 1
 By default the LED count is set to 30.
 If you have more and can power them, go to LED settings and increase the LED count!
@@ -102,7 +102,7 @@ An LED in your chain may be broken. Try another strip or removing the first LED 
    
 <details>
 <summary>How to turn off the bright blue onboard LED?</summary>
-<br>
+
 This LED can be very distracting. Unfortunately it can't easily be disabled as it shares the gpio2/D4 pin with the LED output. Currently there are 3 workarounds:
 - Cover the LED
 - Remove the LED permanently (desolder or apply pressure with e.g. a flathead screwdriver)
@@ -113,13 +113,13 @@ This LED can be very distracting. Unfortunately it can't easily be disabled as i
 
 <details>
 <summary>What does the name WLED mean?</summary>
-<br>
+
 WiFi Lighting Effects Driver. Also it has LED in the name and is similar to the official term for WiFi, WLAN!
 </details>
 
 <details>
 <summary>What LED strip hardware is supported by WLED?</summary>
-<br>
+
 The compatible chipsets for the color-coding are
 
 - 1 pin:
