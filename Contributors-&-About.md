@@ -47,6 +47,7 @@ James W.
 Jason C.   
 Jens   
 Jeremy D.  
+Jim P.  
 [@jolll-dk](https://github.com/jolll-dk)   
 Jordan J.  
 Joseph S.   
