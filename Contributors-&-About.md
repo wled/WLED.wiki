@@ -40,6 +40,7 @@ Fil
 Geert De V.  
 Graham W.  
 Gunnar B.   
+Håkan H.  
 Heiko   
 [@illuxions](https://github.com/illuxions)  
 itechspar   
