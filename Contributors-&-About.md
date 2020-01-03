@@ -18,6 +18,7 @@ Allan McN.
 Andrew G.  
 Anton A.  
 Bryan H.   
+Cody M.  
 [@computerfreek274](https://github.com/computerfreek274)  
 Dale L.  
 [@DaveDischord](https://github.com/davedischord)    
