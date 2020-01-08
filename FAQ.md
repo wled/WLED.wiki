@@ -12,7 +12,7 @@ An easier way is to use the WLED Android app which features automatic discovery!
 <summary>The module once was connected, but I can no longer reach it.</summary>
 
 First, make sure you can reach the connected WiFi yourself (with another device).
-See if you can connect to the Access Point, then go to **192.168.4.1/reset**.
+See if you can connect to the Access Point, then go to **4.3.2.1/reset**.
 Else, power-cycle the module manually.
 </details>
    
