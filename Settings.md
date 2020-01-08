@@ -33,7 +33,7 @@ Maximum current | 300..65000 | Limits brightness to stay close to the limit
 4-channel LEDs (RGBW) | Y/N | Support for SK6812 LEDs with white channel
 Color order | select | If your LEDs display incorrect colors (red and green swapped), try changing it
 Auto-calculate white | Y/N | Get white channel from RGB (only applicable for RGBW)
-Apply preset | 0..25 | Preset to load at boot
+Apply preset | 0..16 | Preset to load at boot
 Default RGB(W) | 3..4x 0..255 | Standard color at startup
 Default brightness | 0..255 | How bright the LEDs are by default
 Default effect ID | 0..57 | Which effect to have by default
