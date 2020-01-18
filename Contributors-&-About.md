@@ -40,6 +40,7 @@ e-town
 [@Errurion](https://github.com/Errurion)   
 Fil   
 Geert De V.  
+George V.   
 Graham W.  
 Gunnar B.   
 Håkan H.  
