@@ -18,6 +18,7 @@ Allan McN.
 Andrew G.  
 Anton A.  
 Bryan H.   
+Christian K.   
 Cody M.  
 [@computerfreek274](https://github.com/computerfreek274)  
 Dale L.  
@@ -34,6 +35,7 @@ Dylan L.
 Effectsmeister   
 Eric N.  
 Eric P.  
+Eric Z.   
 e-town   
 [@Errurion](https://github.com/Errurion)   
 Fil   
@@ -42,6 +44,7 @@ Graham W.
 Gunnar B.   
 Håkan H.  
 Heiko   
+Hermann S.   
 [@illuxions](https://github.com/illuxions)  
 itechspar   
 Jacob D.   
@@ -84,6 +87,7 @@ Quindor
 Rob K.  
 Ruperto C.  
 Scott B.   
+Scott F.   
 Self (Discord @tube)  
 Sergio M.  
 Stefan S.  
