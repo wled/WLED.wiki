@@ -52,7 +52,7 @@ ESP8266:
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
-- LwIP variant: v1.4 Higher Bandwidth (try 2 if you experience issues or need HA autodiscovery)
+- LwIP variant: v1.4 Higher Bandwidth (try 2 if you experience issues)
 - Upload speed: Any, 921600 recommended
 
 ESP8266-07 (External Antenna):
