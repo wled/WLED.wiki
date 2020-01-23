@@ -26,7 +26,7 @@ Parameter | Value Range | Description | Since Version
 &NL= | 0 to 255 | Nightlight active and duration | 0.3
 &ND | none | Toggles nightlight on but uses default duration | 0.6.3
 &NT= | 0 to 255 | Nightlight target brightness | 0.5.0
-&NF= | 0 to 2 | Fade Nightlight, 0 = off, 1 = fade brightness only,<br/>2 = additionaly fade color from primary to secondary color | 0.5.0
+&NF= | 0 to 2 | Fade Nightlight, 1 = fade brightness only,<br/>2 = additionaly fade color from primary to secondary color | 0.5.0
 
 ## Advanced
 
