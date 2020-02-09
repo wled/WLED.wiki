@@ -60,6 +60,10 @@ ESP8266-07 (External Antenna):
 - Be sure to use DOUT mode when flashing
 - Flash Size 512kB/1MB (NO SPIFFS)
 
+ESP-07s (External Antenna):
+- Variant have 4MB flash
+- Settings as for NodeMCU or Wemos
+
 ESP32:
 - Arduino Core v1.0.4
 
