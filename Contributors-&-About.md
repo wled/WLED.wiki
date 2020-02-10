@@ -4,7 +4,7 @@ This page is to honor the work of all the people who helped to make WLED what it
 Everyone you see on the Contributors page and:  
 [@debsahu](https://github.com/debsahu) provided the HomeAssistant autodiscovery and a lot of help with PIO!  
 [@frenck](https://github.com/frenck) made an amazing, stable and feature-packed native integration with HomeAssistant!   
-[@photocromax]() is helping bringing the Live visualization feature to life and added GIF previews to the doc!
+[@photocromax]() is helping bringing the Live visualization feature to life and added GIF previews to the doc!   
 [@raymiec](https://github.com/raymiec)  is currently working on creating the best clients for Android and iOS!   
 [@StormPie](https://github.com/stormpie), the creator of the awesome mobile UI!   
 [@timothybrown](https://github.com/timothybrown) added MQTT authentication!   
@@ -25,6 +25,7 @@ Dale L.
 [@DaveDischord](https://github.com/davedischord)    
 David C.  
 David M.   
+[@Def3nder](https://github.com/Def3nder)    
 Dinos P.   
 Donn L.   
 Duane B.   
