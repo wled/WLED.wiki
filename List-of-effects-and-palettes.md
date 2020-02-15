@@ -12,10 +12,10 @@
 | 7 | Dynamic | Sets each LED to a random color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Set single LED 128-255: Set all LEDs
 | 8 | Colorloop | Cycle all LEDs through the rainbow colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | -
 | 9 | Rainbow | Displays rainbow colors along the whole strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Number of rainbows
-| 10 | Scan | A single primary colored light wanders between start and end <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | -
-| 11 | Dual Scan | Same as Scan but uses two lights starting at both ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | -
+| 10 | Scan | A single primary colored light wanders between start and end <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Scan dot size
+| 11 | Dual Scan | Same as Scan but uses two lights starting at both ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | scan dot size
 | 12 | Fade | Fades smoothly between primary and secondary color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_12.gif) | -
-| 13 | Theater | Pattern of one lit and two unlit LEDs running <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | -
+| 13 | Theater | Pattern of one lit and two unlit LEDs running <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | Gap in lights
 | 14 | Theater Rainbow | Same as Chase but uses colors of the rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | -
 | 15 | Running | Sine Waves scrolling <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wavelength
 | 16 | Saw | Sawtooth Waves scrolling <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wavelength
@@ -30,12 +30,12 @@
 | 25 | Mega Strobe | All LEDs are lit in the secondary color, all LEDs flash in several short bursts in primary color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_25.gif) | -
 | 26 | Blink Rainbow | Same as blink, cycles through the rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_26.gif) | Blink Duty cycle
 | 27 | Android | Section of varying length running <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_27.gif) | Maximum section length
-| 28 | Chase | 2 LEDs in primary color running on secondary <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | -
-| 29 | Chase Random | Like Chase but leaves trail of random color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | -
-| 30 | Chase Rainbow | Like 28 but leaves trail of rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | -
+| 28 | Chase | 2 LEDs in primary color running on secondary <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | Size of chaser
+| 29 | Chase Random | Like Chase but leaves trail of random color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Size of chaser
+| 30 | Chase Rainbow | Like 28 but leaves trail of rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Size of chaser
 | 31 | Chase Flash | 2 LEDs flash in secondary color while the rest is lit in primary. The flashing LEDs wander from start to end  <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_31.gif) | -
 | 32 | Chase Flash Rnd | Like Chase Flash, but the 2 LEDs flash in random colors and leaves a random color behind <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32.gif) | -
-| 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33.gif) | -
+| 33 | Rainbow Runner | Like Chase, but the 2 LEDs light up in rainbow colors and leave a primary color trail <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33.gif) | Size of chaser
 | 34 | Colorful | Shifting Red-Amber-Green-Blue pattern <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_34.gif) | 0-127: Pastel colors 128-255: Saturated colors
 | 35 | Traffic Light | Emulates a traffic light <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_35.gif) | -
 | 36 | Sweep Random | Like Sweep, but uses random colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_36.gif) | Smoothness
@@ -50,13 +50,13 @@
 | 45 | Fire Flicker | LEDs randomly flickering <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flickering intensity
 | 46 | Gradient | Moves a saturation gradient of the primary color along the strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Gradient width
 | 47 | Loading | Moves a sawtooth pattern along the strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Width
-| 48 | Police | A red and a blue dot running | -
+| 48 | Police | A red and a blue dot running | Size of dots
 | 49 | Police All | Two areas, one red and one blue, sweeping | -
-| 50 | Two Dots | Like Police, but with custom colors | -
+| 50 | Two Dots | Like Police, but with custom colors | Size of dots
 | 51 | Two Areas | Like Police All, but with custom colors | -
-| 52 | Circus | Pattern of secondary, red and white <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | -
+| 52 | Circus | Pattern of secondary, red and white <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Width of pattern
 | 53 | Halloween | Running 2, but always uses orange and purple <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Amount of LEDs lit/unlit
-| 54 | Tri Chase | Like Chase, but with 3 colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | -
+| 54 | Tri Chase | Like Chase, but with 3 colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | Width of pattern
 | 55 | Tri Wipe | Like Wipe but turns LEDs off as "third color" <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_55.gif) | -
 | 56 | Tri Fade | Fades the whole strip from primary color to secondary color to off <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_56.gif) | -
 | 57 | Lightning | Short random white strobe similar to a lightning bolt <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_57.gif) | Amount of strobes
@@ -91,7 +91,16 @@
 | 86 | Spots Fade | Spots, getting bigger and smaller | Fading of each spot
 | 87 | Glitter | Rainbow with white sparkles | Amount of glitter
 | 88 | Candle | Flicker resembling a candle flame | Intensity of flickering
-
+| 89 | Fireworks Starburst | Exploding multicolor fireworks | Fragment count
+| 90 | Fireworks 1D | one dimension fireworks with flare | Firing side
+| 91 | Bouncing Balls | Bouncing ball effect | Number of balls
+| 92 | Sinelon | Fastled sinusoidal moving eye | Fade rate
+| 93 | Sinelon Dual | Sinelon from both directions | Fade rate
+| 94 | Sinelon Rainbow | Sinelon in rainbow colours | Fade rate
+| 95 | Popcorn | popping kernels | Number of kernels
+| 96 | Drip | Water dripping effect | Intensity of dripping
+| 97 | Plasma | Plasma lamp | Max brightness
+| 98 | Percent | Lights up a percentage of segment | Percentage
 ### Palettes
 
 | PaletteID | Name | Description
