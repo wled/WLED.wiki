@@ -21,6 +21,7 @@ Bryan H.
 Christian K.   
 Cody M.  
 [@computerfreek274](https://github.com/computerfreek274)  
+Constantine  
 Dale L.  
 [@DaveDischord](https://github.com/davedischord)    
 David C.  
