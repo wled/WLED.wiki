@@ -101,6 +101,9 @@
 | 96 | Drip | Water dripping effect | Intensity of dripping
 | 97 | Plasma | Plasma lamp | Max brightness
 | 98 | Percent | Lights up a percentage of segment | Percentage
+| 99 | Ripple Rainbow | Like ripple, but with a dimly lit changing background | Rate of new ripples
+| 100 | Heartbeat | Heart Beat pulsing effect ported from WS2812fx | Fade Rate
+
 ### Palettes
 
 | PaletteID | Name | Description
