@@ -12,7 +12,8 @@
 
 ### Interfaces
 [Blynk](https://github.com/Aircoookie/WLED/wiki/Blynk)   
-[E1.31 & UDP Realtime Control](https://github.com/Aircoookie/WLED/wiki/E1.31-&-UDP-Realtime-Control)   
+[E1.31 (DMX)](https://github.com/Aircoookie/WLED/wiki/E1.31)   
+[UDP Realtime](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)   
 [HTTP Request API](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)   
 [Infrared](https://github.com/Aircoookie/WLED/wiki/Infrared-Control)   
 [JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API)   
