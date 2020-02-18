@@ -1,12 +1,3 @@
-### E1.31
-
-WLED supports the E1.31 (sACN) realtime light protocol.
-I highly recommend the [LedFx](https://github.com/ahodges9/LedFx) project!
-170 LEDs (510 DMX channels) are supported per universe.
-You can use up to 9 adjacent universes which is a total of 850 LEDs.
-
-LedFx users: If you want to use more than 170 LEDs, you need to go to additional settings and set "Universe Size" to 510 when adding the WLED device!
-
 ### Hyperion
 
 You can now use WLED with the popular Ambilight software Hyperion.
