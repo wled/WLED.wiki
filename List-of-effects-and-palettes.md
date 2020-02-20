@@ -10,7 +10,7 @@
 | 5 | Random Colors | Applies a new random color to all LEDs <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Duration of fading between colors
 | 6 | Sweep | Switches between primary and secondary, switching LEDs one by one, start to end to start <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif) | Smoothness
 | 7 | Dynamic | Sets each LED to a random color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Set single LED 128-255: Set all LEDs
-| 8 | Colorloop | Cycle all LEDs through the rainbow colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | -
+| 8 | Colorloop | Cycle all LEDs through the rainbow colors <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastel colors 128-255: Saturated colors
 | 9 | Rainbow | Displays rainbow colors along the whole strip <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Number of rainbows
 | 10 | Scan | A single primary colored light wanders between start and end <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Scan dot size
 | 11 | Dual Scan | Same as Scan but uses two lights starting at both ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | scan dot size
