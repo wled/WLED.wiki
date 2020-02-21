@@ -91,6 +91,7 @@ Quindor
 Ralph U.  
 Ralph W.   
 Rob K.  
+Rüdiger H.  
 Ruperto C.  
 Scott B.   
 Scott F.   
