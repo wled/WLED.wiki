@@ -104,6 +104,7 @@ S M Ark.
 [@synssins](https://github.com/synssins)   
 Teemu H.   
 Thomas S.   
+Timothy M.  
 Timothy L.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
