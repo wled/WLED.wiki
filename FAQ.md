@@ -137,7 +137,7 @@ The compatible chipsets for the color-coding are
 
   - APA102
   - SK9822
-  - WS2801
+  - WS2801 (uses gpio0 and 2)
   - LPD8806
 
 Beside the **digital addressable** LED stripes the good old **analog** LED stripes are supported, too:
