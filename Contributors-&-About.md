@@ -110,7 +110,7 @@ Tobias B.
 [@toblum](https://github.com/toblum)  
 Volker B.  
 Vyacheslav A.  
-[@wcbuerste](https://github.com/wcbuerste)   
+Xavier A. A.  
 [@xxMonkeyxx](https://github.com/xxMonkeyxx)   
 
 ### Used Libraries and Dependencies
