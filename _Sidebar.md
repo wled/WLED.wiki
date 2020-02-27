@@ -1,4 +1,5 @@
 ### Basics
+[Binary installation](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)   
 [FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)   
 [Quick Start](https://github.com/Aircoookie/WLED/wiki)  
 [Settings](https://github.com/Aircoookie/WLED/wiki/Settings) 
