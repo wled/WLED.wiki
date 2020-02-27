@@ -1,3 +1,9 @@
+### Flashing method 1: esptool
+
+
+### Flashing method 2: ESP Home Flasher tool
+
+
 ### What binary should I use?
 
 I would recommend to always use the latest release. Please use the following binary for these boards respectively:
