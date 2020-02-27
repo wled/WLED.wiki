@@ -1,6 +1,6 @@
 # Welcome to the WLED wiki!
 
-If not noted otherwise, all information applies to the latest release (v0.9.0-b1).
+If not noted otherwise, all information applies to the latest release (v0.9.1).
 
 ### Quick start guide:
 
