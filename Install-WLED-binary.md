@@ -22,7 +22,7 @@ When esptool.py says `Connecting...`, some ESP32 boards require you to hold the 
 esptool.py erase_flash
 ```
 
-### Flashing method 2: ESP Home Flasher tool
+### Flashing method 2: [ESP Home Flasher](https://github.com/esphome/esphome-flasher/releases) tool
 
 This is a GUI-based tool recommended by some users as easier to use than esptool.
 For some ESP32 boards, you might have to press some buttons after uploading:
