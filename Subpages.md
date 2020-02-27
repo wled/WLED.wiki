@@ -13,6 +13,7 @@ Access with \<ESP-IP\>/path (Example: **192.168.8.4/settings**)
 /json/pal | Palette name list | No | 0.8.4
 /json/live | Current colors of LEDs | No | 0.9.0
 /liveview | Live preview of current LEDs | No | 0.9.0
+/url | Returns HTTP API url of current light setup | No | 0.9.1
 /settings | Settings index page | No | 0.2
 /settings/wifi | WiFi Settings page | Cnfg | 0.5.0
 /settings/led | LED Settings page | No | 0.5.0
@@ -29,6 +30,10 @@ Access with \<ESP-IP\>/path (Example: **192.168.8.4/settings**)
 /favicon.ico | Page icon | No | 0.2
 /teapot | :) | No | 0.5.0
 /edit | SPIFFS page (if USEFS) | Yes | 0.2
+
+#### Removed sites
+Path | Description | OTA rights required | Since version
+| --- | --- | --- | --- |
 /list | Lists SPIFFS contents (if USEFS) | Yes | 0.2-0.8.3
 /easter | Joke page | No | 0.6.2 only
 /power | Returns an estimate of used LED current | No | 0.5.0-0.8.3
