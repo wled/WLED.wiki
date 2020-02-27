@@ -7,28 +7,8 @@ If not noted otherwise, all information applies to the latest release (v0.9.0-b1
 **1.** Connect a  WS2812B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 **2.** Flash the software to your ESP module! There are two options for this step:
-<details>
-<summary>I just want to use WLED! (install release binary)</summary>
-  
-- First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
-- Download the latest [release binary](https://github.com/Aircoookie/WLED/releases) file!
-- Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
-- Exectute this command:
-ESP8266
-```
-esptool.py write_flash 0x0 .\WLED_XXX.bin
-```
-ESP32 (you will need to have a bootloader installed, you can flash the Arduino blink example to do that)
-```
-esptool.py write_flash 0x10000 .\WLED_XXX.bin
-```
-- If you experience issues, run this command before trying `write_flash` again (Note: this will erase all settings stored on the ESP!)
-```
-esptool.py erase_flash
-```
 
-- You can alternatively use my [basic HTTP OTA updater](https://github.com/Aircoookie/ESP8266MinimalHTTPUpdater) sketch and upload the binary! This requires the Arduino IDE and ESP8266 core installed.
-</details>
+[I just want to use WLED! (install release binary)](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)
 
 <details>
 <summary>I want to modify WLED (setup Arduino IDE and compile from source code)</summary>
