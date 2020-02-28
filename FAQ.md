@@ -96,7 +96,7 @@ A string of WS2811 did not work in one case (pure static white).
 A possible workaround is chaining a single WS2812B pixel in front and checking "Skip first LED" in the settings.
 
 #### Reason 3
-Your data line can only be [so long](https://youtu.be/ZFO_QOBG9Bs?t=657). Try out with less or thicker wire between your data pin on your controller and the LED strip.
+Your data line can only be [so long](https://youtu.be/ZFO_QOBG9Bs?t=657). Try out with less or thicker wire between your data pin on your controller and the LED strip, or add (see video) some voltage booster (which can make even 40m data wire length work ;-)).
 
 #### Reason 4
 If they don't flicker, but display funny colors, try switching between RGB/RGBW modes in LED settings.
