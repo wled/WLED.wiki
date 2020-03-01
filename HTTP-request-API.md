@@ -22,9 +22,10 @@ Parameter | Value Range | Description | Since Version
 &G= | 0 to 255 | Primary Green value | 0.2
 &B= | 0 to 255 | Primary Blue value | 0.2
 &W= | 0 to 255 | Primary White value | 0.4
-&FX= | 0 to 79 | LED Effect Index | 0.3
+&FX= | 0 to 101 | LED Effect Index | 0.3
 &SX= | 0 to 255 | Effect Speed | 0.3
 &IX= | 0 to 255 | Effect Intensity | 0.5.0
+&FP= | 0 to 46 | FastLED Palette | 0.8.0
 &NL= | 0 to 255 | Nightlight active and duration | 0.3
 &ND | none | Toggles nightlight on but uses default duration | 0.6.3
 &NT= | 0 to 255 | Nightlight target brightness | 0.5.0
@@ -44,11 +45,7 @@ Parameter | Value Range | Description | Since Version
 &SA= | 0 to 255 | Saturation (only in conjunction with Hue) | 0.5.1
 &H2 | none | Hue + Saturation will set secondary color | 0.5.1
 &SR= | 0 or 1 | Set Primary/Secondary color to random hue | 0.4
-&SW | none | Set secondary color to white | 0.4
-&SB | none | Set secondary color to black | 0.4
-&SP | none | Set secondary color to primary | 0.4
 &SC | none | Swap primary and secondary color | 0.4
-&FP= | 0 to 46 | FastLED Palette | 0.8.0
 
 ## Notifications
 
@@ -65,13 +62,8 @@ Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
 &PS= | 1 to 16 | Saves current setup to preset | 0.4
 &PL= | 0 to 16 | Applies entire preset | 0.4
-&PA= | 1 to 16 | Applies brightness from preset | 0.4
-&PC= | 1 to 16 | Applies colors from preset | 0.4
-&PX= | 1 to 16 | Applies effects from preset | 0.4
 &CY= | 0 or 1 | Toggle Preset cycle | 0.6.3
-&PA= | 0 or 1 | Cycle applies brightness | 0.7.0
-&PC= | 0 or 1 | Cycle applies color | 0.7.0
-&PX= | 0 or 1 | Cycle applies effects | 0.7.0
+&PA= | 0 or 1 | Presets apply brightness | 0.7.0
 &P1= | 1 to 25 | First cycle preset | 0.6.3
 &P2= | 1 to 25 | Last cycle preset | 0.6.3
 &PT= | 50 to 65000 | Cycle time in each preset (ms) | 0.6.3
@@ -125,7 +117,6 @@ Parameter | Value Range | Description
 \<ws> | 0 to 255 | Secondary White
 \<md> | 0 or 1 | RGB or HSB UI mode
 \<ds> | String 0..32 | Server description
-\<th> |  Hex Colors | Current theme (&IT call required)
 
 ## In-/decrementing values
 
