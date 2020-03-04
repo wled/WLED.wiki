@@ -28,7 +28,7 @@ Go to the IP `4.3.2.1` in your browser. You should also be able to use the embed
 
 ### Compile settings:
 ESP8266:
-- Arduino Core v2.5.2
+- Arduino Core v2.6.3
 - Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
 - CPU frequency: 80 MHz
 - Flash size : 4MB (1MB SPIFFS)
