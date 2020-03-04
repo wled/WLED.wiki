@@ -13,6 +13,7 @@
 
 ### Interfaces
 [Blynk](https://github.com/Aircoookie/WLED/wiki/Blynk)   
+[DMX Output](https://github.com/Aircoookie/WLED/wiki/DMX-Output)   
 [E1.31 (DMX)](https://github.com/Aircoookie/WLED/wiki/E1.31-DMX)   
 [UDP Realtime](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)   
 [HTTP Request API](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)   
