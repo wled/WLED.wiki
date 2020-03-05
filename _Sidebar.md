@@ -2,7 +2,7 @@
 [Binary installation](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)   
 [FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)   
 [Quick Start](https://github.com/Aircoookie/WLED/wiki)  
-[Settings](https://github.com/Aircoookie/WLED/wiki/Settings) 
+[Settings](https://github.com/Aircoookie/WLED/wiki/Settings)  
 
 ### Features
 [List of effects and palettes](https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)   
@@ -24,6 +24,8 @@
 [WLED UDP sync](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))   
 
 ### Advanced
+[Compatible Hardware](https://github.com/Aircoookie/WLED/wiki/Compatible-hardware)   
+[Compatible Software](https://github.com/Aircoookie/WLED/wiki/Compatible-software)   
 [Home Automation configs](https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)   
 [How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   
 [Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
