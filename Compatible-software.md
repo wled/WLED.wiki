@@ -5,7 +5,7 @@ This page lists some third-party software that can interface with WLED!
 | Name | Description |
 |---|---|
 [LedFx](https://github.com/ahodges9/LedFx) | A music visualization tool written in Python. Connects to WLED via E1.31 or UDP. [Dr.Zzs tutorial video](https://www.youtube.com/watch?v=ipSfQdfX4fE)
-[https://github.com/hkayy/Logitech-WLED-Sync] | Windows tray application to sync Logitech gaming peripherals to WLED
+[Logitech WLED Sync](https://github.com/hkayy/Logitech-WLED-Sync) | Windows tray application to sync Logitech gaming peripherals to WLED
 <a href="https://github.com/Lord-FEAR/Prismatik-WLED-WiFi">Prismatik WLED-WiFi</a> | Ambilight via WiFi - a Plugin for Prismatik for WLED support
 <a href="http://xlights.org/">xLights</a> | xLights is a Light Sequencer and Show scheduler which works with WLED. Dr.Zzs has made some videos to set it up. <a href="https://www.youtube.com/watch?v=p7wV6A26Gak">Intro Video</a>
 
