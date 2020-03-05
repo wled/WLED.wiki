@@ -4,6 +4,7 @@ This page lists some third-party software that can interface with WLED!
 
 | Name | Description |
 |---|---|
+[Home Assistant](https://www.home-assistant.io/integrations/wled/) | Versatile and feature rich home automation system. Out-of-the-box WLED integration with automatic discovery
 [LedFx](https://github.com/ahodges9/LedFx) | A music visualization tool written in Python. Connects to WLED via E1.31 or UDP. [Dr.Zzs tutorial video](https://www.youtube.com/watch?v=ipSfQdfX4fE)
 [Logitech WLED Sync](https://github.com/hkayy/Logitech-WLED-Sync) | Windows tray application to sync Logitech gaming peripherals to WLED
 <a href="https://github.com/Lord-FEAR/Prismatik-WLED-WiFi">Prismatik WLED-WiFi</a> | Ambilight via WiFi - a Plugin for Prismatik for WLED support
