@@ -1,6 +1,6 @@
 This page lists some third-party hardware and/or tools which are working with WLED!
 
-### This page is still under construction!
+### Still under construction, feel free to add to the list!
 
 ## ESP8266/ESP32 boards
 
