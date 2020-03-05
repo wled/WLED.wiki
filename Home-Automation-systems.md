@@ -33,10 +33,8 @@ integration will be available.
 
 ### Using MQTT
 
-Alternatively, MQTT can be used.
-
-In the latest binary, auto-discovery is possible. Make sure that you add
-"discovery: true" in the mqtt section of the configuration.yaml for it to work!
+Alternatively, MQTT can be used (not recommended).
+Auto discovery is no longer supported since version 0.9 of WLED.
 In case you want to configure the device manually:
 
 ```
