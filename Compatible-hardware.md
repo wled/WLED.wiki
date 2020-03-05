@@ -1,4 +1,6 @@
-Under Construction
+This page lists some third-party hardware and/or tools which are working with WLED!
+
+# This page is still under construction!
 
 Name | Description | Link
 |---|---|---|
