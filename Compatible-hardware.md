@@ -3,4 +3,4 @@ Under Construction
 Name | Description | Link
 |---|---|---|
 Wemos D1 mini | An affordable ESP8266 development board. Aircoookie's recommendation for running WLED. | [Product page](https://docs.wemos.cc/en/latest/d1/d1_mini.html)
-Wemos D1 mini | A level Shifter Shield (74HCT125) by Evil Genius Labs LLC. | [Product page](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) |
+Wemos D1 mini | A Level Shifter Shield (74HCT125) - by Evil Genius Labs LLC. | [Product page](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) |
