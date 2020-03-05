@@ -2,13 +2,25 @@ This page lists some third-party software that can interface with WLED!
 
 ### Still under construction, feel free to add to the list!
 
+## Controllers
+Controllers use the WLED API to change the current light settings.
+
 | Name | Description |
 |---|---|
 [Home Assistant](https://www.home-assistant.io/integrations/wled/) | Versatile and feature rich home automation system. Out-of-the-box WLED integration with automatic discovery.
 [IObroker adapter](https://github.com/iobroker-community-adapters/ioBroker.wled) | IObroker is another good home automation system with a WLED adapter.
+
+## Sources
+Source programs generate light data and stream them to WLED in real time.
+
+| Name | Description |
+|---|---|
 [LedFx](https://github.com/ahodges9/LedFx) | A music visualization tool written in Python. Connects to WLED via E1.31 or UDP. [Dr.Zzs tutorial video](https://www.youtube.com/watch?v=ipSfQdfX4fE)
-[Logitech WLED Sync](https://github.com/hkayy/Logitech-WLED-Sync) | Windows tray application to sync Logitech gaming peripherals to WLED.
 <a href="https://github.com/Lord-FEAR/Prismatik-WLED-WiFi">Prismatik WLED-WiFi</a> | Ambilight via WiFi - a Plugin for Prismatik for WLED support.
 <a href="http://xlights.org/">xLights</a> | xLights is a Light Sequencer and Show scheduler which works with WLED. Dr.Zzs has made some videos to set it up. <a href="https://www.youtube.com/watch?v=p7wV6A26Gak">Intro Video</a>
 
+## Various
 
+| Name | Description |
+|---|---|
+[Logitech WLED Sync](https://github.com/hkayy/Logitech-WLED-Sync) | Windows tray application to sync Logitech gaming peripherals to WLED.
