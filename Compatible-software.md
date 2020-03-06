@@ -18,7 +18,9 @@ Source programs generate light data and stream them to WLED in real time.
 [LedFx](https://github.com/ahodges9/LedFx) | A music visualization tool written in Python. Connects to WLED via E1.31 or UDP. [Dr.Zzs tutorial video](https://www.youtube.com/watch?v=ipSfQdfX4fE)
 <a href="https://github.com/Lord-FEAR/Prismatik-WLED-WiFi">Prismatik WLED-WiFi</a> | Ambilight via WiFi - a Plugin for Prismatik for WLED support.
 <a href="http://xlights.org/">xLights</a> | xLights is a Light Sequencer and Show scheduler which works with WLED. Dr.Zzs has made some videos to set it up. <a href="https://www.youtube.com/watch?v=p7wV6A26Gak">Intro Video</a>
-[Hyperion](https://hyperion-project.org/) | Hyperion is an opensource Bias or Ambient Lighting implementation which you might know from TV manufacturers. It supports many LED devices and video grabbers. Support for WLED through UDPRaw at port 19446 or E1.31.
+[Hyperion.ng](https://hyperion-project.org/) | Hyperion is an open-source Bias or Ambient Lighting implementation which you might know from TV manufacturers. It supports many LED devices and video grabbers. Support for WLED through UDPraw at port 19446 or E1.31. Install on Raspberry Pi with LibreELEC through SSH with script `wget -qO- https://git.io/JvgVC | bash` and then access hyperion.ng web page at `http://IP.FROM.YOU.RPI:8090` |
+
+
 
 ## Various
 
