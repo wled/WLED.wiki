@@ -9,7 +9,7 @@ Controllers use the WLED API to change the current light settings.
 |---|---|
 [Home Assistant](https://www.home-assistant.io/integrations/wled/) | Versatile and feature rich home automation system. Out-of-the-box WLED integration with automatic discovery.
 [IObroker adapter](https://github.com/iobroker-community-adapters/ioBroker.wled) | IObroker is another good home automation system with a WLED adapter.
-[openHAB](https://www.home-assistant.io/integrations/wled/) | Feature rich home automation system. WLED integration mase easy. [Link 2] (https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783) 
+[openHAB](https://www.home-assistant.io/integrations/wled/) | Feature rich home automation system. WLED integration mase easy. [Link 2] (https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783) |
 
 ## Sources
 Source programs generate light data and stream them to WLED in real time.
