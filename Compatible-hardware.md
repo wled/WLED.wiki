@@ -7,7 +7,7 @@ This page lists some third-party hardware and/or tools which are working with WL
 Name | Chip | Description | Compatibility
 |---|---|---|-|
 [Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | An affordable ESP8266 development board. Aircoookie's recommendation for running WLED. Curent version: 3.1.0 | ✓
-[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | ESP8266 development board with external antenna connector. Curent version: 2.0.0 | ✓
+[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | A newer development board with external antenna connector. Curent version: 2.0.0 | ✓
 [NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Another popular ESP8266 development board. A bit bigger than the D1 and has pins presoldered. There are multiple versions with slight differences, not all are tested. | ✓
 [Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Another alternative of ESP8266 board. OLED display 128X32 pixel, battery charger on board. Almost same functionality and price as Wemos board. Plus can be used in projects with external batteries. | ✓
 ESP-01 | ESP8266 | One of the first and cheapest ESP8266 boards available. **_Not recommended for WLED_** (needs external USB/serial chip, voltage converter, only has 1mb of flash, so soon no wireless updates possible) | x
