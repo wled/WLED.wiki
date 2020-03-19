@@ -18,8 +18,8 @@ NodeMCU-32s | ESP32 | The most common ESP32 development board. Works well, depen
 
 Name | Description
 |---|---|
-[QuinLED Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno/) | The ultimate DIY board for digital LED driving! Integrates level shifter and safety features. Works with Wemos D1 mini and D1-style ESP32 boards.
-[WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | Maybe not ultimate :) but DIY board 100% compatible with WLED project! Level shifter, fuse for LED strip, resettable fuse for development board, exposed I2C interface for display or sensors, relay for energy saving, temperature sensor. Works with Wemos D1 mini and D1-style ESP32 boards.
+[QuinLED Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno/) | DIY board for digital LED driving. Integrated level shifter and safety features. Works with Wemos D1 mini and D1-style ESP32 boards.
+[WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | DIY board 100% compatible with WLED project. Integrated level shifter, fuse for LED strip, resettable fuse for development board, exposed I2C interface for display or sensors, relay for energy saving and temperature sensor. Works with Wemos D1 mini and D1-style ESP32 boards.
 [WLED waterproof controller with external antenna](https://github.com/srg74/Controller-for-WLED-firmware) | DIY board designed for use outside permanently and for longer range Wi-Fi connection. No SMD components means easier to solder for DIYers. 100% compatible with WLED project. Level shifter, fuse for LED strip, resettable fuse for Wi-Fi module, exposed I2C interface for display or sensors, relay for energy saving, temperature sensor. Build around ESP-07S module.
 [Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | A Level Shifter Shield (74HCT125) - by Evil Genius Labs LLC.
 
