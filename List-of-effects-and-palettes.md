@@ -103,6 +103,7 @@
 | 98 | Percent | Lights up a percentage of segment | Percentage
 | 99 | Ripple Rainbow | Like ripple, but with a dimly lit changing background | Rate of new ripples
 | 100 | Heartbeat | led strip pulsing rhythm similar to a heart beat | -
+| 101 | Pacifica | Gentle, blue-green ocean waves (one colour palette currently) | Intensity of waves
 
 ### Palettes
 
