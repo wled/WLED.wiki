@@ -27,6 +27,7 @@ Dale L.
 David C.  
 David M.   
 [@Def3nder](https://github.com/Def3nder)    
+Dennis H.   
 Dinos P.   
 Donn L.   
 Duane B.   
