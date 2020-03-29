@@ -17,6 +17,7 @@ Everyone you see on the Contributors page and:
 Allan McN.  
 Andrew G.  
 Anton A.  
+Brendan W.   
 Bryan H.   
 Christian K.   
 Cody M.  
