@@ -1,6 +1,6 @@
 ### Still under construction, feel free to add to the list! 
 
-This page lists some third-party hardware and/or tools which are working with WLED!
+This page lists some third-party hardware and/or tools that are working with WLED!
 
 Please use a decent and neutral description when adding things to this list.
 
@@ -8,26 +8,27 @@ Please use a decent and neutral description when adding things to this list.
 
 Name | Chip | Description
 |---|---|---|
-[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | An affordable ESP8266 development board. Aircoookie's recommendation for running WLED. Curent version: 3.1.0
-[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | A newer development board with external antenna connector. Works very well with WLED. Recommended if your signal strength is too low with another board. Curent version: 2.0.0
-[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Another popular ESP8266 development board. A bit bigger than the D1 and has pins presoldered. There are multiple versions with slight differences, not all are tested.
-[Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Another alternative of ESP8266 board. OLED display 128X32 pixel, battery charger on board. Almost same functionality and price as Wemos board. Plus can be used in projects with external batteries.
+[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | An affordable ESP8266 development board. Aircoookie's recommendation for running WLED. Current version: 3.1.0
+[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | A newer development board with an external antenna connector. Works very well with WLED. Recommended if your signal strength is too low with another board. Current version: 2.0.0
+[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Another popular ESP8266 development board. A bit bigger than the D1 and has pins pre-soldered. There are multiple versions with slight differences, not all are tested.
+[Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Another alternative of ESP8266 board. OLED display 128X32 pixel, battery charger on board. Almost the same functionality and price as the Wemos board. Plus it can be used in projects with external batteries.
 ESP-01 | ESP8266 | One of the first and cheapest ESP8266 boards available. **_Not recommended for WLED_** (needs external USB/serial chip, voltage converter, only has 1mb of flash, so soon no wireless updates possible)
 [Shelly RGBW2](https://shelly.cloud/wifi-smart-shelly-rgbw-2/) | ESP8266 | For "analog"-LED use! Runs on 12-24VDC. One button and one input.
 [H803 WiFi](https://github.com/srg74/WLED/wiki/H803WiFi) | ESP8266 | ESP8266EX based controller with level shifter inside. Data pin GPIO1 Clock pin GPIO14. Tested with WS2813 strip and WLED v0.9.1 Build 2003262.
 [D1 mini-style ESP32](https://acrobotic.com/products/acr-00024) | ESP32 | A nice compact ESP32 development board. D1 mini compatible layout.
+[ESP32 DevKitC v4](https://www.digikey.com/product-detail/en/espressif-systems/ESP32-DEVKITC-32D/1965-1000-ND/9356990) | ESP32 | The original ESP32 Development Board made by Espressif Systems.
 NodeMCU-32s | ESP32 | The most common ESP32 development board. Works well, depending on the board you might have to press the "Boot" button while USB flashing
 [Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Based board with 12 WS2812 LEDs Onboard (6 on each side) + Gyro Sensor (Business project)
-[Merkury MI-BW210-999W](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-2-Pack/669037420) | ESP8285 | Tuya Style WiFi Led light bulb, Warm White + RGB. There are two versions of this same bulb sold in the same packaging only way to check is to look at the bulb, EBEQPW92 uses pwm led control and is compatible with wled however EBEQPW06 uses a SM16716 chip and is not currently compatible with wled. Managed to flash using tuya-convert and a custom wled build with the following analog pin out: B:4, G:5, R:13, W:14. Extras disabled to allow OTA, OTA only way to flash this, programming headers are not internally available. 
+[Merkury MI-BW210-999W](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-2-Pack/669037420) | ESP8285 | Tuya Style WiFi Led light bulb, Warm White + RGB. There are two versions of this same bulb sold in the same packaging only way to check is to look at the bulb, EBEQPW92 uses PWM led control and is compatible with WLED however EBEQPW06 uses an SM16716 chip and is not currently compatible with WLED. Managed to flash using tuya-convert and a custom WLED build with the following analog pinout: B:4, G:5, R:13, W:14. Extras disabled to allow OTA, OTA only way to flash this, programming headers are not internally available. 
 
 ## Useful boards and addons
 
 Name | Description
 |---|---|
 [QuinLED Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno/) | DIY board for digital LED driving. Integrated level shifter, temperature sensor option, 12v compatibility, pull-up/down GPIO and safety features. Works with Wemos D1 mini and D1-style ESP32 boards.
-[WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | DIY board 100% compatible with WLED project. Integrated level shifter, fuse for LED strip, resettable fuse for development board, exposed I2C interface for display or sensors, relay for energy saving and temperature sensor. Works with Wemos D1 mini and D1-style ESP32 boards.
-[WLED waterproof controller with external antenna](https://github.com/srg74/Controller-for-WLED-firmware) | DIY board designed for use outside permanently and for longer range Wi-Fi connection. No SMD components means easier to solder for DIYers. 100% compatible with WLED project. Level shifter, fuse for LED strip, resettable fuse for Wi-Fi module, exposed I2C interface for display or sensors, relay for energy saving and temperature sensor. Build around ESP-07S module.
-[Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | A Level Shifter Shield (74HCT125) - by Evil Genius Labs LLC.
+[WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | DIY board 100% compatible with WLED project. Integrated level shifter, fuse for LED strip, resettable fuse for the development board, exposed I2C interface for display or sensors, relay for energy-saving and temperature sensor. Works with Wemos D1 mini and D1-style ESP32 boards.
+[WLED waterproof controller with external antenna](https://github.com/srg74/Controller-for-WLED-firmware) | DIY board designed for use outside permanently and for longer range Wi-Fi connection. No SMD components means it is easier to solder for DIYers. 100% compatible with WLED project. Level shifter, fuse for LED strip, resettable fuse for Wi-Fi module, exposed I2C interface for display or sensors, relay for energy-saving and temperature sensor. Build around ESP-07S module.
+[Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | A level shifter shield (74HCT125) - by Evil Genius Labs LLC.
 
 ## USB/TTL adapters
 
