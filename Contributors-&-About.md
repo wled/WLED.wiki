@@ -14,6 +14,7 @@ Everyone you see on the Contributors page and:
 
 ### Testing, Contributors and Supporters
 47 Products  
+Achmed E.  
 Allan McN.  
 Andrew G.  
 Anton A.  
@@ -48,6 +49,7 @@ George V.
 Graham W.  
 Gunnar B.   
 Håkan H.  
+App.doNotProcessConnectivityEvents = true;
 Heiko   
 Hermann S.   
 [@illuxions](https://github.com/illuxions)  
@@ -68,6 +70,7 @@ Josh A.
 Kjell-Einar A.  
 Laurence C.   
 Leonhard A.   
+Leonhard S.  
 [@MatFl](https://github.com/MatFl)   
 Marc R.   
 Mario F. S.  
