@@ -170,9 +170,9 @@ Beside the **digital addressable** LED stripes the good old **analog** LED strip
 ## My question or solution is not on this page
 
 <details>
-<summary>Maybe check out the forum?</summary>
+<summary>How about checking out the forum?</summary>
 
-You can check out and use [the WLED Discord forum](https://wled.discourse.group).
+You can check out and use [the WLED Discourse forum](https://wled.discourse.group).
 
 </details>
 
@@ -183,21 +183,21 @@ Maybe someone already reported your issue, so everybody supplying support would 
 </details>
 
 <details>
-<summary>If i report a new Issue, what do i need to share?</summary>
+<summary>If I report a new Issue, what do i need to share?</summary>
 
 When you create a ticket, please share:
 
 - your devices
- - exact controller, maybe a link to the shop you bought it from
- - LED-strip type
- - nr of LEDs
- - specifications of your power supply
+- exact controller, maybe a link to the shop you bought it from
+- LED-strip type
+- Amount of LEDs
+- specifications of your power supply
 - how you wired up all components (a diagram and/or picture often helps)
 - the BIN-file you tried to flash (version and file name)
-- with what software and command and config you tried to fash
-- whether you followed the quick start and compile settings at https://github.com/Aircoookie/WLED/wiki ?
-- whether it ever worked
-- if it works without any LEDs connected (for instance the controller just connected to your PC over USB)
-- whether you're using/trying to use DHCP or static IP
-- whether you tried to use a mobile hotspot instead of your WLAN AP 
+- What software and command and config did you try to flash with?
+- Have you followed the quick start and compile settings at https://github.com/Aircoookie/WLED/wiki ?
+- Has it worked before?
+- Does it works without any LEDs connected? (for instance the controller just connected to your PC over USB)
+- Are you using/trying to use DHCP or static IP?
+- Did you try to use a mobile hotspot instead of your WLAN AP/home wifi?
 </details>
