@@ -10,6 +10,7 @@
 [Presets](https://github.com/Aircoookie/WLED/wiki/Presets)   
 [Segments](https://github.com/Aircoookie/WLED/wiki/Segments)   
 [Webserver sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)   
+[Control a relay](https://github.com/Aircoookie/WLED/wiki/Control-a-relay-with-WLED)
 
 ### Interfaces
 [Blynk](https://github.com/Aircoookie/WLED/wiki/Blynk)   
