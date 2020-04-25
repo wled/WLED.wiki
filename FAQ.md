@@ -15,6 +15,13 @@ Some users report first erasing the flash (yes, even on a new device) sometimes 
 ## Connection issues
 
 <details>
+<summary>Once I attach LEDs, I can't connect to the ESP anymore!</summary>
+
+The gpio2/D4 pin needs to be high (pullup) at powerup time for the controller to boot successfully.
+If you accidentally connected the strip the wrong way (if it has arrows printed on, make sure they face away from the pin, otherwise pay attention to the DIN printing). Most strips have the 3-pin male JST connector with 3 holes on the input side. Some users have reported troubles booting even with the direction being correct. In that case, please try adding a 3.3 or 4.7kOhms resistor between the data pin and 3v3 pin!
+</details>
+
+<details>
 <summary>I have entered my WiFi credentials and rebooted, but I can not connect to the module now!</summary>
 
 If you did not enter a static IP, the module will automatically obtain a dynamic IP from the router.
