@@ -10,7 +10,8 @@ Everyone you see on the Contributors page and:
 [@timothybrown](https://github.com/timothybrown) added MQTT authentication!   
 [@viknet365](https://github.com/viknet365) ported the Meteor effect!   
 [@wiesendaniel](https://github.com/wiesendaniel) added the configuration for the PlatformIO IDE!   
-[@YeonV](https://github.com/YeonV) provided the initial HomeAssistant MQTT light config!
+[@YeonV](https://github.com/YeonV) provided the initial HomeAssistant MQTT light config!  
+_This list is incomplete._  
 
 ### Testing, Contributors and Supporters
 47 Products  
@@ -112,6 +113,7 @@ Simon
 S M Ark.   
 [@synssins](https://github.com/synssins)   
 Teemu H.   
+Thomas E.  
 Thomas S.   
 Timothy M.  
 Timothy L.   
