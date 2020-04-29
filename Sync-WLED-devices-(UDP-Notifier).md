@@ -11,10 +11,6 @@ Additionally, there is a quick toggle for it in both UIs:
  
 You can easily group WLED devices (for example all in one room) by changing the UDP port of all devices you want in that group.
 
-### Notice
-
-When the UPD port is/was changed you need to reboot the device to get the UDP sunyc on the new port running because the change is not done in realtime.
-
 ### Protocol description
 
 When enabled, the module where a value was changed will send an UDP broadcast to a port (default 21324).
