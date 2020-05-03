@@ -65,6 +65,7 @@ Jens
 Jeremy D.  
 Jim P.  
 [@jolll-dk](https://github.com/jolll-dk)   
+Jordan A.  
 Jordan J.  
 Joseph S.   
 Josh A.  
