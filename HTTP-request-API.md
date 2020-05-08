@@ -107,7 +107,7 @@ Parameter | Value Range | Description | Since Version
 &NB= | 0 or 1 | Cronixie Backlight | 0.4
 &IT | none | Include UI color theme in API response | 0.8.2
 &RD= | 0 or 1 | Toggle realtime UDP | 0.8.4
-&NP | none | Used with presets to save to RAM only to prevent flash wearout | unknown
+&NP | none | Used with presets to save to RAM only to prevent flash wearout | 0.10.0
 
 ## XML response
 This is the XML file sent as response to every API call.
