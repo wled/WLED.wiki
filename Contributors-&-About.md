@@ -99,6 +99,7 @@ Pascal B.
 Pat   
 Paul B.  
 Paul-Christiaan D.  
+Paul H.  
 [@pete111](https://github.com/pete111)   
 Petru F.  
 Primoz   
