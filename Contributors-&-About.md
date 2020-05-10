@@ -46,6 +46,7 @@ Eric P.
 Eric Z.   
 e-town   
 [@Errurion](https://github.com/Errurion)   
+Fabian N.   
 Fil   
 Gary O.   
 Geert De V.  
