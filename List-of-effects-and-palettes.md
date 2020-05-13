@@ -16,7 +16,7 @@
 | 11 | Dual Scan | Same as Scan but uses two lights starting at both ends <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | scan dot size
 | 12 | Fade | Fades smoothly between primary and secondary color <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_12.gif) | -
 | 13 | Theater | Pattern of one lit and two unlit LEDs running <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | Gap in lights
-| 14 | Theater Rainbow | Same as Chase but uses colors of the rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | -
+| 14 | Theater Rainbow | Same as Theater but uses colors of the rainbow <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | -
 | 15 | Running | Sine Waves scrolling <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wavelength
 | 16 | Saw | Sawtooth Waves scrolling <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wavelength
 | 17 | Twinkle | Random LEDs light up in the primary color with secondary as background, turns all off <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_17.gif) | Amount of LEDs turning on
