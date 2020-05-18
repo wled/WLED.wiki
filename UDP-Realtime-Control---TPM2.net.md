@@ -4,6 +4,11 @@ You can now use WLED with the popular Ambilight software Hyperion.
 Just configure Hyperion to use an UDP device with protocol 0 on port 19446!
 The maximum number of LEDs supported in this mode is 490. (WLED 0.8.0 and lower: 341)
 
+### TPM2.NET
+
+Supported in latest master and will be available in WLED 0.10.1.
+Please set the WLED broadcast UDP port to 65506 in Sync settings to enable receiving TPM2.NET data.
+
 ### UDP Realtime
 
 Additionally, WLED offers a way to directly drive the connected LEDs via UDP. The protocol is referred to as WLED [Audio-Reactive-Led-Strip](https://github.com/scottlawsonbc/audio-reactive-led-strip) (WARLS), since the support of that project was its primary goal. However, it can also be used for other realtime applications like an ambilight.
