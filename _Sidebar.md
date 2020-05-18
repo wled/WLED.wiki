@@ -16,7 +16,7 @@
 [Blynk](https://github.com/Aircoookie/WLED/wiki/Blynk)   
 [DMX Output](https://github.com/Aircoookie/WLED/wiki/DMX-Output)   
 [E1.31 (DMX) / Art-Net](https://github.com/Aircoookie/WLED/wiki/E1.31-DMX)   
-[UDP Realtime](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)   
+[UDP Realtime / tpm2.net](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)   
 [HTTP Request API](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)   
 [Infrared](https://github.com/Aircoookie/WLED/wiki/Infrared-Control)   
 [JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API)   
