@@ -2,6 +2,8 @@ This page is to honor the work of all the people who helped to make WLED what it
 
 ### Direct Contributors to WLED code   
 Everyone you see on the Contributors page and:  
+8bitbrett made the WiFi auto connect QR code with the Aircoookie/WLED logo!
+adamo made the animated Discord server logo!
 [@debsahu](https://github.com/debsahu) provided the HomeAssistant autodiscovery and a lot of help with PIO!  
 [@frenck](https://github.com/frenck) made an amazing, stable and feature-packed native integration with HomeAssistant!   
 [@photocromax]() is helping bringing the Live visualization feature to life and added GIF previews to the doc!   
