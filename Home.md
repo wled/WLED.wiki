@@ -20,7 +20,7 @@ For current compiles I recommend the latest Arduino core version 2.6.2.
 </details>
 
 **3.** Use a WiFi device to connect to the access point `WLED-AP` using the default password `wled1234`.
-You can also just scan this QR code:
+You can also just scan this QR code:   
 ![](https://i.ibb.co/h2YswXK/WLED-QR-Connect-WB.png)
 
 Go to the IP `4.3.2.1` in your browser. You should also be able to use the embedded DNS server and connect to `wled.me` if in access point mode.
