@@ -4,6 +4,16 @@ This page lists some third-party hardware and/or tools that are working with WLE
 
 Please use a decent and neutral description when adding things to this list.
 
+## Addressable LED Strips
+Type | Comments
+|---|---|
+WS2812B | 5v
+SK6812 | 5v
+APA102 | 5v
+WS2811 | 12v
+WS2815 | 12v
+GS8208 | 12v
+
 ## ESP8266/ESP32 boards
 
 Name | Chip | Description
