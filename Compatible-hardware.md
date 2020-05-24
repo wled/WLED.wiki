@@ -10,7 +10,7 @@ Type | Voltage | Comments
 WS2812B | 5v 
 SK6812 | 5v
 APA102 | 5v
-WS2811 | 12v
+WS2811 | 12v | 3-LED segments
 WS2815 | 12v
 GS8208 | 12v
 
