@@ -8,11 +8,11 @@ Please use a decent and neutral description when adding things to this list.
 Type | Voltage | Comments
 |---|---|---|
 WS2812B | 5v 
-SK6812 | 5v
+SK6812 | 5v | RGBW
 APA102 | 5v | C/D
-WS2801 | 5v? | C/D
-LPD8806 | 5v? | C/D
-TM1814 | 5v? | C/D
+WS2801 | 5v | C/D
+LPD8806 | 5v | C/D
+TM1814 | 12v | RGBW
 WS2811 | 12v | 3-LED segments?
 WS2815 | 12v
 GS8208 | 12v
