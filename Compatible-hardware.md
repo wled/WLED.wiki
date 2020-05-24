@@ -13,7 +13,7 @@ APA102 | 5v | C/D
 WS2801 | 5v | C/D
 LPD8806 | 5v | C/D
 TM1814 | 12v | RGBW
-WS2811 | 12v | 3-LED segments?
+WS2811 | 12v | 3-LED segments
 WS2815 | 12v
 GS8208 | 12v
 
