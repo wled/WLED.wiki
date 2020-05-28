@@ -46,6 +46,14 @@ Name | Description
 [WLED waterproof controller with external antenna](https://github.com/srg74/Controller-for-WLED-firmware) | DIY board designed for use outside permanently and for longer range Wi-Fi connection. No SMD components means it is easier to solder for DIYers. 100% compatible with WLED project. Level shifter, fuse for LED strip, resettable fuse for Wi-Fi module, exposed I2C interface for display or sensors, relay for energy-saving and temperature sensor. Build around ESP-07S module.
 [Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | A level shifter shield (74HCT125) - by Evil Genius Labs LLC.
 
+## Levelshifters
+
+Name | Description
+|---|---|
+SN74AHCT125N | Aircoookie's recommended levelshifter. Used on the QuinLed Dig-Uno.
+SN74HCT125N | Slower, cheaper version. Works just as well for WS2812, but not recommended for APA102.
+TXS0102 | A bidirectional levelshifter that works well with WLED.
+
 ## USB/TTL adapters
 
 Name | Description
