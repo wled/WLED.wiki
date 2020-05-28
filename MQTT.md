@@ -1,10 +1,10 @@
-**Notice:** The MQTT implementation is currently being **restructured** to provide a better experience for users of Home Assistant and other automation software. **This will be a breaking change**, so the documentation below only refers to WLED versions up to and including 0.8.5. For details regarding the rework, please see [#207](https://github.com/Aircoookie/WLED/issues/207)!
+**Notice:** The MQTT implementation is currently being **restructured** to provide a better experience for users of Home Assistant and other automation software. **This will be a breaking change**. For details regarding the rework, please see [#207](https://github.com/Aircoookie/WLED/issues/207)!
 
 WLED versions from 0.8.0 up are able to connect to an MQTT broker for smart home control.
 Connection to both domains and IP servers is supported on port 1883.
 
 Secure connections are not currently supported. I recommend only connecting to local MQTT brokers.
-From v0.8.4 on, WLED supports MQTT autodiscovery by the HomeAssistant software. 
+In v0.8.4 on, WLED supports MQTT autodiscovery by the HomeAssistant software. 
 
 WLED will subscribe to up to six topics to change the state of the lights.
 
@@ -37,4 +37,4 @@ Additionally, on light change, WLED will publish to 3 topics for MQTT clients to
 - **[mqttDeviceTopic]/v**\
   -> Contains XML API response (same as HTTP API)
 
-There is no support for authentication/encryption at this time.
+There is support for client ID and authentication, but this is presently transmitted over an unencrypted connection, so please *do not* use the same password for other services.
