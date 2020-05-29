@@ -159,6 +159,7 @@ Although pins D1 and D2 are usually regarded the best GPIO pins to use in an ESP
 <summary>Why can I only use 500 LEDs on the ESP8266 GPIO pin 3?</summary>
 
 The problem is the DMA hardware driving method used on (just) that pin. It works well, but uses **4x (!)** as much RAM memory as the UART hardware driving on pin 2 and the bitbang driver on all other pins.
+</details>
    
 ## General Questions
 
