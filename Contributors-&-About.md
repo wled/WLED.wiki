@@ -50,6 +50,7 @@ Eric Z.
 e-town   
 [@Errurion](https://github.com/Errurion)   
 Fabian N.   
+Felix S.   
 Fil   
 Gary O.   
 Geert De V.  
