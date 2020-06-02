@@ -124,6 +124,7 @@ Self (Discord @tube)
 Sergio M.  
 Stefan S.  
 Stephen   
+Steve O.   
 Simon   
 S M Ark.   
 [@synssins](https://github.com/synssins)   
