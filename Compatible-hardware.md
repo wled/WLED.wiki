@@ -50,7 +50,7 @@ Name | Description
 
 Name | Description
 |---|---|
-SN74AHCT125N | Aircoookie's recommended levelshifter. Used on the QuinLed Dig-Uno.
+SN74AHCT125N | Aircoookie's recommended levelshifter. Used on the QuinLed Dig-Uno and <a href="https://github.com/srg74/WLED-wemos-shield">WLED Wemos shield</a>.
 SN74HCT125N | Slower, cheaper version. Works just as well for WS2812, but not recommended for APA102.
 TXS0102 | A bidirectional levelshifter that works well with WLED.
 
