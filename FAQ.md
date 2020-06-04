@@ -1,5 +1,12 @@
 This page will continually get updated with questions often asked.
 
+## Contents
+
+### Installation
+
+- [I've flashed a bin, but i get no response at all](FAQ#ive-flashed-a-bin-but-i-get-no-response-at-all)
+
+
 ## Installation
 
 ### What binary should I use?
