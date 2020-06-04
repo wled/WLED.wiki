@@ -18,6 +18,32 @@ This page will continually get updated with questions often asked.
 - [I'm having a bootloop! (LEDs turn on every ~5seconds)](FAQ#im-having-a-bootloop-leds-turn-on-every-5seconds)
 - [Still having connection issues/connection dropping: what more can i check?](FAQ#still-having-connection-issuesconnection-dropping-what-more-can-i-check)
 
+### Compilation issues
+
+- [When compiling WLED in VS Code using platformio, I get an error.](FAQ#when-compiling-wled-in-vs-code-using-platformio-i-get-an-error)
+
+### LED issues
+
+- [My LEDs don't turn on at all.](FAQ#my-leds-dont-turn-on-at-all)
+- [My LEDs don't get as bright as they should!](FAQ#my-leds-dont-get-as-bright-as-they-should)
+- [When I select green, the LEDs turn red!](FAQ#when-i-select-green-the-leds-turn-red)
+- [My LEDs act funny and flicker randomly.](FAQ#my-leds-act-funny-and-flicker-randomly)
+- [Not all my LEDs turn on.](FAQ#not-all-my-leds-turn-on)
+- [How to turn off the bright blue onboard LED?](FAQ#how-to-turn-off-the-bright-blue-onboard-led)
+- [Why is gpio2/D4 the default LED pin?](FAQ#why-is-gpio2d4-the-default-led-pin)
+- [Why can I only use 500 LEDs on the ESP8266 GPIO pin 3?](FAQ#why-can-i-only-use-500-leds-on-the-esp8266-gpio-pin-3)
+- [What LED strip hardware is supported by WLED?](FAQ#what-led-strip-hardware-is-supported-by-wled)
+
+### General questions
+
+- [What does the name WLED mean?](FAQ#what-does-the-name-wled-mean)
+
+### My question or solution is not on this page
+
+- [Check out the WLED forum!](https://wled.discourse.group/)
+- [Look through the Issues](FAQ#look-through-the-issues)
+- [If I report a new Issue, what do i need to share?](FAQ#if-i-report-a-new-issue-what-do-i-need-to-share)
+
 
 
 ## Installation
@@ -154,7 +180,6 @@ This LED can be very distracting. Unfortunately it can't easily be disabled as i
 - Use a different `LEDPIN`, although the default is recommended for stable operation
 
 
-
 ### Why is gpio2/D4 the default LED pin?
 
 Although pins D1 and D2 are usually regarded the best GPIO pins to use in an ESP8266 project, D4 is the default in WLED, despite having two major and one minor drawback. The major drawbacks are the permanently lit blue onboard LEDs and the fact that the pin level needs to be high (pullup) at powerup or the controller will not boot. A minor drawback is that the `Serial1` bus can not be used, but this is irrelevant in most cases, as the USB/serial converter is connected to the other `Serial` interface. The reason for using this pin is that it uses UART hardware driving, which increases stability and decreases CPU overhead especially with larger amounts of pixels.
@@ -163,13 +188,6 @@ Although pins D1 and D2 are usually regarded the best GPIO pins to use in an ESP
 ### Why can I only use 500 LEDs on the ESP8266 GPIO pin 3?
 
 The problem is the DMA hardware driving method used on (just) that pin. It works well, but uses **4x (!)** as much RAM memory as the UART hardware driving on pin 2 and the bitbang driver on all other pins.
-
-
-## General Questions
-
-### What does the name WLED mean?
-
-WiFi Lighting Effects Driver. Also it has LED in the name and is similar to the official term for WiFi, WLAN!
 
 
 ### What LED strip hardware is supported by WLED?
@@ -198,6 +216,12 @@ Beside the **digital addressable** LED stripes the good old **analog** LED strip
 - 4 pins: RGB
 - 5 pins: RGBW / RGBWW / RGBCW / RGBNW (RGB + one white channel)
 - 6 pins: RGBCT (RGB + 2 white channels)
+
+## General Questions
+
+### What does the name WLED mean?
+
+WiFi Lighting Effects Driver. Also it has LED in the name and is similar to the official term for WiFi, WLAN!
 
 
 ## My question or solution is not on this page
