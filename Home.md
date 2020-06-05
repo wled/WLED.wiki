@@ -19,6 +19,8 @@ For current compiles I recommend the latest Arduino core version 2.6.2.
 - You will need to install the NeoPixelBus library by Makuna (2.5.7), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 </details>
 
+If everything worked the LEDs will light up in bright orange to stimulates courage, friendliness and success!
+
 **3.** Use a WiFi device to connect to the access point `WLED-AP` using the default password `wled1234`.
 You can also just scan this QR code:   
 ![](https://i.ibb.co/h2YswXK/WLED-QR-Connect-WB.png)
