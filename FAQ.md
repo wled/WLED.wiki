@@ -37,6 +37,7 @@ This page will continually get updated with questions often asked.
 ### General questions
 
 - [What does the name WLED mean?](FAQ#what-does-the-name-wled-mean)
+- [What is the difference between the brightness sliders in the web UI?](FAQ#what-is-the-difference-between-the-brightness-sliders-in-the-web-ui)
 
 ### My question or solution is not on this page
 
@@ -226,8 +227,10 @@ WiFi Lighting Effects Driver. Also it has LED in the name and is similar to the 
 
 ### What is the difference between the brightness sliders in the web UI?
 
-There are three brightness sliders in the web UI. The white one in the **top bar** is the **master brightness** - it scales down every single color and all effects, palettes and segments by the same factor.  
-In contrast, the slider **underneath the color wheel only** applies to the **currently selected color** and will not affect the brightness of other colors or Palettes. It is recommended to use this slider only if you like a darker version of a color alongside other, brighter colors. It should not be used to control the overall brightness, so it is recommended to leave it on maximum and instead use the master brightness control.
+There are three brightness slider types in the web UI. The white one in the **top bar** is the **master brightness** - it scales down every single color and all effects, palettes and segments by the same factor.  
+  
+In contrast, the slider **underneath the color wheel only** applies to the **currently selected color** and will not affect the brightness of other colors or Palettes. It is recommended to use this slider only if you like a darker version of a color alongside other, brighter colors. It should not be used to control the overall brightness, so it is preferable to leave it on maximum and instead use the master brightness control.  
+
 There is a third brightness slider in each Segment panel. This serves the same purpose as master brightness, but limited to that segment. Please note that this does not override the master brightness, but instead is an additional downscaling. (If you set both Master and Segment brightness sliders to 50%, the resulting brightness is 25%) 
 
 
