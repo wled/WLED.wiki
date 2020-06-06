@@ -106,7 +106,7 @@ Sample JSON API response (v0.8.4):
 | JSON key | Value range | Description
 | --- | --- | --- |
 on | bool | On/Off state of the light
-bri | 0 to 255 | Brightness of the light. If _on_ is `false`, contains last brightness when light was on (aka brightness when _on_ is set to true). Setting _bri_ to 0 is supported but deprecated, it is recommended to use the range 1-255. The state response will never have the value `0` for _bri_.
+bri | 0 to 255 | Brightness of the light. If _on_ is `false`, contains last brightness when light was on (aka brightness when _on_ is set to true). Setting _bri_ to 0 is supported but it is recommended to use the range 1-255 and use `on: false` to turn off. The state response will never have the value `0` for _bri_.
 transition | 0 to 255 | Duration of the crossfade between different colors/brightness levels. One unit is 100ms, so a value of `4` results in a transition of 400ms.
 tt | 0 to 255 | Similar to transition, but applies to just the current API call. Not included in state response.
 ps | -1 to 65535 | ID of currently set preset.
