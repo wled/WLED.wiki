@@ -88,6 +88,7 @@ Parameter | Value Range | Description | Since Version
 &S2= | 0 to ledcount | Set segment stop | 0.9.0
 &GP= | 1 to 255 | Set segment grouping | 0.9.1
 &SP= | 0 to 255 | Set segment spacing | 0.9.1
+&RV= | 0 or 1 | Reverse/Flip Segment direction | 0.9.1
 
 ## General and Experimental
 
