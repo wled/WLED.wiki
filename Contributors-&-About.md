@@ -136,6 +136,7 @@ Timothy M.
 Timothy L.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
+Tyler R.  
 Valère M.  
 Volker B.  
 Vyacheslav A.  
