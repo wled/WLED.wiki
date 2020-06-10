@@ -106,6 +106,14 @@
 | 101 | Pacifica | Gentle, blue-green ocean waves (one color palette currently) | Intensity of waves
 | 102 | Candle Multi | Like candle effect, but each LED has it's own flicker pattern | Intensity of flicker
 | 103 | Solid Glitter | Like Glitter, but with solid color background | Amount of glitter
+| 104 | _Sunrise_ | simulates a gradual sunrise (in sourcecode) | how sunny
+| 105 | _Phased_ | Sine waves (in sourcecode) | wave brightness against background
+| 106 | _Twinkle Up_ | Twinkle effect with fade-in (in sourcecode) | amount of twinkle
+| 107 | _Noise Pal_ | Peaceful noise that's slow and with gradually changing palettes (in sourcecode) | wave intensity
+| 108 | _Sinewave_ | controllable sine waves (in sourcecode) | winewave frequency
+| 109 | _Phased Noise_ | noisy sine waves (in sourcecode) | wave brightness against background
+| 110 | _Flow_ | Blend of palette and spot effects (in sourcecode) | waveform frequency
+
 
 ### Palettes
 
