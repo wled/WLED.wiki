@@ -3,6 +3,9 @@ You can find precompiled .bin files on the <a href="../releases">release page</a
 
 `WLED_[...]_ESP[...].bin`
 
+If you are not sure what binary you should use look at this page:
+[What binary should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
+
 ## 2. Downloading the Flash Download Tools
 Espressif has an official GUI tool for Windows.
 It has a lot of options and can be used for the ESP8266 and ESP32.
