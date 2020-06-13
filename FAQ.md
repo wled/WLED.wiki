@@ -4,7 +4,7 @@ This page will continually get updated with questions often asked.
 
 ### Installation
 
-- [What binary should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)
+- [What binary should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
 - [I've flashed a bin, but i get no response at all](FAQ#ive-flashed-a-bin-but-i-get-no-response-at-all)
 
 ### Connection issues
@@ -52,7 +52,7 @@ This page will continually get updated with questions often asked.
 
 ### What binary should I use?
 
-Please see [this page](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary).
+Please see [this page](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use).
 
 
 ### I've flashed a bin, but i get no response at all
