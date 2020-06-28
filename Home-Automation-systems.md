@@ -9,9 +9,12 @@ Please see https://github.com/frustreermeneer/domoticz-wled-plugin !
 ## Openhab: 
 The connection is made via MQTT broker & Openhab MQTT Binding (2.5x)
 
+with configuration files 
 Please find the details in 
 https://community.openhab.org/t/wled-control-without-the-binding/101120
 
+With Pre-configured Binding 
+https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286
 
 ## Indigo Domotics:
 Please see https://www.indigodomo.com/pluginstore/214/ !
