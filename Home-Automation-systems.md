@@ -12,7 +12,6 @@ The connection is made via MQTT broker & Openhab MQTT Binding (2.5x)
 Please find the details in 
 https://community.openhab.org/t/wled-control-without-the-binding/101120
 
-and Config Files on  https://github.com/sujitrp/OPenHab-WLED-configuration-
 
 ## Indigo Domotics:
 Please see https://www.indigodomo.com/pluginstore/214/ !
