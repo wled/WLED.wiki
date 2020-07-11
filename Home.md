@@ -4,7 +4,7 @@ If not noted otherwise, all information applies to the latest release (v0.10.0).
 
 ### Quick start guide:
 
-**1.** Connect a  WS2812B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). _If this wire cannot be kept short, use a [level shifter/translator](https://nl.aliexpress.com/item/1972789887.html)._ Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
+**1.** Connect a  WS2812B-compatible RGB(W) led strip to `GPIO2` (NodeMCU/Wemos pin `D4`). _If this wire cannot be kept short, use a [level shifter/translator](https://github.com/Aircoookie/WLED/wiki/Compatible-hardware#levelshifters)._ Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`) and ground.
 
 **2.** Flash the software to your ESP module! There are two options for this step:
 
