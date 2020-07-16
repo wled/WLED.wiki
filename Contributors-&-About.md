@@ -64,6 +64,7 @@ Håkan H.
 App.doNotProcessConnectivityEvents = true;
 Heiko   
 Hermann S.   
+Horst F. M.
 [@illuxions](https://github.com/illuxions)  
 itechspar   
 Jacob D.   
