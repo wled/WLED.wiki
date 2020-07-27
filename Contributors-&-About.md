@@ -77,6 +77,7 @@ Jeremy D.
 Jim P.  
 [@jolll-dk](https://github.com/jolll-dk)   
 John B.  
+Jon D.  
 Jordan A.  
 Jordan J.  
 Joseph S.   
