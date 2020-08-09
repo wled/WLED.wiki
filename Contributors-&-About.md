@@ -63,7 +63,6 @@ George V.
 Graham W.  
 Gunnar B.   
 Håkan H.  
-App.doNotProcessConnectivityEvents = true;
 Heiko   
 Hermann S.   
 Horst F. M.
