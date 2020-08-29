@@ -84,7 +84,7 @@ Send notifications twice | Y/N | Sends notifications twice (if you have issues w
 Receive UDP realtime | Y/N | Receive live UDP stream data (DRGB, WARLS, ...)
 Use E1.31 multicast | Y/N | Listen on multicast IP instead of unicast
 E1.31 start universe | 1..63000 | Only applies for multicast. If you want to set different content, set ESPs at least 8 universes apart
-Timeout | 100..65000 | Time after which to resume normal mode once stream has stopped
+Timeout | 100..65000 | Time after which to resume normal mode once stream has stopped. 65000 will keep the data indefinitely
 Force max brightness | Y/N | Realtime stream with max. brightness (unless limited by power brightness limiter)
 Disable realtime gamma correction | Y/N | Check if your host software does gamma correction already
 Realtime LED offset | -255..255 | Shift the realtime input by how many LEDs 
