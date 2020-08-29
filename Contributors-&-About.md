@@ -89,6 +89,7 @@ Josh A.
 Josh G.  
 [@juanesf](https://github.com/juanesf)   
 Justin K.   
+Karim G.  
 [@kayrozen](https://github.com/kayrozen)   
 Kjell-Einar A.  
 Laurence C.   
