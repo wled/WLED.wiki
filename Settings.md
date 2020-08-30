@@ -40,7 +40,7 @@ Custom max. current | 1..255 | Custom current per LED on full white
 Color order | select | If your LEDs display incorrect colors (red and green swapped), try changing it
 Auto-calculate white | select | Get white channel from RGB automatically (only applicable for RGBW) [Details](https://github.com/Aircoookie/WLED/wiki/Settings#auto-calculate-white-channel-from-rgb-modes)
 Turn on after power up | Y/N | Whether the lights should turn on after a reset
-Apply preset | 0..16 | Preset to load at boot
+Apply preset | 0..16 | Preset to load at boot (0 = none)
 Set current preset cycle... | Y/N | The current preset cycle configuration will be used as boot default
 Use Gamma for brightness | Y/N | Will correct brightness changes to make it appear more linear. Advised to leave off
 Use Gamma for color | Y/N | Will correct colors to match those on a monitor. Strongly advised to keep on
