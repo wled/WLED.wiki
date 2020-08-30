@@ -2,7 +2,9 @@ All web configurable settings are split in 5 sub-pages.
 This page is meant to clarify the purpose of each setting.
 This documentation applies to WLED 0.8.5.
 
-## WiFi Settings
+## Settings overview
+
+### WiFi Settings
 
 This sub-page offers options to connect the ESP to different WiFi/WLAN devices.
 
@@ -23,7 +25,7 @@ AP opens | select | Condition on when to open the AP
 AP IP | - | The Access Point IPv4 address of the ESP (is 192.168.4.1 in most cases)
 WiFi sleep | Y/N | Disabling WiFi sleep can increase reliability, but increases power consumption
 
-## LED settings
+### LED settings
 
 This sub-page configures the state of your lights.
 
@@ -54,7 +56,7 @@ Palette blending | select | Choose how the palette wraps at the end (seam)
 Reverse LED order | Y/N | Mirrors the LEDs (last LED is first)
 Skip first LED | Y/N | Will turn off the first LED and shift the remaining by 1 (1st LED used as a signal repeater)
 
-## User Interface settings
+### User Interface settings
 
 This sub-page changes the look of the web interface.
 
@@ -63,7 +65,7 @@ Setting name | Value Range | Description
 Server description | String 1..32 | The name of the device as shown on the top of the UI. Differs from Alexa device name
 Sync button toggles... | Y/N | If enabled, both send and recieve are toggled by the button in UI. If disabled, only sending is toggled and receiving is kept as configured in Sync settings.
 
-## Sync settings
+### Sync settings
 
 This sub-page configures external software synchronization interfaces.
 
@@ -103,7 +105,7 @@ Brightness | Y/N | Set brightness to that of the hue light
 Color | Y/N | Set color to that of the hue light
 Hue status | - | Shows the current connection status to a hue bridge
 
-## Time settings
+### Time settings
 
 This sub-page configures automation tasks.
 
@@ -125,7 +127,7 @@ Double press | 0..16 | Macro for double click on button
 Countdown-Over Macro | 0..16 | Macro to trigger when the countdown is over
 Timed-Light-Over Macro | 0..16 | Macro to trigger when timed light is done
 
-## Security settings
+### Security settings
 
 This sub-page manages permissions and updates.
 
@@ -138,3 +140,14 @@ Disable recovery AP | Y/N | If enabled, the module will not open an Access Point
 Factory reset | Y/N | Deletes all custom settings data (passwords, configuration, macros, presets)
 Manual OTA | - | If OTA is enabled, you can upload new binary firmware
 Enable ArduinoOTA | Y/N | Useful for developers. Be careful, can even be left on when OTA locked!
+
+## In-depth setting documentation
+
+### LED settings
+
+#### Auto-calculate white channel from RGB modes
+
+`Accurate` will subtract the calculated white value from the RGB channels which gets rid of the "RGB-white"  but means that the light is less bright with only the white channel and not the RGB channels being utilized for pure white.
+`Brighter` will do the exact opposite and not touch the RGB channels at all, just mix in the dedicated white.
+`Dual` and `None` will display a white channel slider in the UI to set the value manually, but when set to 0 the white channel will be off in `None` mode and use the Brighter calculation method in `Dual` mode.
+Lastly, `Legacy` is the old method. It only applies to the 3 main colors, but is also quite accurate. `Accurate` and `Brighter` methods are applied on a per-pixel basis, so they also work in color palettes!
