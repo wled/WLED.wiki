@@ -9,7 +9,7 @@ Controllers use the WLED API to change the current light settings.
 |---|---|
 [WLED-GUI](https://github.com/WoodyLetsCode/WLED-GUI) | This is a cross-platform desktop app for WLED. You can use it on Windows, Linux and MAC.
 [Home Assistant](https://www.home-assistant.io/integrations/wled/) | Versatile and feature rich home automation system. Out-of-the-box WLED integration with automatic discovery.
-[ioBroker adapter](https://github.com/iobroker-community-adapters/ioBroker.wled) | Feature rich home automation system. Out-of-the-box WLED integration with automatic discovery.
+[ioBroker adapter](https://github.com/iobroker-community-adapters/ioBroker.wled) | Versatile and feature rich home automation system. Out-of-the-box WLED integration with automatic discovery.
 [openHAB](https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286) | Another more professional feature rich home automation system. WLED integration made easy. <a href="https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783">Link 2</a> |
 | [node-red-contrib-wled](https://flows-new.nodered.org/node/node-red-contrib-wled) | [Node-RED](https://nodered.org) nodes for WLED |
 
