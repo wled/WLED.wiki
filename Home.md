@@ -16,9 +16,9 @@ If not noted otherwise, all information applies to the latest release (v0.10.0).
 <summary>I want to modify WLED (setup Arduino IDE and compile from source code)</summary>
 
 - Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
-For current compiles I recommend the latest Arduino core version 2.6.2.
+For current compiles I recommend the latest Arduino core version 2.7.4. If you do not wish to install all libraries manually it is recommended to download the Platform.io extension for VS Code.
 
-- You will need to install the NeoPixelBus library by Makuna (2.5.7), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
+- You will need to install the NeoPixelBus library by Makuna (2.5.7), FastLED, [my fork of the ESPAsyncWebServer](https://github.com/Aircoookie/ESPAsyncWebServer), ESPAsyncTCP (AsyncTCP for ESP32), ESPAsyncUDP (not for ESP32) and IRRemoteESP8266 (not for ESP32). All other dependencies are included with WLED for convenience. Now compile and flash the software!
 </details>
 
 If everything worked the first thirty LEDs will light up in bright orange to stimulate courage, friendliness and success!
