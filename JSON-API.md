@@ -114,7 +114,8 @@ psave | 1 to 16 | Save current light config to specified preset slot. Not includ
 pl | -1 to 0 | ID of currently set playlist. For now, this sets the preset cycle feature, `-1` is off and `0` is on.
 nl.on | bool | Nightlight currently active
 nl.dur | 1 to 255 | Duration of nightlight in minutes
-nl.fade | bool | If `true`, the light will gradually dim over the course of the nightlight duration. If `false`, it will instantly turn to the target brightness once the duration has elapsed.
+nl.fade | bool | If `true`, the light will gradually dim over the course of the nightlight duration. If `false`, it will instantly turn to the target brightness once the duration has elapsed. _Deprecated, removal in 0.12.0_ (use mode instead)
+nl.mode | 0 to 3 | Nightlight mode (0: instant, 1: fade, 2: color fade, 3: sunrise) (available since 0.10.2)
 nl.tbri | 0 to 255 | Target brightness of nightlight feature
 udpn.send | bool | Send WLED broadcast (UDP sync) packet on state change
 udpn.recv | bool | Receive broadcast packets
@@ -163,9 +164,13 @@ leds.pin | byte array | LED strip pin(s). In 0.8.4, always one element.
 leds.pwr | 0 to 65000 | Current LED power usage in milliamps as determined by the ABL. `0` if ABL is disabled.
 leds.maxpwr | 0 to 65000 | Maximum power budget in milliamps for the ABL. `0` if ABL is disabled.
 leds.maxseg | byte | Maximum number of segments supported by this version.
+str | bool | If `true`, an UI with only a single button for toggling sync should toggle receive+send, otherwise send only
 name | string | Friendly name of the light. Intended for display in lists and titles.
 udpport | uint16 | The UDP port for realtime packets and WLED broadcast.
 live | bool | If `true`, the software is currently receiving realtime data via UDP or E1.31.
+lm | string | Info about the realtime data source
+lip | string | Realtime data source IP address
+ws | -1 to 8 | Number of currently connected WebSockets clients. -1 indicates that WS is unsupported in this build.
 fxcount | byte | Number of effects included.
 palcount | uint16 | Number of palettes configured.
 wifi.bssid | string | The BSSID of the currently connected network.
