@@ -3,7 +3,8 @@
 - First of all, please follow the steps to install esptool.py [here](https://github.com/espressif/esptool).
 - Download the latest [release binary](https://github.com/Aircoookie/WLED/releases) file!
 - Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
-- Exectute this command:
+- Execute this command:
+
 ESP8266
 ```
 esptool.py write_flash 0x0 .\WLED_XXX.bin
