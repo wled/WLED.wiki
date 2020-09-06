@@ -26,6 +26,7 @@ Andrew M.
 Andries F.  
 Andy C.  
 Anton A.  
+Aythami E.  
 Ben D.  
 Bernhard S.   
 Brendan W.  
@@ -92,6 +93,7 @@ Josh G.
 Justin K.   
 Karim G.  
 [@kayrozen](https://github.com/kayrozen)   
+Kenneth F.  
 Kjell-Einar A.  
 Laurence C.   
 Leonhard A.   
@@ -135,7 +137,10 @@ Ralph U.
 Ralph W.   
 Ramon H.  
 Raoul T.   
+Rene L.  
+Ricardo M.  
 Rob K.  
+Rodney B.  
 Rüdiger H.  
 Ruperto C.  
 Scott B.   
