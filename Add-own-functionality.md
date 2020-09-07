@@ -60,7 +60,7 @@ seg.speed = mySpeed;
 seg.intensity = myIntensity;
 seg.palette = myPaletteId;
 ```
-Keep in mind that this will not cause interface updates as of 0.8.6. For that, you still need to use 'colorUpdated(NOTIFIER_CALL_MODE_DIRECT_CHANGE)'
+Keep in mind that this will not cause interface updates as of 0.8.6. For that, you still need to use `colorUpdated(NOTIFIER_CALL_MODE_DIRECT_CHANGE)`
 
 ### Create custom effects
 
