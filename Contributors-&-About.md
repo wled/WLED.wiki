@@ -106,6 +106,7 @@ Marc R.
 Marcus B.  
 Marcus S.  
 Mario F. S.  
+Marjan Z.  
 Mark S.   
 Mark V.   
 Martin B.   
@@ -152,6 +153,7 @@ Stefan S.
 Stephen   
 Steve O.   
 Simon   
+Simon D.  
 S M Ark.   
 [@synssins](https://github.com/synssins)   
 Teemu H.   
