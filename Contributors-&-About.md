@@ -96,6 +96,7 @@ Karim G.
 [@kayrozen](https://github.com/kayrozen)   
 Kenneth F.  
 Kjell-Einar A.  
+Kyle and Kaitlyn C.  
 Laurence C.   
 Leonhard A.   
 Leonhard S.  
