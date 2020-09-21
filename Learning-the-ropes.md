@@ -10,6 +10,7 @@ No worries, we have collected a few helpful links for you to learn more about th
 [Make your LEDs dance to music!](https://www.youtube.com/watch?v=ipSfQdfX4fE) | DrZzs | Video (11:30) | How to install LedFx and connect it to WLED for quick sound reactive effects!
 [Getting started with WLED](https://tynick.com/blog/11-03-2019/getting-started-with-wled-on-esp8266/) | tynick | Article | Complete and excellent guide on how to flash and get WLED up and running!
 [WLED with QuinLED-Dig-Uno Install Tutorial](https://youtu.be/2X_0Oe24vkA) | Quindor | Video (11:13) | Initial flash and setup of WLED on QuinLED-Dig-Uno board
+[Integrating WLED into Home Assistant](https://youtu.be/d8RpFupihWc) | Quindor | Video (8:22) | How to use a WLED node in Home Assistant
 
 ### Digital LED knowledge
 
