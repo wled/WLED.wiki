@@ -3,21 +3,27 @@ No worries, we have collected a few helpful links for you to learn more about th
 
 ### WLED specific tutorials
 
-TBD
+| Resource | Maker | Type | Info
+| --- | --- | --- | --- |
+[Beginner's guide to freak'n cool Holiday LEDs](https://www.youtube.com/watch?v=tXvtxwK3jRk) | DrZzs | Video (23:22) | Excellent guide for getting started with WLED!
+[Tips and tricks](https://www.youtube.com/watch?v=6eCE2BpLaUQ) | DrZzs | Video (23:29) | Learn about some cool additional WLED features!
+[Make your LEDs dance to music!](https://www.youtube.com/watch?v=ipSfQdfX4fE) | DrZzs | Video (11:30) | How to install LedFx and connect it to WLED for quick sound reactive effects!
+[Getting started with WLED](https://tynick.com/blog/11-03-2019/getting-started-with-wled-on-esp8266/) | tynick | Article | Complete and excellent guide on how to flash and get WLED up and running!
 
 ### Digital LED knowledge
 
-| Resource | Author | Type | Info | Language
-| --- | --- | --- | --- | --- | 
-[Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide) | Adafruit | Article | Everything that's important at a glance. *Highly recommended for newcomers to digital LEDs* | English
-[Digital LED Power Usage](https://quinled.info/2020/03/12/digital-led-power-usage/) | Quindor | Article/Spreadsheet/Video | Helps you plan the power usage of your installation | English
-[Difference between LED strip types](https://www.youtube.com/watch?v=QnvircC22hU) | The Hook Up | Video (14:41) | What is the best LED strip for your project? | English
-[7 Common LED Strip FAILS and How To Avoid Them](https://www.youtube.com/watch?v=Fu4qZW0pQm4) | The Hook Up | Video (12:14) | Make your project look much better! | English 
+| Resource | Maker | Type | Info |
+| --- | --- | --- | --- |
+[Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide) | Adafruit | Article | Everything that's important at a glance. *Highly recommended for newcomers to digital LEDs*
+[Digital LED Power Usage](https://quinled.info/2020/03/12/digital-led-power-usage/) | Quindor | Article/Spreadsheet/Video | Helps you plan the power usage of your installation
+[Difference between LED strip types](https://www.youtube.com/watch?v=QnvircC22hU) | The Hook Up | Video (14:41) | What is the best LED strip for your project?
+[7 Common LED Strip FAILS and How To Avoid Them](https://www.youtube.com/watch?v=Fu4qZW0pQm4) | The Hook Up | Video (12:14) | Make your project look much better!
+[Power Injection demystified](http://spikerlights.com/pwrinjection.aspx) | Spiker Lights | Article | What is power injection and how much do I need?
 
 ### Tools & Skills
 
-| Resource | Author | Type | Info | Language
-| --- | --- | --- | --- | --- |
-[How to solder](https://www.youtube.com/watch?v=ZwU9SqO0udU) | Beauty and the Bolt | Video (9:50) | | English
+| Resource | Maker | Type | Info |
+| --- | --- | --- | --- |
+[How to Solder](https://www.youtube.com/watch?v=ZwU9SqO0udU) | Beauty and the Bolt | Video (9:50) | |
 
 _Add more categories as needed :)_
