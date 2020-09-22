@@ -12,6 +12,7 @@ No worries, we have collected a few helpful links for you to learn more about th
 [WLED with QuinLED-Dig-Uno Install Tutorial](https://youtu.be/2X_0Oe24vkA) | Quindor | Video (11:13) | Initial flash and setup of WLED on QuinLED-Dig-Uno board
 [Integrating WLED into Home Assistant](https://youtu.be/d8RpFupihWc) | Quindor | Video (8:22) | How to use a WLED node in Home Assistant
 [Smart Ping Pong LED Lamp - Quick&Simple DIY](https://www.youtube.com/watch?v=WlkMbNnIECM) | bitluni | Video (18:19) | Construction, wiring and flashing of a cool looking and easy to make lamp
+[How to Set Colors and Effects, Save Presets, Make Sync Groups, add a Button, & Macros for Scheduling](https://www.youtube.com/watch?v=6eCE2BpLaUQ) | DrZzs | Video (23:39) | wled walk-through
 
 ### Digital LED knowledge
 
