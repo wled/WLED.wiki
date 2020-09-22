@@ -11,6 +11,7 @@ No worries, we have collected a few helpful links for you to learn more about th
 [Getting started with WLED](https://tynick.com/blog/11-03-2019/getting-started-with-wled-on-esp8266/) | tynick | Article | Complete and excellent guide on how to flash and get WLED up and running!
 [WLED with QuinLED-Dig-Uno Install Tutorial](https://youtu.be/2X_0Oe24vkA) | Quindor | Video (11:13) | Initial flash and setup of WLED on QuinLED-Dig-Uno board
 [Integrating WLED into Home Assistant](https://youtu.be/d8RpFupihWc) | Quindor | Video (8:22) | How to use a WLED node in Home Assistant
+[Smart Ping Pong LED Lamp - Quick&Simple DIY](https://www.youtube.com/watch?v=WlkMbNnIECM) | bitluni | Video (18:19) | Construction, wiring and flashing of a cool looking and easy to make lamp
 
 ### Digital LED knowledge
 
