@@ -144,6 +144,7 @@ Ramon H.
 Raoul T.   
 Rene L.  
 Ricardo M.  
+Richard v. L.  
 Rob K.  
 Rodney B.  
 Rüdiger H.  
