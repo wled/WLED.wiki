@@ -146,6 +146,7 @@ Rene L.
 Ricardo M.  
 Richard v. L.  
 Rob K.  
+Robert K.  
 Rodney B.  
 Rüdiger H.  
 Ruperto C.  
