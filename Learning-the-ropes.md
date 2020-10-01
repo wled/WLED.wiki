@@ -30,5 +30,5 @@ No worries, we have collected a few helpful links for you to learn more about th
 | --- | --- | --- | --- |
 [How to Solder](https://www.youtube.com/watch?v=ZwU9SqO0udU) | Beauty and the Bolt | Video (9:50) | |
 [Voltage Drop Calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html) | | Tool | |
-
+[Another Voltage Drop Calculator](https://www.calculator.net/voltage-drop-calculator.html) | | Tool | |
 _Add more categories as needed :)_
