@@ -165,6 +165,7 @@ Simon D.
 S M Ark.   
 [@synssins](https://github.com/synssins)   
 Taylor K.  
+Taylor M.   
 Teemu H.   
 Thomas E.  
 Thomas S.   
