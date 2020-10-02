@@ -56,9 +56,9 @@ Shrouded wire ferrules also act as strain relief, minimizing mechanical damage i
 
 ## Multiple power supplies
 
-When doing power injection with multiple power supplies never mix two power supplies on the same LED strip.
+When doing power injection with multiple power supplies never mix two power supplies on the same LED strip. You can connect grounds together, just never the positive rails.
 
-The "why" of this rule is exceptionally complicated, unfortunately: this is because multiple power supplies could have different positive voltages (e.g. 12.1V and 12.3V) or even different ground planes, and mixing the two could cause power to flow in ways that could be dangerous to your equipment. Power supplies generally don't like to be directly connected to other power supplies unless they are explicitly designed for that purpose.
+Because multiple power supplies could have subtle variations in their positive voltages (e.g. 12.1V and 12.3V), this could lead to power flowing in ways that aren't expected or which could be damaging to your equipment. In general, wired power supplies don't like to be directly connected to other power supplies unless they are explicitly designed for that purpose. This is not true for cell batteries, which are usually fine with being connected in parallel provided all the battery voltage + chemistry are the same.
 
 ## Even more tips
 
