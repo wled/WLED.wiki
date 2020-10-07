@@ -62,6 +62,7 @@ Eric P.
 Eric Z.   
 e-town   
 [@Errurion](https://github.com/Errurion)   
+Evagelos K.  
 Fabian N.   
 Felix S.   
 Fil   
@@ -71,6 +72,7 @@ Geert De V.
 Gennaro R.  
 George V.   
 Graham W.  
+Greenwood K.  
 Gunnar B.   
 Håkan H.  
 Heiko   
