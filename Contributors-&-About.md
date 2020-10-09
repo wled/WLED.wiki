@@ -18,7 +18,9 @@ _This list is incomplete._
 ### Testing, Contributors and Supporters
 47 Products  
 Achmed E.  
+Aidan T.  
 Albert P. C.  
+Alex E.  
 Allan McN.  
 Andreas R.  
 Andrew G.  
@@ -26,7 +28,8 @@ Andrew M.
 Andries F.  
 Andy C.  
 Anton A.  
-Applied Business Applications
+Applied Business Applications  
+Arne de B.
 Aythami E.  
 Ben D.  
 Bernhard F.  
@@ -134,6 +137,7 @@ Nigel H.
 Pascal B.  
 Pascal L.  
 Pat   
+Patrick M.  
 Paul B.  
 Paul-Christiaan D.  
 Paul H.  
@@ -150,6 +154,7 @@ Rene L.
 Ricardo M.  
 Richard v. L.  
 Rob K.  
+Robert B.  
 Robert K.  
 Rodney B.  
 Rüdiger H.  
