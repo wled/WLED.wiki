@@ -7,7 +7,7 @@
 
 ESP8266
 ```
-esptool.py write_flash 0x0 .\WLED_XXX.bin
+esptool.py write_flash 0x0 ./WLED_XXX.bin
 ```
 ESP32 (you will need to have a bootloader installed)
 ```
