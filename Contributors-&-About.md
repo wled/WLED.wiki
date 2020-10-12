@@ -80,7 +80,8 @@ Gunnar B.
 Håkan H.  
 Heiko   
 Hermann S.   
-Horst F. M.
+Horst F. M.  
+Ian S.  
 [@illuxions](https://github.com/illuxions)  
 itechspar   
 Jacob D.   
