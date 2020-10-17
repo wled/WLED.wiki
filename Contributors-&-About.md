@@ -48,6 +48,7 @@ Constantine
 Dale L.  
 [@DaveDischord](https://github.com/davedischord)    
 David C.  
+David L.  
 David M.   
 [@Def3nder](https://github.com/Def3nder)    
 Dennis H.   
@@ -187,6 +188,7 @@ Timothy L.
 Tobias B.  
 [@toblum](https://github.com/toblum)  
 Tyler R.  
+Tyree D.  
 Valère M.  
 Volker B.  
 Vyacheslav A.  
