@@ -106,14 +106,16 @@
 | 101 | Pacifica | Gentle, blue-green ocean waves (one color palette currently) | Intensity of waves
 | 102 | Candle Multi | Like candle effect, but each LED has it's own flicker pattern | Intensity of flicker
 | 103 | Solid Glitter | Like Glitter, but with solid color background | Amount of glitter
-| 104 | _Sunrise_ | simulates a gradual sunrise (in sourcecode) | how sunny
-| 105 | _Phased_ | Sine waves (in sourcecode) | wave brightness against background
-| 106 | _Twinkle Up_ | Twinkle effect with fade-in (in sourcecode) | amount of twinkle
-| 107 | _Noise Pal_ | Peaceful noise that's slow and with gradually changing palettes (in sourcecode) | wave intensity
-| 108 | _Sinewave_ | controllable sine waves (in sourcecode) | sinewave frequency
-| 109 | _Phased Noise_ | noisy sine waves (in sourcecode) | wave brightness against background
-| 110 | _Flow_ | Blend of palette and spot effects (in sourcecode) | waveform frequency
-
+| 104 | Sunrise | Simulates a gradual sunrise | Sun intensity
+| 105 | Phased | Sine waves (in sourcecode) | Wave brightness against background
+| 106 | Twinkle Up | Twinkle effect with fade-in | Amount of Twinkles
+| 107 | Noise Pal | Peaceful noise that's slow and with gradually changing palettes | Wave intensity
+| 108 | Sinewave | Controllable sine waves | Sinewave frequency
+| 109 | Phased Noise | Noisy sine waves | Wave brightness against background
+| 110 | Flow | Blend of palette and spot effects | waveform frequency
+| 111 | Chunchun | Birds flying in a circle formation | Number of birds
+| 112 | Dancing Shadows | Moving spotlights | Number of spotlights
+| 113 | Washing machine | Alternating direction _(in source)_ | Size of lit sections
 
 ### Palettes
 
