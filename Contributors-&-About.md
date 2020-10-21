@@ -56,6 +56,7 @@ Dinos P.
 Donn L.   
 Douglas S.   
 Duane B.   
+Duc T.  
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
 DrZzs (Justin A.)   
