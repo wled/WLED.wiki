@@ -36,7 +36,7 @@ If your device is already running a firmware with built-in OTA capability, you c
 
 ### What binary should I use?
 
-I would recommend to always use the latest release. Please use the following binary for these boards respectively:
+I always recommend to use the latest release. Please use the following binary for these boards respectively:
 
 Binary Name | For devices
 | --- | --- |
