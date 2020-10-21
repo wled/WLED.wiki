@@ -146,6 +146,7 @@ Patrick M.
 Paul B.  
 Paul-Christiaan D.  
 Paul H.  
+Paul S.  
 [@pete111](https://github.com/pete111)   
 Petru F.  
 Phillip C.  
