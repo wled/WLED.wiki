@@ -51,7 +51,7 @@ Binary Name | For devices
 | WLED_0.x.x_ESP32_ledpinY.bin | Custom build for ESP32 and WS2812b. LED pin is changed (default is GPIO2). LED pin 16 is useful for the QuinLed-Dig-Uno board with ESP32. |
 | esp32_bootloader.bin | Not a WLED release. To be flashed to a brand new ESP32 before flashing the WLED binary itself. |
 
-For QuinLED boards please use the following:
+For QuinLED-Dig boards please use the following:
 Binary Name | For devices
 | --- | --- |
 | WLED_0.x.x_ESP8266.bin | For QuinLED-Dig-Uno with ESP8266 on there, use this normal binary
