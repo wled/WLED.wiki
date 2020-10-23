@@ -197,7 +197,8 @@ Valère M.
 Volker B.  
 Vyacheslav A.  
 Xavier A. A.  
-[@xxMonkeyxx](https://github.com/xxMonkeyxx)   
+[@xxMonkeyxx](https://github.com/xxMonkeyxx)  
+Yet Another Help Desk  
 Zhen C.  
 
 ### Used Libraries and Dependencies
