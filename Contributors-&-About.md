@@ -109,6 +109,7 @@ Justin K.
 Karim G.  
 [@kayrozen](https://github.com/kayrozen)   
 Kenneth F.  
+Kevin N.  
 Kjell-Einar A.  
 Kyle and Kaitlyn C.  
 Laurence C.   
