@@ -34,6 +34,8 @@ If for some reason (e.g., due to lack of mDNS support on your network), the WLED
 Click on the `+` sign to add an integration and click on **WLED**. After completing the configuration flow, the WLED
 integration will be available.
 
+[WLED integration documentation](https://www.home-assistant.io/integrations/wled/)
+
 ### Using MQTT
 
 Alternatively, MQTT can be used (not recommended).
