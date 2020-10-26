@@ -37,6 +37,7 @@ Bernhard S.
 Brendan W.  
 Brett H.     
 Brian N.   
+Brian R.  
 Bryan H.   
 Caleb M.  
 Chris S.   
