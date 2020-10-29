@@ -42,6 +42,7 @@ Bryan H.
 Caleb M.  
 Chris S.   
 Christian K.   
+Christian N.  
 CK   
 Cody M.  
 [@computerfreek274](https://github.com/computerfreek274)  
@@ -152,6 +153,7 @@ Paul-Christiaan D.
 Paul H.  
 Paul S.  
 [@pete111](https://github.com/pete111)   
+Peter V.  
 Petru F.  
 Phillip C.  
 Primoz   
