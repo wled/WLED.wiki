@@ -18,6 +18,7 @@ _This list is incomplete._
 ### Testing, Contributors and Supporters
 47 Products  
 Achmed E.  
+Adrian L.  
 Aidan T.  
 Albert P. C.  
 Alex E.  
@@ -160,6 +161,7 @@ Primoz
 Quindor   
 Ralph U.  
 Ralph W.   
+Ramesh V.  
 Ramon H.  
 Raoul T.   
 Rene L.  
