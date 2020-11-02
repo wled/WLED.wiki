@@ -7,7 +7,7 @@ If not noted otherwise, all information applies to the latest release (v0.10.2).
 **1.** Connect a  WS2812B-compatible RGB(W) led strip to `GPIO2`. On most ESP8266 based development boards this pin is labeled `D4`, on ESP32 based boards use `D2` or `G2`. _If this wire cannot be kept short, use a [level shifter/translator](https://github.com/Aircoookie/WLED/wiki/Compatible-hardware#levelshifters)._ Optionally connect a normally open pushbutton to `GPIO0` (NodeMCU/Wemos pin `D3`<!-- What pin for ESP32? -->) and ground.  
 **Note:** Board pin naming varies depending on the manufacturer. Please use the board pinout from the _specific_ board you purchased and use the GPIO PINS to reference this guide. Make sure to connect ESP and LED-strip grounds together.
 
-![](https://i.ibb.co/vPh3Jt4/pinout-swap.png)
+![](https://i.ibb.co/h1CJ7XP/wled-connections.png)
 
 **2.** Flash the software to your ESP module! There are two options for this step:
 
