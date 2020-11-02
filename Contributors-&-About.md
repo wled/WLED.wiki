@@ -49,6 +49,7 @@ Cody M.
 [@computerfreek274](https://github.com/computerfreek274)  
 Constantine  
 Dale L.  
+Daniel L.  
 [@DaveDischord](https://github.com/davedischord)    
 David C.  
 David L.  
