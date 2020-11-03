@@ -1,5 +1,8 @@
 # How to Compile Your Own WLED .bin File Using VSCode and PlatformIO
 
+A lot of people ask how they can compile their own WLED .bin file whether it be for a custom pin or analog LEDs, so this picture guide will show how to do it.
+
+First pull the latest source code from https://github.com/Aircoookie/WLED
 
 ![](https://i.ibb.co/2hnGhyb/Screen-Shot-2020-11-03-at-5-25-18-PM.png)
 
