@@ -1,6 +1,5 @@
 # How to Compile Your Own WLED .bin File Using VSCode and PlatformIO
 
-![](https://i.ibb.co/89R927b/Screen-Shot-2020-11-03-at-5-36-46-PM.png)
 
 ![](https://i.ibb.co/2hnGhyb/Screen-Shot-2020-11-03-at-5-25-18-PM.png)
 
@@ -21,5 +20,7 @@
 ![](https://i.ibb.co/30sRrDM/Screen-Shot-2020-11-03-at-5-33-25-PM.png)
 
 ![](https://i.ibb.co/QdW361W/Screen-Shot-2020-11-03-at-5-36-18-PM.png)
+
+![](https://i.ibb.co/89R927b/Screen-Shot-2020-11-03-at-5-36-46-PM.png)
 
 ![](https://i.ibb.co/bdj0WNb/Screen-Shot-2020-11-03-at-5-38-43-PM.png)
