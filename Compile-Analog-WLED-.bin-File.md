@@ -56,8 +56,12 @@ There we go!
 
 The .bin file is located in a hidden folder called `.pio` in your WLED folder. Since it's in a hidden folder you have to move it out to use it.
 
-All that's left to do is flash this .bin file onto your esp chip and then connect it to wifi. Here's a good video tutorial on how to flash a MagicHome controller like the one pictured above. https://www.youtube.com/watch?v=qgBAU39v07k You just need to use the `firmware.bin` instead. 
+All that's left to do is flash this .bin file onto your esp chip and then connect it to wifi. 
 
-I prefer to use ESPHome-Flasher just because that's what I've had the best luck with. https://github.com/esphome/esphome-flasher/releases
+Here's a good video tutorial on how to flash a MagicHome controller like the one pictured above. https://www.youtube.com/watch?v=qgBAU39v07k 
+
+You just need to use the `firmware.bin` instead. 
 
 ![](https://i.ibb.co/bdj0WNb/Screen-Shot-2020-11-03-at-5-38-43-PM.png)
+
+I prefer to use ESPHome-Flasher just because that's what I've had the best luck with. https://github.com/esphome/esphome-flasher/releases
