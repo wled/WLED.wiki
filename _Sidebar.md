@@ -28,7 +28,8 @@
 ### Advanced
 [Compatible Hardware](https://github.com/Aircoookie/WLED/wiki/Compatible-hardware)   
 [Compatible Software](https://github.com/Aircoookie/WLED/wiki/Compatible-software)   
-[Home Automation configs](https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)   
+[Home Automation configs](https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems) 
+[How to Compile Analog .bin file](https://github.com/Aircoookie/WLED/wiki/Compile-Analog-WLED-.bin-File)  
 [How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   
 [Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   
 [Security](https://github.com/Aircoookie/WLED/wiki/Security)   
