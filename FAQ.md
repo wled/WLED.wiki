@@ -39,6 +39,7 @@ This page will continually get updated with questions often asked.
 - [What does the name WLED mean?](FAQ#what-does-the-name-wled-mean)
 - [What is the difference between the brightness sliders in the web UI?](FAQ#what-is-the-difference-between-the-brightness-sliders-in-the-web-ui)
 - [My Segments are gone after a reboot!](FAQ#my-segments-are-gone-after-a-reboot)
+- [May I sell a product running WLED?](FAQ#may-i-sell-a-product-running-wled)
 
 ### My question or solution is not on this page
 
@@ -244,6 +245,9 @@ Segments are non-persistant by default. If you want to load your preset at every
 
 This will be improved in a future release, so that you will be able to save multiple segment configurations!
 
+### May I sell a product running WLED?
+
+WLED is licensed under the MIT license, thus you are free to use it in any way you wish as long as you retain the copyright notice and accept that I am not to be held liable for anything regarding your use of the software. For product pages, a link to the WLED GitHub repository would be hugely appreciated !
 
 ## My question or solution is not on this page
 
