@@ -3,12 +3,34 @@
 The UDP notifier function of WLED makes it easy to sync multiple lights to the same color/effect, enabled by default.
 You can set the specific behavior of it in Sync settings, also you can choose if all aspects or only brightness/color/effects are applied.
 
-Additionally, there is a quick toggle for it in both UIs: 
- 
-**Classic UI:** The button with the two circular arrows control the sync feature. If the top arrow is lit, the software will accept sync packets from other WLED devices, if the bottom arrow is lit, it will send own changes to other devices.
+Additionally, there is a "Sync" quick toggle for it in the main control UI!
+In UI settings, you can set whether this button only turns on/off sending (default) or also receiving, with the option `Sync button toggles both send and receive`.
 
-**Mobile UI:** There is a "Sync Lights" toggle. It will only change whether changes of the current device will be sent to other devices. Sync packets from other ESPs will be received unless disabled in the settings.
+If your sync settings are not the way you like on boot, check the `WLED Broadcast` section in Sync settings, where you can specify what is sent and received by default:
+
+#### Receiving settings
+| Setting | Description |
+| --- | --- |
+Receive Brightness | If there is a sync notification, whether its brightness should be applied
+Color | Whether the color of the synced device should be applied
+Effects | Whether the effect settings should be applied
+
+If all checkboxes are disabled, nothing is received by default after each boot. If the sync is toggled on in the main UI _and_ the corresponding checkbox in UI settings is checked, everything is received.
+
+A sync receiver will not assume the state of the last sender directly after booting, a new packet must be send for it to react.
+
+#### Sending settings
+| Setting | Description |
+| --- | --- |
+Send on direct change | Whether to send a sync notification when state changed via the web UI or API
+Send on button press | Whether to send sync when toggled by the physical hardware button
+Send Alexa notifications | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
+Send Hue notifications | Whether to send sync after a connected Philips light changed
+Send Macro notifications | Whether to send sync after a macro was triggered
+Send notifications twice | Sends notifications twice (if you have issues with UDP packet loss)
  
+The quick toggle in the main UI will only apply to direct changes (UI + API), all other sync type sending behavior remains unaffected.
+
 You can easily group WLED devices (for example all in one room) by changing the UDP port of all devices you want in that group.
 
 ### Protocol description
