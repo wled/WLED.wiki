@@ -116,6 +116,7 @@ Karim G.
 Kenneth F.  
 Kevin N.  
 Kjell-Einar A.  
+Klaus B.  
 Kyle and Kaitlyn C.  
 Laurence C.   
 Leonhard A.   
