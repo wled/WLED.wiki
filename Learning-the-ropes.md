@@ -35,4 +35,5 @@ No worries, we have collected a few helpful links for you to learn more about th
 [Another Voltage Drop Calculator](https://www.calculator.net/voltage-drop-calculator.html) | | Tool | |
 [Pixel/Bullet Voltage Drop Calc](http://spikerlights.com/calcpower.aspx) | | Tool |5 and 12V| 
 [Combined Wire Gauge Calculator](https://www.wirebarn.com/Combined-Wire-Gauge-Calculator_ep_42.html) | | Tool | |
+[Wire Size/Ampacity](https://www.powerstream.com/Wire_Size.htm)| | Tool|
 _Add more categories as needed :)_
