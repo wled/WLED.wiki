@@ -110,6 +110,7 @@ Parameter | Value Range | Description | Since Version
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
+&RB | none | Reboot WLED | 0.10.0 (?)
 &ST= | 32bit | Current UTC time in Unix epoch | 0.4
 &CT= | 32bit | UTC time for countdown end | 0.4
 &MD= | 0 or 1 | Set slider mode to RGB/HSB | 0.3
