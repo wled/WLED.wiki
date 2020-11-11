@@ -207,6 +207,7 @@ Timothy M.
 Timothy L.   
 Tobias B.  
 [@toblum](https://github.com/toblum)  
+Tom W.  
 Tyler R.  
 Tyree D.  
 Valère M.  
