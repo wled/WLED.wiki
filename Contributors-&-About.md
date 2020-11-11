@@ -46,6 +46,7 @@ Christian K.
 Christian N.  
 CK   
 Cody M.  
+Colin M.  
 [@computerfreek274](https://github.com/computerfreek274)  
 Constantine  
 Dale L.  
