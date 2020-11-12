@@ -215,7 +215,7 @@ The compatible chipsets for the color-coding are
   - WS2801 (uses gpio0 and 2)
   - LPD8806
 
-Beside the **digital addressable** LED stripes the good old **analog** LED stripes are supported, too:
+Beside the **digital addressable** LED strips the good old **analog** LED strips are supported, too:
 - 4 pins: RGB
 - 5 pins: RGBW / RGBWW / RGBCW / RGBNW (RGB + one white channel)
 - 6 pins: RGBCT (RGB + 2 white channels)
