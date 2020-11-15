@@ -110,7 +110,8 @@ bri | 0 to 255 | Brightness of the light. If _on_ is `false`, contains last brig
 transition | 0 to 255 | Duration of the crossfade between different colors/brightness levels. One unit is 100ms, so a value of `4` results in a transition of 400ms.
 tt | 0 to 255 | Similar to transition, but applies to just the current API call. Not included in state response.
 ps | -1 to 65535 | ID of currently set preset.
-psave | 1 to 16 | Save current light config to specified preset slot. Not included in state response.
+pss | 0 to 65535 | Bitwise indication of preset slots (0 - vacant, 1 - written). Always 0 in 0.11. Not changable. _Deprecated, removal in 0.12.0_
+psave | 1 to 16 (250 in 0.11) | Save current light config to specified preset slot. Not included in state response.
 pl | -1 to 0 | ID of currently set playlist. For now, this sets the preset cycle feature, `-1` is off and `0` is on.
 nl.on | bool | Nightlight currently active
 nl.dur | 1 to 255 | Duration of nightlight in minutes
@@ -125,10 +126,6 @@ lor | 0, 1, or 2 | Live data override. 0 is off, 1 is override until live data e
 time | uint32 | Set module time to unix timestamp. Not included in state response.
 mainseg | 0 to info.leds.maxseg-1 | Main Segment | Sets which segment ID is the main segment
 seg | Array of segment objects | Segments are individual parts of the LED strip. In 0.9.0 this will enables running different effects on different parts of the strip.
-lx | `BBBGGGRRR`: 0 - 100100100 | Loxone RGB value for primary color. Each color (`RRR`,`GGG`,`BBB`) is specified in the range from 0 to 100%.
-lx | `20bbbtttt`: 200002700 - 201006500 | Loxone brightness and color temperature values for primary color. Brightness `bbb` is specified in the range 0 to 100%. `tttt` defines the color temperature in the range from 2700 to 6500 Kelvin.
-ly | `BBBGGGRRR`: 0 - 100100100 | Loxone RGB value for secondary color. Each color (`RRR`,`GGG`,`BBB`) is specified in the range from 0 to 100%.
-ly | `20bbbtttt`: 200002700 - 201006500 | Loxone brightness and color temperature values for secondary color. Brightness `bbb` is specified in the range 0 to 100%. `tttt` defines the color temperature in the range from 2700 to 6500 Kelvin.
 
 #### Contents of the segment object
 
@@ -142,7 +139,7 @@ id | 0 to info.maxseg -1 | Zero-indexed ID of the segment. May be omitted, in th
 start | 0 to info.leds.count -1 | LED the segment starts at.
 stop | 0 to info.leds.count | LED the segment stops at, not included in range. If _stop_ is set to a lower or equal value than _start_ (setting to `0` is recommended), the segment is invalidated and deleted.
 len | 0 to info.leds.count | Length of the segment (_stop_ - _start_). _stop_ has preference, so if it is included, _len_ is ignored.
-col | Array of colors | Array that has up to 3 color arrays as elements, the primary, secondary (background) and tertiary colors of the segment. Each color is an array of 3 or 4 bytes, which represent an RGB(W) color.
+col | array of colors | Array that has up to 3 color arrays as elements, the primary, secondary (background) and tertiary colors of the segment. Each color is an array of 3 or 4 bytes, which represent an RGB(W) color.
 fx | 0 to info.fxcount -1 | ID of the effect.
 sx | 0 to 255 | Relative effect speed
 ix | 0 to 255 | Effect intensity
@@ -152,7 +149,12 @@ rev | bool | Flips the segment, causing animations to change direction.
 on | bool | Turns on and off the individual segment. (available since 0.10.0)
 bri | 0 to 255 | Sets the individual segment brightness (available since 0.10.0)
 mi | bool | Mirrors the segment (available since 0.10.2)
-i | Array | [Individual LED control](https://github.com/Aircoookie/WLED/wiki/JSON-API#per-segment-individual-led-control). Not included in state response (available since 0.10.2)
+lx | `BBBGGGRRR`: 0 - 100100100 | Loxone RGB value for primary color. Each color (`RRR`,`GGG`,`BBB`) is specified in the range from 0 to 100%.
+lx | `20bbbtttt`: 200002700 - 201006500 | Loxone brightness and color temperature values for primary color. Brightness `bbb` is specified in the range 0 to 100%. `tttt` defines the color temperature in the range from 2700 to 6500 Kelvin. (available since 0.11.0, not included in state response)
+ly | `BBBGGGRRR`: 0 - 100100100 | Loxone RGB value for secondary color. Each color (`RRR`,`GGG`,`BBB`) is specified in the range from 0 to 100%.
+ly | `20bbbtttt`: 200002700 - 201006500 | Loxone brightness and color temperature values for secondary color. Brightness `bbb` is specified in the range 0 to 100%. `tttt` defines the color temperature in the range from 2700 to 6500 Kelvin. (available since 0.11.0, not included in state response)
+i | array | [Individual LED control](https://github.com/Aircoookie/WLED/wiki/JSON-API#per-segment-individual-led-control). Not included in state response (available since 0.10.2)
+playlist | object | [Custom preset playlists](https://github.com/Aircoookie/WLED/wiki/JSON-API#per-segment-individual-led-control). Not included in state response (available since 0.11.0)
 
 #### Info object
 
@@ -162,6 +164,7 @@ No value may be changed by means of this API.
 | --- | --- | --- |
 ver | string | Version name.
 vid | uint32 | Build ID (YYMMDDB, B = daily build index).
+_leds_ | object | Contains info about the LED setup.
 leds.count | 1 to 1200 | Total LED count.
 leds.rgbw | bool | `true` if LEDs are 4-channel (RGBW).
 leds.pin | byte array | LED strip pin(s). In 0.8.4, always one element.
@@ -177,17 +180,22 @@ lip | string | Realtime data source IP address
 ws | -1 to 8 | Number of currently connected WebSockets clients. -1 indicates that WS is unsupported in this build.
 fxcount | byte | Number of effects included.
 palcount | uint16 | Number of palettes configured.
+_wifi_ | object | Info about current signal strength
 wifi.bssid | string | The BSSID of the currently connected network.
 wifi.signal | 0 to 100 | Relative signal quality of the current connection.
 wifi.channel | 1 to 14 | The current WiFi channel.
+_fs_ | object | Info about the embedded LittleFS filesystem (since 0.11.0)
+fs.u | uint32 | Estimate of used filesystem space in kilobytes
+fs.t | uint32 | Total filesystem size in kilobytes
+fs.pmt | uint32 | Unix timestamp for the last modification to the `presets.json` file. Not accurate after boot or after using `/edit` 
 arch | string | Name of the platform.
 core | string | Version of the underlying (Arduino core) SDK.
 freeheap | uint32 | Bytes of heap memory (RAM) currently available. Problematic if <`10k`.
 uptime | uint32 | Time since the last boot/reset in seconds.
 opt | uint16 | Used for debugging purposes only.
 brand | string | The producer/vendor of the light. Always `WLED` for standard installations.
-product | string | The product name. Always `DIY light` for standard installations.
-btype | string | The origin of the build. `src` if a release version is compiled from source, `bin` for an official release image, `dev` for a development build (regardless of src/bin origin) and `exp` for experimental versions. `ogn` if the image is flashed to hardware by the vendor.
+product | string | The product name. Always `FOSS` for standard installations.
+btype | string | The origin of the build. `src` if a release version is compiled from source, `bin` for an official release image, `dev` for a development build (regardless of src/bin origin) and `exp` for experimental versions. `ogn` if the image is flashed to hardware by the vendor. _Removed as of v0.10_
 mac | string | The hexadecimal hardware MAC address of the light, lowercase and without colons.
 
 #### Per-segment individual LED control
@@ -210,4 +218,4 @@ Keep in mind that the LED indices are segment-based, so LED 0 is the first LED o
 Segment features, including Grouping, Spacing, Mirroring and Reverse are functional.
 This feature is available in build 200829 and above.
 
-
+#### Playlists
