@@ -21,7 +21,7 @@ Use this to save the current state as a permanent preset, or to add a new API ma
 
 *Preset name*  
 Enter a nice name for your preset here. I would recommend putting something short, but to the point here, like `Epic fireworks` or `Slow fade`.  
-All special characters are permitted (however, there must not be more than 6 consecutive whitespaces)  
+All special characters and emoji are permitted (however, there must not be more than 6 consecutive whitespaces)  
 If you leave this empty, you'll get a name based on the preset ID number, like `Preset 16`.
 
 *Quick load label*  
@@ -46,6 +46,15 @@ This accepts any HTTP or JSON API command! (only visible if the current state ch
 It replaces the previous macro functionality.  
 
 *Save to ID*
+This is the ID the preset will be saved to.  
+When creating a new preset, you likely won't have to change it as the lowest unused ID will be chosen automatically.  
+If you change the ID on an existing preset and save, you can copy it to the new ID - change the name though.  
+
+*Save and Delete buttons*
+Now these are self-explanatory, but I said I'd cover each point :)
+
+*ID*
+This is the number you'll want to use to apply this preset from a timed macro or automation!  
 
 #### A note on performance
 
