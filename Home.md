@@ -13,16 +13,7 @@ If not noted otherwise, all information applies to the latest release (v0.10.2).
 
 [I just want to use WLED! (install release binary)](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)
 
-<details>
-<summary>I want to modify WLED (setup Arduino IDE and compile from source code)</summary>
-
-- Follow a guide to setup your Arduino IDE (I am using version 1.8.9) with the ESP8266 libraries.
-For current compiles I recommend the latest Arduino core version 2.7.4. If you do not wish to install all libraries manually it is recommended to download the Platform.io extension for VS Code.
-
-- You will need to install the [NeoPixelBus library by Makuna (2.6.0)](https://github.com/Makuna/NeoPixelBus), [FastLED](https://github.com/FastLED/FastLED), [my fork of the ESPAsyncWebServer](https://github.com/Aircoookie/ESPAsyncWebServer), [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP) ([AsyncTCP for ESP32](https://github.com/me-no-dev/AsyncTCP)), [ESPAsyncUDP](https://github.com/me-no-dev/ESPAsyncUDP) (not for ESP32) and [IRRemoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266). All other dependencies are included with WLED for convenience.
-
-- Now compile and flash the software! Make sure you erase everything when you flash! (If your board config does not provide this option, you can `Sketch -> Export compiled Binary` and upload with [any ESP flashing tool](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary).)
-</details>
+[I want to modify WLED (compile from source code)](https://github.com/Aircoookie/WLED/wiki/Compiling-WLED)
 
 If everything worked the first thirty LEDs will light up in bright orange to stimulate courage, friendliness and success!
 
@@ -44,27 +35,6 @@ LED Clock | 0 | When used
 Button | 0 | Not used when using Clock line
 IR Remote| 4 |
 Relay | 12 |
-
-### Compile settings:
-ESP8266:
-- Arduino Core v2.6.3
-- Board: NodeMCU 1.0 (ESP-12E module) (or select your ESP board)
-- CPU frequency: 80 MHz
-- Flash size : 4MB (1MB SPIFFS)
-- LwIP variant: v1.4 Higher Bandwidth (try 2 if you experience issues)
-- Upload speed: Any, 921600 recommended
-
-ESP8266-07 (External Antenna):
-- Variants have 512kB or 1MB flash
-- Be sure to use DOUT mode when flashing
-- Flash Size 512kB/1MB (NO SPIFFS)
-
-ESP-07s (External Antenna):
-- Variant have 4MB flash
-- Settings as for NodeMCU or Wemos
-
-ESP32:
-- Arduino Core v1.0.4
 
 ### Software update procedure:
 
