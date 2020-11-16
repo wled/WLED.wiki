@@ -201,6 +201,7 @@ Silvio I.
 Simon   
 Simon D.  
 S M Ark.   
+Space Cadets Lighting  
 [@synssins](https://github.com/synssins)   
 Taylor K.  
 Taylor M.   
