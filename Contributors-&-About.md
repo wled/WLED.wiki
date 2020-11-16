@@ -36,7 +36,8 @@ Ben D.
 Bernhard F.  
 Bernhard S.   
 Brendan W.  
-Brett H.     
+Brett H.  
+Brian D.  
 Brian N.   
 Brian R.  
 Bryan H.   
@@ -55,6 +56,7 @@ Daniel L.
 David C.  
 David L.  
 David M.   
+David S.  
 [@Def3nder](https://github.com/Def3nder)    
 Dennis H.   
 Dinos P.   
