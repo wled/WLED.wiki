@@ -41,7 +41,7 @@ Library Name | Platform
 [AsyncTCP for ESP32](https://github.com/me-no-dev/AsyncTCP) | ESP32 only
 [LITTLEFS_esp32](https://github.com/lorol/LITTLEFS)* | ESP32 only
 
-* Please see [the installation guide](https://github.com/lorol/LITTLEFS#installation). You might need to enable a define in the library code.
+\* Please see [the installation guide](https://github.com/lorol/LITTLEFS#installation). You might need to enable a define in the library code.
 
 All other dependencies are included with WLED for convenience.
 
