@@ -5,15 +5,16 @@
 - Make sure only one ESP device/microcontroller is connected to your computer! Otherwise you could accidentally overwrite the wrong one. If you know the serial port, you can also add the `-port COM3` attribute after `write_flash`
 - Execute this command:
 
-ESP8266
+#### ESP8266
 ```
 esptool.py write_flash 0x0 ./WLED_XXX.bin
 ```
-ESP32 (you will need to have a bootloader installed)
+#### ESP32
+(you will need to have a bootloader installed)
 ```
 esptool.py write_flash 0x10000 ./WLED_XXX.bin
 ```
-If the ESP32 is new, you will need to flash the bootloader first. This is not required if you had an Arduino sketch running on it before. You can find the bootloader file in the assets for the 0.9.1 release.
+If the ESP32 is new, you will need to flash the bootloader first. This is not required if you had an Arduino sketch running on it before. You can find the bootloader file in the assets for the [0.9.1 release](https://github.com/Aircoookie/WLED/releases/tag/v0.9.1).
 ```
 esptool.py write_flash 0x0 ./esp32_bootloader.bin
 ```
