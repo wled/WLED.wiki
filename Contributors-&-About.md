@@ -103,6 +103,7 @@ Jason C.
 Jason S.   
 Jens   
 Jeremy D.  
+Jim M.  
 Jim P.  
 [@jolll-dk](https://github.com/jolll-dk)   
 John B.  
