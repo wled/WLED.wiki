@@ -93,6 +93,7 @@ Håkan H.
 Heiko   
 Hermann S.   
 Horst F. M.  
+Huub de G.  
 Ian S.  
 [@illuxions](https://github.com/illuxions)  
 itechspar   
@@ -196,6 +197,7 @@ Rüdiger H.
 Ruperto C.  
 Scott B.   
 Scott F.   
+Scott H.  
 Sean C.  
 Self (Discord @tube)  
 Sergio M.  
