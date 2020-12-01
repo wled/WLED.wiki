@@ -32,7 +32,7 @@ Andries F.
 Andy C.  
 Anton A.  
 Applied Business Applications  
-Arne de B.
+Arne de B.  
 Aythami E.  
 Ben D.  
 Bernhard F.  
@@ -79,6 +79,7 @@ Eric P.
 Eric Z.   
 e-town   
 [@Errurion](https://github.com/Errurion)   
+Erwan d'O.  
 Evagelos K.  
 Fabian N.   
 Felix S.   
@@ -100,6 +101,7 @@ Ian S.
 [@illuxions](https://github.com/illuxions)  
 itechspar   
 Jacob D.   
+James F.  
 James W.   
 James W.  
 Jan-H. B.  
@@ -178,12 +180,14 @@ Paul-Christiaan D.
 Paul H.  
 Paul S.  
 [@pete111](https://github.com/pete111)   
+Peter B.  
 Peter V.  
 Petru F.  
 Phillip C.  
 Piers L.  
 Primoz   
 Quindor   
+R. David L.  
 R. H.  
 Ralph U.  
 Ralph W.   
@@ -231,6 +235,7 @@ Tobias B.
 Tobias S.  
 [@toblum](https://github.com/toblum)  
 Tom W.  
+Twan v. M.
 Tyler R.  
 Tyree D.  
 Valère M.  
