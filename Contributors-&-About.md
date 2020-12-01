@@ -27,6 +27,7 @@ Andreas H.
 Andreas R.  
 Andrew G.  
 Andrew M.  
+Andrew S.  
 Andries F.  
 Andy C.  
 Anton A.  
@@ -69,6 +70,7 @@ Duane B.
 Duc T.  
 [@DutchmanNL](https://github.com/DutchmanNL)     
 [@DuschdrBabbe](https://github.com/DuschdrBabbe)     
+Dustin G.  
 DrZzs (Justin A.)   
 Dylan L.   
 Effectsmeister   
@@ -130,6 +132,7 @@ Kyle and Kaitlyn C.
 Laurence C.   
 Leonhard A.   
 Leonhard S.  
+Lorenz S.  
 Make That Incorporated  
 [@MatFl](https://github.com/MatFl)   
 Marc H.   
@@ -137,6 +140,7 @@ Marc R.
 Marcus B.  
 Marcus S.  
 Mario F. S.  
+Mario T.  
 Marjan Z.  
 Mark S.   
 Mark V.   
