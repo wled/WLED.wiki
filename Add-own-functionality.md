@@ -12,7 +12,7 @@ Also you can use it to load custom settings or to specify own server pages with 
 - `userLoop()` is called by the main `loop()` function.
 
 ### Modify WLED values
-If you know what you're doing, you may choose to change the value of any global variable declared in `wled00.ino`.
+If you know what you're doing, you may choose to change the value of any global variable declared in `wled.h`.
 However, for basic color and brightness changes, these are the most important:
 
 Variable Name | Type | Purpose
