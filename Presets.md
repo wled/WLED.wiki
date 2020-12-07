@@ -99,4 +99,6 @@ In the Favorites tab, the number buttons from 1-16 are the different save slots.
 With this feature, you can create an animation by automatically swapping between presets within a specified range.
 Keep in mind that any changes you make to effects/colors will be overridden once the system applies the next preset.
 
-If you want to start the preset cycle on boot, go to LED settings and tick "Save current preset cycle configuration as boot default"
+If you want to start the preset cycle on boot, go to LED settings and tick "Save current preset cycle configuration as boot default
+
+To modify the duration of the preset cycle, ensure the preset cycle box is unchecked before entering a new time value. Once updated, the preset cycle can be enabled again"
