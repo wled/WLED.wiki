@@ -10,7 +10,7 @@ This sub-page offers options to connect the ESP to different WiFi/WLAN devices.
 
 Setting name | Value Range | Description
 |---|---|---|
-Network Name | String 0..32 | The name (SSID) of your home WiFi
+Network Name | String 0..32 | The name (SSID) of your home WiFi. Spaces and some other characters are not supported.
 Network password | String 0..64 | The password of your home WiFi
 Static IP | 4x 0..256 | An optional static IPv4 address
 Static gateway | 4x 0..255 | In a static config, your gateway's IPv4 address
