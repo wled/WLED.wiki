@@ -78,7 +78,7 @@ Receive Brightness | Y/N | If there is a sync notification, whether its brightne
 Color | Y/N | Whether the color of the synced device should be applied
 Effects | Y/N | Wheter the effect settings should be applied
 Send on direct change | Y/N | Whether to send a sync notification when state changed via web UI or API
-Send on button press | Y/N | Whether to send sync when toggled by button
+Send on button press | Y/N | Whether to send sync when toggled by button or IR
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
 Send Hue notifications | Y/N | Whether to send sync after a connected Philips light changed
 Send Macro notifications | Y/N | Whether to send sync after a macro was triggered
