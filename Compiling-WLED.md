@@ -4,6 +4,7 @@ WLED has come to rely on so many dependencies in the latest versions that buildi
 Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is easier, as it will install the ESP Arduino core, all the required libraries and the correct compilation settings for you automatically.
 
 ### Installation guide (PlatformIO, recommended)
+0. Make sure Git client is installed on your system. If it isn't, you can get it [here](https://git-scm.com/downloads).
 1. Download and install the free [Visual Studio Code](https://code.visualstudio.com/) by Microsoft.
 2. Open VS Code and go to the Extensions manager (the icon with the stacked blocks in the left bar)
 3. Search for `platformio ide` and install the PlatformIO extension
