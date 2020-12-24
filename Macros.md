@@ -21,3 +21,4 @@ The simplest macro example is getting a button to do your bidding.  The default 
 The "T=2" macro toggles power to the LEDs (in this case long press).
 The "FX=~" macro steps through the effects (in this case short press).
 
+The default (built-in) actions are short-press: toggle on/off and long-press: select random color.
