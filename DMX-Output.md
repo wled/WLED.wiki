@@ -14,7 +14,7 @@ For the DMX feature to work, you'll need to compile WLED from source. It's not a
 
 1. make sure, you can compile the latest version of WLED without any issues. Then continue.
 
-2. Once that works, you need to change the line
+2. Once that works, in wled00/wled.h you need to change the line
    `//#define WLED_ENABLE_DMX`
    to
    `#define WLED_ENABLE_DMX`
