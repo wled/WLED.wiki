@@ -23,7 +23,8 @@
 - [Infrared](https://github.com/Aircoookie/WLED/wiki/Infrared-Control)   	
 - [JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API)   	
 - [MQTT](https://github.com/Aircoookie/WLED/wiki/MQTT)   	
-- [Philips hue sync](https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)   	
+- [Philips hue sync](https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)   
+- [WebSockets](https://github.com/Aircoookie/WLED/wiki/Websockets)
 - [WLED UDP sync](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))   	
 
 ### Advanced	
