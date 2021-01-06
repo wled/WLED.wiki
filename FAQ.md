@@ -26,7 +26,7 @@ This page will continually get updated with questions often asked.
 
 - [My LEDs don't turn on at all.](FAQ#my-leds-dont-turn-on-at-all)
 - [My LEDs don't get as bright as they should!](FAQ#my-leds-dont-get-as-bright-as-they-should)
-- [My LEDs are unable to be set into an consistent solid color.] (FAQ#my-leds-are-unable-to-be-set-into-an-consistent-solid-color)
+- [My LEDs are unable to be set into an consistent solid color.](FAQ#my-leds-are-unable-to-be-set-into-an-consistent-solid-color)
 - [When I select green, the LEDs turn red!](FAQ#when-i-select-green-the-leds-turn-red)
 - [My LEDs act funny and flicker randomly.](FAQ#my-leds-act-funny-and-flicker-randomly)
 - [Not all my LEDs turn on.](FAQ#not-all-my-leds-turn-on)
