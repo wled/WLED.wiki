@@ -63,6 +63,8 @@ SN74AHCT125N | Aircoookie's recommended levelshifter. Used on the QuinLed Dig-Un
 SN74HCT125N | Slower, cheaper version. Works just as well for WS2812, but not recommended for APA102.
 TXS0102 | A bidirectional levelshifter that works well with WLED.
 
+NB: I2C shifters are too slow for wled, so don't use them.
+
 ## USB/TTL adapters
 
 Name | Description
