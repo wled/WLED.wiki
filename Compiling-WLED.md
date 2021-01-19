@@ -8,7 +8,8 @@ Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is eas
 1. Download and install the free [Visual Studio Code](https://code.visualstudio.com/) by Microsoft.
 2. Open VS Code and go to the Extensions manager (the icon with the stacked blocks in the left bar)
 3. Search for `platformio ide` and install the PlatformIO extension
-4. Go to `File -> Open Folder` and open the root WLED folder (the one that contains `platformio.ini`, _NOT_ the `wled00` folder)
+4. Download the WLED source code by executing `git clone https://github.com/Aircoookie/WLED.git` in some folder. Alternatively fork the WLED project first and download it from your fork
+5. Go to `File -> Open Folder` and open that root WLED folder (the one that contains `platformio.ini`, _NOT_ the `wled00` folder)
 
 ### Compilation guide (PlatformIO)
 1. In VS Code, open the file `platformio.ini`.
