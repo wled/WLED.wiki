@@ -63,7 +63,7 @@ This sub-page changes the look of the web interface.
 Setting name | Value Range | Description
 |---|---|---|
 Server description | String 1..32 | The name of the device as shown on the top of the UI. Differs from Alexa device name
-Sync button toggles... | Y/N | If enabled, both send and recieve are toggled by the button in UI. If disabled, only sending is toggled and receiving is kept as configured in Sync settings.
+Sync button toggles... | Y/N | If enabled, both send and receive are toggled by the button in UI. If disabled, only sending is toggled and receiving is kept as configured in Sync settings.
 
 ### Sync settings
 
@@ -76,7 +76,7 @@ Infrared receiver type | select | Type of infrared receiver
 Broadcast UDP port | 1..65535 | All WLED lights you want to group together must have the same port
 Receive Brightness | Y/N | If there is a sync notification, whether its brightness should be applied
 Color | Y/N | Whether the color of the synced device should be applied
-Effects | Y/N | Wheter the effect settings should be applied
+Effects | Y/N | Whether the effect settings should be applied
 Send on direct change | Y/N | Whether to send a sync notification when state changed via web UI or API
 Send on button press | Y/N | Whether to send sync when toggled by button or IR
 Send Alexa notifications | Y/N | Whether to send sync after changed by Alexa (you may use Alexa groups instead)
@@ -93,10 +93,10 @@ Realtime LED offset | -255..255 | Shift the realtime input by how many LEDs
 Emulate Alexa device | Y/N | Allows you to control the light via the Amazon Echo voice assistant. Requires reboot
 Alexa Invocation name | String 1..32 | The name you want the device to have for control via Alexa. Choose something easy she can understand
 Device Auth token | String 40 | You will get this in an e-mail during Blynk setup
-MQTT Broker | IP or String 0..32 | Connect to this host mqtt broker
+MQTT Broker | IP or String 0..32 | Connect to this host MQTT broker
 Device topic | String 0..32 | MQTT topic unique to this light
 Group topic | String 0..32 | MQTT topic for all lights in a group (room, floor, ...)
-Hue Bridge IP | 4x 0..255 | Your hue bridge IPv4 address. Should be static to avoid reassigning
+Hue Bridge IP | 4x 0..255 | Your Hue bridge IPv4 address. Should be static to avoid reassigning
 Poll Hue light | 0..99 | The ID of the hue lamp you want to sync WLED to
 every x ms | 100..65000 | How often to poll. Smaller numbers decrease lag but might hurt bridge responsiveness
 ... | Y/N | Turn polling on/off
