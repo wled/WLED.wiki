@@ -1,7 +1,7 @@
 WLED now has the ability to remap your LED strip programmatically.
 
 ### What is it?
-This allows us to treat the WLED strip as if it is wired in any way - we can then use the mapping feature to address the stip in any order. This allows for matrix support, serpentine runs and such.
+This allows us to treat the WLED strip as if it is wired in any way - we can then use the mapping feature to address the strip in any order. This allows for matrix support, serpentine runs and such.
 
 ### How do we do it?
 
