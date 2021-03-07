@@ -44,7 +44,7 @@ There are a few specifics and tips to keep in mind when designing your setup:
 - ~~Pins beyond the first two are not saved - PWM RGB, RGBW, and RGBCW types will not yet work correctly~~
 - Make usermod pin allocation work again
 - ~~Add an indicator for frames per second to the info page~~
-- There is no over-memory check logic in the backend yet - checks are JS-only. Don't edit cfg.json to crazy values, it might lead to a bootloop
+- ~~There is no over-memory check logic in the backend yet - checks are JS-only. Don't edit cfg.json to crazy values, it might lead to a bootloop~~
 - Check feasibility of 160MHz CPU clock on ESP8266. It should allow for more fluid animations with large LED counts
-- The memory indicator might indicate red/max on load of LED settings even though under limit. Only happens on page load, changing any value makes it display correctly
-- Bump LED mem for 32 from 32k to 64k - It CAN drive 8000 LEDs, just not with a nice framerate using the current implementation
+- ~~The memory indicator might indicate red/max on load of LED settings even though under limit. Only happens on page load, changing any value makes it display correctly~~
+- ~~Bump LED mem for 32 from 32k to 64k - It CAN drive 8000 LEDs, just not with a nice framerate using the current implementation~~
