@@ -3,7 +3,7 @@ Since v0.8.2, infrared control from various IT remotes is supported for ESP8266 
 A dedicated infrared receiver module is required.
 (KY-022 or TSOP38238 are confirmed to work and inexpensive)
 
-The default sensor pin is GPIO4. It can be changed in `NpbWrapper.h`
+The default sensor pin is GPIO4. It can be changed in the Wled settings.
 
 ### Supported IR remotes
 To use IR remote go to `Settings`, `Sync Interfaces` and change the value for `Infrared receiver type` according to the IR remote type of the following list:
