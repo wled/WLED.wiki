@@ -9,6 +9,7 @@
 ### Features	
 - [List of effects and palettes](https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)   	
 - [Macros](https://github.com/Aircoookie/WLED/wiki/Macros)   	
+- [Multi strip](https://github.com/Aircoookie/WLED/wiki/Multi-strip)
 - [Presets](https://github.com/Aircoookie/WLED/wiki/Presets)   	
 - [Segments](https://github.com/Aircoookie/WLED/wiki/Segments)   	
 - [Webserver sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)   	
