@@ -5,7 +5,7 @@ This allows us to treat the WLED strip as if it is wired in any way - we can the
 
 ### How do we do it?
 
-Navigate to the edit page for your WLED device by adding /edit to its' address - for example, https://my-led-device.local/edit/
+Navigate to the edit page for your WLED device by adding `/edit` to its' address - for example, https://my-led-device.local/edit
 Use this edit page to create a file called ledmap.json
 
 ledmap.json needs to be a JSON formatted file with the the key being "map" and the value being an array of numbers representing the new order of pixels. The _position_ of values in the array is the "natural" order of LEDs and the value entered is the new position.
