@@ -89,7 +89,7 @@ Parameter | Value Range | Description | Since Version
 
 Parameter | Value Range | Description | Since Version
 | --- | --- | --- | --- |
-&M= | 0 to 16 | Apply macro | 0.5.0
+&M= | 0 to 16 | Apply macro (deprecated, added for compatibility with pre-0.11 automations) | 0.5.0
 
 ## Segments
 It is highly recommended to use the [JSON API](https://github.com/Aircoookie/WLED/wiki/JSON-API) when dealing with Segments.
