@@ -13,6 +13,7 @@ Controllers use the WLED API to change the current light settings.
 [openHAB](https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286) | Another more professional feature rich home automation system. WLED integration made easy. <a href="https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783">Link 2</a> |
 | [node-red-contrib-wled](https://flows-new.nodered.org/node/node-red-contrib-wled) | [Node-RED](https://nodered.org) nodes for WLED |
 | [Lumia Stream](https://lumiastream.com/) | Allows for control of your lights from streaming software |
+| [OctoPrint-WLED](https://plugins.octoprint.org/plugins/wled) | Connect your [OctoPrint](https://octoprint.org) install to your WLED install using this plugin to show things like printer status, progress and more! |
 
 ## Sources
 Source programs generate light data and stream them to WLED in real time.
