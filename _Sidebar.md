@@ -36,7 +36,8 @@
 - [How to add custom features](https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)   	
 - [Mapping](https://github.com/Aircoookie/WLED/wiki/Mapping)
 - [Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   	
-- [Security](https://github.com/Aircoookie/WLED/wiki/Security)   	
+- [Security](https://github.com/Aircoookie/WLED/wiki/Security)
+- [Wiring pro-tips](https://github.com/Aircoookie/WLED/wiki/Wiring-Pro-tips)
 
 ### Links	
 - [Youtube Channel](https://www.youtube.com/channel/UCHS8O5XQiLAxC_1XX4o4dDQ)   	
