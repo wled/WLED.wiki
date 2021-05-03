@@ -166,6 +166,7 @@ ver | string | Version name.
 vid | uint32 | Build ID (YYMMDDB, B = daily build index).	
 _leds_ | object | Contains info about the LED setup.	
 leds.count | 1 to 1200 | Total LED count.	
+leds.fps | 0 to 255 | Current frames per second.
 leds.rgbw | bool | `true` if LEDs are 4-channel (RGBW).	
 leds.wv | bool | `true` if a white channel slider should be displayed. (available since at least 0.11.1)
 leds.pin | byte array | LED strip pin(s). In 0.8.4, always one element.	
