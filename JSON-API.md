@@ -121,7 +121,8 @@ nl.tbri | 0 to 255 | Target brightness of nightlight feature
 udpn.send | bool | Send WLED broadcast (UDP sync) packet on state change	
 udpn.recv | bool | Receive broadcast packets	
 udpn.nn | bool | Don't send a broadcast packet (applies to just the current API call). Not included in state response.	
-v | bool | If set to _true_ in a JSON POST command, the response will contain the full JSON state object. Not included in state response.	
+v | bool | If set to _true_ in a JSON POST command, the response will contain the full JSON state object. Not included in state response.
+rb | bool | If set to _true_, device will reboot immediately. Not included in state response.	
 lor | 0, 1, or 2 | Live data override. 0 is off, 1 is override until live data ends, 2 is override until ESP reboot (available since 0.10.0)	
 time | uint32 | Set module time to unix timestamp. Not included in state response.	
 mainseg | 0 to info.leds.maxseg-1 | Main Segment | Sets which segment ID is the main segment	
