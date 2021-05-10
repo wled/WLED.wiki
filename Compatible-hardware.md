@@ -58,6 +58,8 @@ Name | Description
 [Cadsbi Motion Smart](https://www.cadsbi-shop.de/shop/led-beleuchtungscontroller/cadsbi-motion-smart/) | Ready to use solution with 3 output ports, an external antenna, in a high quality metal enclosure
 [WiFi Controlled Desk Lamp](https://github.com/stanoba/wifi-desk-lamp) | Open source PCB for WLED
 [TwilightLord-ESP32 Ethernet Shield](https://www.tindie.com/products/23050/)| Ethernet Shield (10/100Mbps) for ESP32 boards. Stackable with D1 Mini32 form factor boards.
+[My Baby's Got LED](https://tindie.com/products/mcqn_ltd/my-babys-got-led/)| Plug-and-play pre-flashed WLED board for those that don't want to think too much about hardware. Powered by readily-available PC power supplies ([ATX](https://en.wikipedia.org/wiki/ATX#:~:text=An%20ATX%20power%20supply%20provides,the%20original%2020-pin%20version.)) with three 5V injection points on 8A fuses. Open software + open hardware. Full info on [Github](https://github.com/mcqn/my-babys-got-led) and [maker's page](https://mcqn.com/ibal223/). Available now on [Tindie](https://tindie.com/products/mcqn_ltd/my-babys-got-led/).
+
 ## Levelshifters
 
 Name | Description
