@@ -43,6 +43,8 @@ NodeMCU-32s | ESP32 | The most common ESP32 development board. Works well, depen
 [SP108e v2](https://www.amazon.de/dp/B07KW1W68R) | ESP8285 | Hardware-Modification required and different versions exists! 8285-based 2M Controller that supports addressable RGBWW LED strips, also with CLK line (like ATA102). 5-24v DC input, 85mm x 45mm x 23mm. Vendors list spledapps 'Led Shop' as the supporting mobile application. Board is silk screened with 'SP108e'. No pads are exposed and a second processor is used to control the LEDs. Pin7 of that processor needs to be grounded to hold it in reset state. Then you can connect GPIO0 to GND and TX, RX, VCC, GND for flashing. Connect GPIO2 to R4 for DATA out and GPIO13 to R3 for CLK out. Flashed via PlatformIO, esptool. OTA updates work. Pics of pinout here: https://github.com/psxde/sp108e-led-controller/raw/main/sp108ev2_inside.png
 [RE5V1C](https://www.itead.cc/sonoff-re5v1c.html) | ESP8285 | 5v DC input - onboard 10A relay
 [TwilightLord-ESP32](https://www.tindie.com/products/22968/)| ESP32 | ESP32 Dev Board with latest WROOM-32E module, USB Type-C, 800mA LDO, 8MB flash and PTC fused. D1 Mini32 form factor and compatible pin out.[16MB Flash version also available](https://www.tindie.com/products/23037/)
+[My Baby's Got LED](https://tindie.com/products/mcqn_ltd/my-babys-got-led/)| ESP8266 | Plug-and-play pre-flashed WLED board for those that don't want to think too much about hardware. Control via the board's own WiFi network or local WiFi network (MQTT compatible). Powered by readily-available PC power supplies ([ATX](https://en.wikipedia.org/wiki/ATX#:~:text=An%20ATX%20power%20supply%20provides,the%20original%2020-pin%20version.)) with three 5V injection points on 8A fuses. Open software + open hardware. Full info on [Github](https://github.com/mcqn/my-babys-got-led) and [maker's page](https://mcqn.com/ibal223/). Available now on [Tindie](https://tindie.com/products/mcqn_ltd/my-babys-got-led/).
+
 ## Useful boards and addons
 
 Name | Description
@@ -58,7 +60,6 @@ Name | Description
 [Cadsbi Motion Smart](https://www.cadsbi-shop.de/shop/led-beleuchtungscontroller/cadsbi-motion-smart/) | Ready to use solution with 3 output ports, an external antenna, in a high quality metal enclosure
 [WiFi Controlled Desk Lamp](https://github.com/stanoba/wifi-desk-lamp) | Open source PCB for WLED
 [TwilightLord-ESP32 Ethernet Shield](https://www.tindie.com/products/23050/)| Ethernet Shield (10/100Mbps) for ESP32 boards. Stackable with D1 Mini32 form factor boards.
-[My Baby's Got LED](https://tindie.com/products/mcqn_ltd/my-babys-got-led/)| Plug-and-play pre-flashed WLED board for those that don't want to think too much about hardware. Powered by readily-available PC power supplies ([ATX](https://en.wikipedia.org/wiki/ATX#:~:text=An%20ATX%20power%20supply%20provides,the%20original%2020-pin%20version.)) with three 5V injection points on 8A fuses. Open software + open hardware. Full info on [Github](https://github.com/mcqn/my-babys-got-led) and [maker's page](https://mcqn.com/ibal223/). Available now on [Tindie](https://tindie.com/products/mcqn_ltd/my-babys-got-led/).
 
 ## Levelshifters
 
