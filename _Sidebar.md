@@ -38,6 +38,7 @@
 - [Remote Access and IFTTT](https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)   	
 - [Security](https://github.com/Aircoookie/WLED/wiki/Security)
 - [Wiring pro-tips](https://github.com/Aircoookie/WLED/wiki/Wiring-Pro-tips)
+- [How to properly submit a PR](https://github.com/Aircoookie/WLED/wiki/How-to-properly-submit-a-PR)
 
 ### Links	
 - [Youtube Channel](https://www.youtube.com/channel/UCHS8O5XQiLAxC_1XX4o4dDQ)   	
