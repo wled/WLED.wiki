@@ -22,3 +22,14 @@ The "T=2" macro toggles power to the LEDs (in this case long press).
 The "FX=~" macro steps through the effects (in this case short press).
 
 The default (built-in) actions are short-press: toggle on/off and long-press: select random color.
+
+### Analog button (Potentiometer)
+Starting in WLED 0.13, analog buttons are supported.
+Set the `Double` column in Button Actions to one of these values to configure:
+
+| Property | Value |
+| --- | --- |
+Global brightness | 250
+Effect intensity | 248
+Palette | 247
+Segment N opacity | 0-32
