@@ -23,8 +23,8 @@ The "FX=~" macro steps through the effects (in this case short press).
 
 The default (built-in) actions are short-press: toggle on/off and long-press: select random color.
 
-### Analog button (Potentiometer)
-Starting in WLED 0.13, analog buttons are supported.
+### Analog button
+Starting in WLED 0.13, analog "buttons" (e.g. a potentiometer) are supported.
 Set the `Double` column in Button Actions to one of these values to configure:
 
 | Property | Value |
