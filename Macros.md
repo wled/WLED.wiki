@@ -30,6 +30,7 @@ Set the `Double` column in Button Actions to one of these values to configure:
 | Property | Value |
 | --- | --- |
 Global brightness | 250
+Effect speed | 249
 Effect intensity | 248
 Palette | 247
 Primary color hue | 200
