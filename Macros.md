@@ -32,4 +32,5 @@ Set the `Double` column in Button Actions to one of these values to configure:
 Global brightness | 250
 Effect intensity | 248
 Palette | 247
+Primary color hue | 200
 Segment N opacity | 0-32
