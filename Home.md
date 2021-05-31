@@ -1,5 +1,7 @@
 # Welcome to the WLED wiki!
 
+**Important** https://docs.wled.me will replace this wiki as the primary source of documentation in the very near future. If you make an improvemnt to the wiki, consider making a pull request at docs.wled.me as well. This is easy and only requires your GitHub account and using the pen in the top right corner of the page.
+
 Unless noted otherwise, all information applies to the latest release (v0.11.0).
 
 ### Quick start guide:
