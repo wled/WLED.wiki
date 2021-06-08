@@ -106,7 +106,7 @@
 | 101 | Pacifica | Gentle, blue-green ocean waves (one color palette currently) | Intensity of waves
 | 102 | Candle Multi | Like candle effect, but each LED has it's own flicker pattern | Intensity of flicker
 | 103 | Solid Glitter | Like Glitter, but with solid color background | Amount of glitter
-| 104 | Sunrise | Simulates a gradual sunrise or sunset. Speed sets:<br/> 0 - static sun, 1 - 60: sunrise time in minutes,<br/> 60 - 120: sunset time in minutes - 60, above: "breathing" rise and set | Sun intensity
+| 104 | Sunrise | Simulates a gradual sunrise or sunset. Speed sets:<br/> 0 - static sun, 1 - 60: sunrise time in minutes,<br/> 61 - 120: sunset time in minutes - 60, above: "breathing" rise and set | Sun intensity
 | 105 | Phased | Sine waves (in sourcecode) | Wave brightness against background
 | 106 | TwinkleUp | Twinkle effect with fade-in | Amount of Twinkles
 | 107 | Noise Pal | Peaceful noise that's slow and with gradually changing palettes | Wave intensity
