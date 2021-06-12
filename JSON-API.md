@@ -170,7 +170,7 @@ leds.count | 1 to 1200 | Total LED count.
 leds.fps | 0 to 255 | Current frames per second. (available since 0.12.0)
 leds.rgbw | bool | `true` if LEDs are 4-channel (RGBW).	
 leds.wv | bool | `true` if a white channel slider should be displayed. (available since at least 0.11.1)
-leds.pin | byte array | LED strip pin(s). In 0.8.4, always one element.	
+leds.pin | byte array | LED strip pin(s). In 0.8.4, always one element.	_Deprecated, removal in 0.13.0_
 leds.pwr | 0 to 65000 | Current LED power usage in milliamps as determined by the ABL. `0` if ABL is disabled.	
 leds.maxpwr | 0 to 65000 | Maximum power budget in milliamps for the ABL. `0` if ABL is disabled.	
 leds.maxseg | byte | Maximum number of segments supported by this version.	
