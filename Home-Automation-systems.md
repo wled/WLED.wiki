@@ -29,7 +29,7 @@ Simply click the My Home Assistant button below to set it up:
 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=wled)
 
-More information can be found in the Home Assistant WLED 
+More information can be found in the Home Assistant 
 [WLED integration documentation](https://www.home-assistant.io/integrations/wled/).
 
 ### Using MQTT
