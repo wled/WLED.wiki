@@ -23,23 +23,18 @@ Please see https://www.indigodomo.com/pluginstore/214/ !
 
 ### Using native integration:
 
-WLED can be configured using the integrations in the Home Assistant frontend.
+Home Assistant natively supports WLED and devices can be configured using the integrations in the Home Assistant frontend.
 
-Menu: **Configuration** -> **Integrations**.
+Simply click the My Home Assistant button below to set it up:
 
-In most cases, the WLED devices will be automatically discovered by Home Assistant. Those automatically discovered WLED devices are listed on the integrations page.
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=wled)
 
-If for some reason (e.g., due to lack of mDNS support on your network), the WLED device isn't discovered, it can be added manually.
-
-Click on the `+` sign to add an integration and click on **WLED**. After completing the configuration flow, the WLED
-integration will be available.
-
-[WLED integration documentation](https://www.home-assistant.io/integrations/wled/)
+More information can be found in the Home Assistant WLED 
+[WLED integration documentation](https://www.home-assistant.io/integrations/wled/).
 
 ### Using MQTT
 
 Alternatively, MQTT can be used (not recommended).
-Auto discovery is no longer supported since version 0.9 of WLED.
 In case you want to configure the device manually:
 
 ```
