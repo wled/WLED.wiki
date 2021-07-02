@@ -24,4 +24,4 @@ This is work in progress and also never finished, as new functionality and also 
 For instance due to crash, factory reset or update
 1. See [Setting up Wifi](#setting-up-wifi)
 1. Change server description in Settings / User Interface
-1. Configuring a Led strip
+1. Configuring a Led strip ...
