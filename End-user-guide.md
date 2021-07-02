@@ -12,6 +12,7 @@ This is work in progress and also never finished, as new functionality and also 
 * Using sliders
 * Changing colors and palettes
 * Multiple segments
+* Share effects with others using API command
 * Updating WLED
 * ...
 * Trouble shooting
