@@ -6,6 +6,7 @@ This is work in progress and also never finished, as new functionality and also 
 
 ## Steps
 * Setting up Wifi
+* Using the WLED app
 * Configuring a Led strip
 * Create your first effect
 * Saving effects using presets
@@ -14,3 +15,6 @@ This is work in progress and also never finished, as new functionality and also 
 * Multiple segments
 * ...
 * Trouble shooting
+
+## Setting up Wifi
+* See [Home](https://github.com/Aircoookie/WLED/wiki), step 3, 4 and 5
