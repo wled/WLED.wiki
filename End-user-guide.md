@@ -6,8 +6,8 @@ This is work in progress and also never finished, as new functionality and also 
 
 ## Steps
 * Setting up Wifi
-* Setting up Led strip
-* Create first effect
+* Configuring a Led strip
+* Create your first effect
 * Saving effects using presets
 * Using sliders
 * Changing colors and palettes
