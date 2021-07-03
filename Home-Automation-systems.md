@@ -7,13 +7,15 @@ You can use any API WLED provides (JSON, HTTP, UDP, MQTT), JSON is preferred. Th
 Please see https://github.com/frustreermeneer/domoticz-wled-plugin !
 
 ## Openhab: 
-The connection is made via MQTT broker & Openhab MQTT Binding (2.5x)
+Binding with auto-discovery available: https://www.openhab.org/addons/bindings/wled/
+
+Alternatively, the connection can be made via MQTT broker & Openhab MQTT Binding (2.5x and 3.x)
 
 with configuration files 
 Please find the details in 
 https://community.openhab.org/t/wled-control-without-the-binding/101120
 
-With Pre-configured Binding 
+Openhab community discussion:
 https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286
 
 ## Indigo Domotics:
