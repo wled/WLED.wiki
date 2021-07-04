@@ -26,7 +26,7 @@ Feel free to add (for now, keep the structure of the topics unchanged).
 
 ## Updating WLED
 ...
-### Advanced: Saving Configuration files
+### Advanced: Saving and Restoring Configuration files
 E.g. in case of factory reset or esphome install
 * Just go to the [WLED-IP]/edit page and download the cfg.json and presets.json files (right click on file name)! To restore, you just delete the existing ones, upload the ones you downloaded for the backup and reboot (from [Issue 146](https://github.com/Aircoookie/WLED/issues/146))
 ## Troubleshooting
