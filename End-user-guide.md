@@ -30,7 +30,7 @@ Feel free to add (for now, keep the structure of the topics unchanged).
 E.g. in case of factory reset or esphome install
 * Just go to the [WLED-IP]/edit page and download the cfg.json and presets.json files (right click on file name)! To restore, you just delete the existing ones, upload the ones you downloaded for the backup and reboot (from [Issue 146](https://github.com/Aircoookie/WLED/issues/146))
 ## Troubleshooting
-See also [FAQ](https://github.com/Aircoookie/WLED/wiki/FAQ)
+See also [FAQ](/FAQ)
 ### All WLED settings gone
 For instance due to crash, factory reset or update
 1. See [Setting up Wifi](#setting-up-wifi)
