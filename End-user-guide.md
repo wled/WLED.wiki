@@ -22,7 +22,7 @@ Feel free to add (for now, keep the structure of the topics unchanged).
 * Trouble shooting
 
 ## Setting up Wifi
-* See [Home](../), step 3, 4 and 5
+* See [Home](.), step 3, 4 and 5
 
 ## Updating WLED
 ...
