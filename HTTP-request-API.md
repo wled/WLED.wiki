@@ -165,5 +165,6 @@ For example, use `PL=~` to go to the next preset. Using just `~` without a numbe
 
 You can also specify by how much to change the value. For example, using `A=~10` will increase the brightness by 10. In case of using a number behind `~`, the value will clip (so it will not wrap around, if the maximum brightness is set, `A=~10` will not have any effect)
 
-
+To setup a Macro for a Button to advance to the next Preset, use **win&P1=1&P2=30&PL=~**  
+P1 will equal the first Preset of the rotation while P2 will be the last Preset.
 
