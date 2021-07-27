@@ -12,7 +12,7 @@ Tip: If you divide your strip into two segments, reverse the second one and sele
 
 Segment 0 has a Start LED of 0 and a Stop LED equal to the LED Count you defined in Configuration, LED Preferences. _The Stop LED is **not** included in the Segment._
 
-When you create segments be sure to save them as _presets_ (along with any effect and palette/color selection) **otherwise they are lost** if ESP reboots or looses power.
+When you create segments be sure to save them as _[Presets](https://github.com/Aircoookie/WLED/wiki/Presets)_ (along with any effect and palette/color selection) **otherwise they are lost** if ESP reboots or looses power.
 
 To display segment information select the down arrow in the Segment box.  To add a Segment select “+ Add Segment”.  Enter the Start and Stop LED as appropriate.  Grouping and Spacing control the organization of the LEDs within the selected effect.  To reverse the direction of an effect select Reverse Direction.  To delete a Segment select the trash can.  To save your Segment settings select the checkmark to the right of the Start and Stop LED numbers.
 
