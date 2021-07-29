@@ -14,7 +14,7 @@ Controllers use the WLED API to change the current light settings.
 | [node-red-contrib-wled](https://flows-new.nodered.org/node/node-red-contrib-wled) | [Node-RED](https://nodered.org) nodes for WLED |
 | [Lumia Stream](https://lumiastream.com/) | Allows for control of your lights from streaming software |
 | [OctoPrint-WLED](https://plugins.octoprint.org/plugins/wled) | Connect your [OctoPrint](https://octoprint.org) install to your WLED install using this plugin to show things like printer status, progress and more! |
-
+| [DiyHue](https://diyhue.org) | Light up your Home with Hue Emulator !|
 ## Sources
 Source programs generate light data and stream them to WLED in real time.
 
