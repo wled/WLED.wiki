@@ -11,6 +11,10 @@ Unless noted otherwise, all information applies to the latest release (v0.12.0).
 
 ![](https://i.ibb.co/WFc797W/connections.jpg)
 
+For _analog_ use, the IRLZ44N is a good MOSFET to use. Partial, example circuit...
+
+![](https://i.ibb.co/4VDDMZC/image.png)
+
 **2.** Flash the software to your ESP module! There are two options for this step:
 
 [I just want to use WLED! (install release binary)](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)
