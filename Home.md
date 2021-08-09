@@ -13,7 +13,7 @@ Unless noted otherwise, all information applies to the latest release (v0.12.0).
 
 For _analog_ use, the IRLZ44N is a good MOSFET to use. Partial, example circuit...
 
-![](https://i.ibb.co/4VDDMZC/image.png)
+![](https://i.ibb.co/nRDgrkj/image.png)
 
 **2.** Flash the software to your ESP module! There are two options for this step:
 
