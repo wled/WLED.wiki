@@ -43,6 +43,7 @@ NodeMCU-32s | ESP32 | The most common ESP32 development board. Works well, depen
 [TwilightLord-ESP32](https://www.tindie.com/products/22968/)| ESP32 | ESP32 Dev Board with latest WROOM-32E module, USB Type-C, 800mA LDO, 8MB flash and PTC fused. D1 Mini32 form factor and compatible pin out.[16MB Flash version also available](https://www.tindie.com/products/23037/)
 [TwilightLord-ESP32 Ethernet Shield](https://www.tindie.com/products/23050/)| Ethernet Shield (10/100Mbps) for ESP32 boards. Stackable with D1 Mini32 form factor boards.
 [QuinLED-ESP32](https://quinled.info/quinled-esp32/)| Custom design D1 Mini32 formfactor ESP32 module | Fed up with the bad quality of generic ESP32 modules on the market, designed my own "beefed up" version.<br /><br /> Available in multiple versions:<br /> * QuinLED-ESP32-AB (Antenna Board)<br /> * QuinLED-ESP32-AE (Antenna External)<br /> * QuinLED-ESP32-ABE (Antenna Board + Ethernet)
+[cod.m WLAN Pixel Controller](https://shop.codm.de/automation/pixel/30/wlan-pixel-controller-wled)| ESP-WROOM-02/ESP8266 |Custom design especially builds for WLED, comes with WLED preinstalled (German shop)
 
 
 ## Useful boards and addons
