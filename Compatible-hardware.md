@@ -42,6 +42,7 @@ NodeMCU-32s | ESP32 | The most common ESP32 development board. Works well, depen
 [RE5V1C](https://www.itead.cc/sonoff-re5v1c.html) | ESP8285 | 5v DC input - onboard 10A relay
 [TwilightLord-ESP32](https://www.tindie.com/products/22968/)| ESP32 | ESP32 Dev Board with latest WROOM-32E module, USB Type-C, 800mA LDO, 8MB flash and PTC fused. D1 Mini32 form factor and compatible pin out.[16MB Flash version also available](https://www.tindie.com/products/23037/)
 [TwilightLord-ESP32 Ethernet Shield](https://www.tindie.com/products/23050/)| Ethernet Shield (10/100Mbps) for ESP32 boards. Stackable with D1 Mini32 form factor boards.
+[LedBox V2](https://stanleyprojects.com/projects/ledbox_v2/) | ESP32 | LedBox V2 by StanleyProjects is a fully contained, sound reactive, ESP32 based module for controlling 5-12V addressable LED strips (WS2812, SK6812, etc.), supporting both 3-(VDD,DAT,GND) and 4-(VDD,DAT,CLK,GND) pin configuration. It includes a digital MEMS microphone, button and IR control, and a safety resettable fuse, all in a compact 3D printable case. It is fully compatible with <a href=https://github.com/Aircoookie/WLED>WLED</a> and <a href=https://github.com/atuline/WLED>sound reactive WLED fork</a>.
 [QuinLED-ESP32](https://quinled.info/quinled-esp32/)| Custom design D1 Mini32 formfactor ESP32 module | Fed up with the bad quality of generic ESP32 modules on the market, designed my own "beefed up" version.<br /><br /> Available in multiple versions:<br /> * QuinLED-ESP32-AB (Antenna Board)<br /> * QuinLED-ESP32-AE (Antenna External)<br /> * QuinLED-ESP32-ABE (Antenna Board + Ethernet)
 [cod.m WLAN Pixel Controller](https://shop.codm.de/automation/pixel/30/wlan-pixel-controller-wled)| ESP-WROOM-02/ESP8266 |Custom design especially builds for WLED, comes with WLED preinstalled (German shop)
 
@@ -64,7 +65,6 @@ Name | Description
 [WiFi Controlled Desk Lamp](https://github.com/stanoba/wifi-desk-lamp) | Open source PCB for WLED
 [My Baby's Got LED](https://tindie.com/products/mcqn_ltd/my-babys-got-led/)| [Certified open hardware](https://certification.oshwa.org/uk000030.html). Easy plug-and-play WLED board for those that don't want to figure out the hardware - you won't even need a screwdriver to get started. PC power supply ([ATX](https://en.wikipedia.org/wiki/ATX#:~:text=An%20ATX%20power%20supply%20provides,the%20original%2020-pin%20version.)) powers three 5V injection points on 8A fuses.<br />For sale now on [Tindie](https://tindie.com/products/mcqn_ltd/my-babys-got-led/)! Full details on [the github repo](https://github.com/mcqn/my-babys-got-led) and [maker's website](https://mcqn.com/ibal223/).
 [Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Based board with 12 WS2812 LEDs Onboard (6 on each side) + Gyro Sensor (Business project)
-[LedBox V2](https://stanleyprojects.com/projects/ledbox_v2/) | ESP32 | LedBox V2 by StanleyProjects is a small ESP32 based module for controlling 5-12V addressable LED strips (WS2812, SK6812, etc.), including digital MEMS microphone, button and IR control, safety resettable fuse, and a 3D printable case. It is fully compatible with <a href=https://github.com/Aircoookie/WLED>WLED</a> and <a href=https://github.com/atuline/WLED>sound reactive WLED fork</a>.
 
 ## Levelshifters
 
@@ -72,7 +72,7 @@ Name | Description
 |---|---|
 SN74AHCT125N | Aircoookie's recommended levelshifter. Used on the QuinLed Dig-Uno and <a href="https://github.com/srg74/WLED-wemos-shield">WLED Wemos shield</a>.
 SN74HCT125N | Slower, cheaper version. Works just as well for WS2812, but not recommended for APA102.
-TXS0102 | A bidirectional levelshifter that works well with WLED.
+TXS0102 | A bidirectional levelshifter that works well with WLED. Used on the sound reactive <a href="https://stanleyprojects.com/projects/ledbox_v2/">LedBox V2</a>.
 
 NB: I2C shifters are too slow for wled, so don't use them.
 
