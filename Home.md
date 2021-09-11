@@ -1,6 +1,7 @@
-# Welcome to the WLED wiki!
+## Welcome to the WLED wiki!
 
-**Important: https://kno.wled.ge replaced this wiki as the primary source of documentation!** If you make an improvement to the wiki, consider making a pull request at docs.wled.me as well. This is easy and only requires your GitHub account and using the pen in the top right corner of the page.
+# Important: https://kno.wled.ge replaced this wiki as the primary source of documentation!
+**If you make an improvement to the wiki, please consider making a pull request at knoWLEDge as well. This is easy and only requires your GitHub account and using the pen in the top right corner of the page.** This wiki will be gradually dismantled.
 
 Unless noted otherwise, all information applies to the latest release (v0.12.0).
 
