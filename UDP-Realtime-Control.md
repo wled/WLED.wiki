@@ -1,6 +1,6 @@
 ### Hyperion
 
-You can now use WLED with the popular Ambilight software Hyperion.
+You can now use WLED with the popular Ambilight software [Hyperion](https://github.com/hyperion-project/hyperion.ng).
 Just configure Hyperion to use an UDP device with protocol 0 on port 19446!
 The maximum number of LEDs supported in this mode is 490. (WLED 0.8.0 and lower: 341)
 
