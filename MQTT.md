@@ -38,3 +38,5 @@ Additionally, on light change, WLED will publish to 3 topics for MQTT clients to
   -> Contains XML API response (same as HTTP API)
 
 There is support for client ID and authentication, but this is presently transmitted over an unencrypted connection, so please **do not** use the same password for other services.
+
+**Attention:** The maximal length of a MQTT messages for WLED is 1024 bytes.
