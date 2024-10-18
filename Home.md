@@ -4,5 +4,6 @@
 Please see https://kno.wled.ge/basics/getting-started/ for this information.
 
 ## This wiki is still in use for development-related information
+* [Code execution speed considerations for developers](https://github.com/Aircoookie/WLED/issues/4206)
 * [How to properly submit a PR](https://github.com/Aircoookie/WLED/wiki/How-to-properly-submit-a-PR)
  
